@@ -1,6 +1,6 @@
 # Safety and security: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 09:43 UTC. 2,998 of 4,829 open jobs at 1,621 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-27 17:09 UTC. 2,998 of 4,829 open jobs at 1,621 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/safety-and-security](https://midas-tools.pages.dev/hiring/safety-and-security/)**
 

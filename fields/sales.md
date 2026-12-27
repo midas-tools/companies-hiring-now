@@ -1,6 +1,6 @@
 # Sales: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 09:43 UTC. 18,950 of 28,922 open jobs at 7,584 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-27 17:09 UTC. 18,950 of 28,922 open jobs at 7,584 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/sales](https://midas-tools.pages.dev/hiring/sales/)**
 

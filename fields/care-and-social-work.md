@@ -1,6 +1,6 @@
 # Care and social work: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 09:43 UTC. 9,347 of 15,306 open jobs at 1,578 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-27 17:09 UTC. 9,347 of 15,306 open jobs at 1,578 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/care-and-social-work](https://midas-tools.pages.dev/hiring/care-and-social-work/)**
 

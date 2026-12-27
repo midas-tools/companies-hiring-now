@@ -1,6 +1,6 @@
 # Marketing and media: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 09:43 UTC. 8,404 of 13,356 open jobs at 4,861 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-27 17:09 UTC. 8,404 of 13,356 open jobs at 4,861 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/marketing-and-media](https://midas-tools.pages.dev/hiring/marketing-and-media/)**
 

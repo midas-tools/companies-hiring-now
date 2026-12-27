@@ -1,6 +1,6 @@
 # Management and business: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 09:43 UTC. 18,566 of 29,766 open jobs at 9,192 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-27 17:09 UTC. 18,566 of 29,766 open jobs at 9,192 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/management-and-business](https://midas-tools.pages.dev/hiring/management-and-business/)**
 

@@ -1,6 +1,6 @@
 # Engineering: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 09:43 UTC. 18,721 of 25,804 open jobs at 4,831 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-27 17:09 UTC. 18,721 of 25,804 open jobs at 4,831 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/engineering](https://midas-tools.pages.dev/hiring/engineering/)**
 

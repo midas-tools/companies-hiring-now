@@ -1,6 +1,6 @@
 # Data and AI: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 09:43 UTC. 7,573 of 10,345 open jobs at 3,113 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-27 17:09 UTC. 7,573 of 10,345 open jobs at 3,113 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/data-and-ai](https://midas-tools.pages.dev/hiring/data-and-ai/)**
 

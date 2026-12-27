@@ -1,6 +1,6 @@
 # Design and arts: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 09:43 UTC. 2,913 of 4,242 open jobs at 2,080 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-27 17:09 UTC. 2,913 of 4,242 open jobs at 2,080 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/design-and-arts](https://midas-tools.pages.dev/hiring/design-and-arts/)**
 

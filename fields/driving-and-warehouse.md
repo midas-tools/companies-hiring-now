@@ -1,6 +1,6 @@
 # Driving and warehouse: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 09:43 UTC. 9,740 of 17,280 open jobs at 4,499 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-27 17:09 UTC. 9,740 of 17,280 open jobs at 4,499 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/driving-and-warehouse](https://midas-tools.pages.dev/hiring/driving-and-warehouse/)**
 

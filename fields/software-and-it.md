@@ -1,6 +1,6 @@
 # Software and IT: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 09:43 UTC. 20,515 of 27,616 open jobs at 5,637 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-27 17:09 UTC. 20,515 of 27,616 open jobs at 5,637 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/software-and-it](https://midas-tools.pages.dev/hiring/software-and-it/)**
 

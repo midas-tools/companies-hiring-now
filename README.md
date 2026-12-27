@@ -1,6 +1,6 @@
 # Who is hiring in the US, and whose jobs stay open
 
-For recruiters and staffing agencies: employers with the most jobs open for 30 days or more, by field of work, from their own career pages. Updated every day, last on 2026-12-27 09:43 UTC.
+For recruiters and staffing agencies: employers with the most jobs open for 30 days or more, by field of work, from their own career pages. Updated every day, last on 2026-12-27 17:09 UTC.
 
 **Any job title, any state, with a free feed of new jobs: [midas-tools.pages.dev/hiring](https://midas-tools.pages.dev/hiring/)**
 

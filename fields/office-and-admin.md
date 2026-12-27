@@ -1,6 +1,6 @@
 # Office and admin: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 09:43 UTC. 6,951 of 12,243 open jobs at 4,795 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-27 17:09 UTC. 6,951 of 12,243 open jobs at 4,795 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/office-and-admin](https://midas-tools.pages.dev/hiring/office-and-admin/)**
 
