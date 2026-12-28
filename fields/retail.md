@@ -1,6 +1,6 @@
 # Retail: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 17:09 UTC. 5,917 of 9,860 open jobs at 1,470 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-28 21:13 UTC. 6,430 of 10,930 open jobs at 1,526 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/retail](https://midas-tools.pages.dev/hiring/retail/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-27 17:09 UTC. 5,917 of 9,860 open jobs at 1,470 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Gopuff | 395 | 389 | 3 days | over a year |
-| Rebel Convenience Stores | 412 | 345 | 2 days | 257 days |
-| PHG Retail Services | 273 | 165 | 11 days | 282 days |
-| Blufox Mobile | 162 | 159 | 5 days | 305 days |
-| gorjana | 165 | 157 | 11 days | over a year |
-| Blue Link Wireless an Authorized Retailer of AT&T | 113 | 112 | 25 days | 123 days |
-| Cscgeneration 2 | 118 | 110 | 3 days | over a year |
-| Evereve Incorporated | 111 | 95 | 5 days | 114 days |
-| Jacent Strategic Merchandising | 147 | 87 | 3 days | 296 days |
-| Little Green Apple Hallmark | 86 | 77 | 3 days | 186 days |
+| Gopuff | 395 | 389 | 4 days | over a year |
+| Rebel Convenience Stores | 411 | 345 | today | 258 days |
+| Weis | 265 | 168 | 4 days | 192 days |
+| PHG Retail Services | 273 | 165 | 12 days | 283 days |
+| Brookshire's | 264 | 165 | today | 100 days |
+| Blufox Mobile | 162 | 159 | 7 days | 306 days |
+| gorjana | 165 | 157 | 12 days | over a year |
+| Evereve Incorporated | 155 | 139 | 6 days | 341 days |
+| Blue Link Wireless an Authorized Retailer of AT&T | 113 | 112 | 26 days | 124 days |
+| Cscgeneration 2 | 118 | 110 | 4 days | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Office Cashier](https://midas-tools.pages.dev/job/0wn8sym9h20/) | Brookshire's | Whitehouse,TX - 601 Hwy. 110 North | not published |
-| [Produce Stocker](https://midas-tools.pages.dev/job/0vuy1gq3szq/) | Brookshire's | Sulphur Springs,TX - 809 Gilmer Road | not published |
-| [Grocery Sales Associate](https://midas-tools.pages.dev/job/0k4pogsb27p/) | Weis | 121 - Charlotte Hall, MD | not published |
-| [Fuel Sales Associate](https://midas-tools.pages.dev/job/0ep5xxh9ofl/) | Weis | 078 - Kutztown, PA | not published |
-| [Store Manager](https://midas-tools.pages.dev/job/1oiavij9d4b/) | Molton Brown | Central Valley, NY | $65k – $72k a year |
-| [Marketing Operations, Retail & Experiential Intern](https://midas-tools.pages.dev/job/08efri401ro/) | Lucid Motors | Amsterdam, NH | not published |
-| [Retail Sales Associate in Ledgewood, N](https://midas-tools.pages.dev/job/0ipiqoqffz1/) | Fortunoff Backyard Store | Ledgewood, NJ, United States | not published |
-| [Director, Retail Workforce Management](https://midas-tools.pages.dev/job/0c0zi9885nf/) | ALO | Beverly Hills, California, United States | $185k – $200k a year |
-| [Cashier](https://midas-tools.pages.dev/job/0fcee4h385p/) | Rosauers Supermarkets Inc | Lewiston, ID, United States | $16.85 – $19.85 an hour |
-| [Sales Associate](https://midas-tools.pages.dev/job/0praw4igwwt/) | Tempur-Pedic | Bound Brook, NJ | $40k – $60k a year |
-| [Retail Sales Support (Freelancer) - Tampa, Florida](https://midas-tools.pages.dev/job/0cjxxdsdyr6/) | Anastasia Beverly Hills | Tampa, FL, United States | not published |
-| [Retail Sales Support (Freelancer) - Orlando, Florida](https://midas-tools.pages.dev/job/0a3h80t4mu5/) | Anastasia Beverly Hills | Orlando, FL, United States | not published |
-| [Greeting Card Merchandiser](https://midas-tools.pages.dev/job/054qu0h7pw9/) | Designer Greetings | Hemphill, TX, United States | not published |
-| [Store Manager - Pasadena](https://midas-tools.pages.dev/job/0js4flmk7fs/) | Rothy | Pasadena, CA | $31 – $35 an hour |
-| [Grocery Store Merchandiser](https://midas-tools.pages.dev/job/1k9ojky9al7/) | J.R. Demos & Merchandising | River Forest, IL, United States | not published |
-| [Cashier](https://midas-tools.pages.dev/job/1h734fyjpbj/) | Road Ranger LLC | Grayville, IL, United States | not published |
-| [Sales Associate](https://midas-tools.pages.dev/job/18nmvoul354/) | Little Green Apple Hallmark | North Olmsted, OH, United States | not published |
-| [Sales Associate](https://midas-tools.pages.dev/job/06du9da5p4y/) | Little Green Apple Hallmark | Avon, OH, United States | not published |
-| [Pawn Store Manager](https://midas-tools.pages.dev/job/16mll5bcsao/) | Sunbelt Pawn | Conroe, TX, United States | $60k – $78k a year |
-| [Pawn Store Manager](https://midas-tools.pages.dev/job/001uk6odxic/) | Sunbelt Pawn | Spring, TX, United States | $60k – $78k a year |
+| [Retail Lead Automotive](https://midas-tools.pages.dev/job/0uueqboaw3a/) | U-Pull-&-Pay LLC | Aurora, CO, United States | $23 – $25 an hour |
+| [Retail Sales Supervisor](https://midas-tools.pages.dev/job/17wzk6lgyk3/) | Dg Premium Brands LLC | Scottsdale, AZ, United States | not published |
+| [Retail Stylist](https://midas-tools.pages.dev/job/1bb85rd5sgw/) | Dg Premium Brands LLC | Scottsdale, AZ, United States | not published |
+| [Grocery Manager](https://midas-tools.pages.dev/job/04k82fq5wnb/) | Brookshire's | Tyler,TX - 2734 E. Fifth | not published |
+| [Cashier](https://midas-tools.pages.dev/job/02h7adfhjqw/) | Brookshire's | Weatherford,TX - 601 West Palo Pinto | not published |
+| [Golf Retail Sales Associate](https://midas-tools.pages.dev/job/0e855mwe17q/) | Arcis | The Woodlands Country Club, Trails Cour… | not published |
+| [Store Manager](https://midas-tools.pages.dev/job/16yq91i52jm/) | MACKAGE | Short Hills, NJ, United States | not published |
+| [Seasonal Beauty Advisor - Part Time - Scottsdale Fashion Square](https://midas-tools.pages.dev/job/19at90fjiyu/) | L'Occitane En Provence | Scottsdale, AZ, United States | not published |
+| [Cashier - Concord - Full Time](https://midas-tools.pages.dev/job/0wdbibzewx8/) | Goodwill Industries of the Southern Pie… | Concord, NC, United States | not published |
+| [Assistant Manager- Store Leadership Team](https://midas-tools.pages.dev/job/1dun8qa5dbo/) | Stracap Enterprises Corporation | Evansville, IN, United States | not published |
+| [Luxury Retail Sales Associate](https://midas-tools.pages.dev/job/0rf5ogo8ne0/) | Aroma360 | San Antonio, TX, United States | not published |
+| [Retail Sales Associate - Part Time](https://midas-tools.pages.dev/job/0u9sikgd1nu/) | Curaleaf | 8605 US-19 Highway Unit 2 Port Richey,… | not published |
+| [Lead Store Associate](https://midas-tools.pages.dev/job/1twcwxk8asm/) | Curaleaf | 1994 Kings Hwy Port Charlotte, FL | not published |
+| [Cashier - Bonita Springs](https://midas-tools.pages.dev/job/1xvn3pk9s2q/) | Rebel Convenience Stores | Bonita Springs, FL, United States | not published |
+| [Stock Associate](https://midas-tools.pages.dev/job/1pmzxxbkuyu/) | Comfrt | Bloomington, Minnesota | $16 – $18 an hour |
+| [Store Operations Manager (Retail)](https://midas-tools.pages.dev/job/0uz4d0a1uig/) | Comfrt | Bloomington, Minnesota | $55k – $65k a year |
+| [Retail Operations Manager](https://midas-tools.pages.dev/job/0wvu859e23a/) | Adorama | New York, NY | not published |
+| [Cashier Associate - Aurora](https://midas-tools.pages.dev/job/0nbshgojrkd/) | TESOLIFE US INC | Aurora, CO | not published |
+| [Retail Support Specialist](https://midas-tools.pages.dev/job/1jxuayif6vg/) | DSI | Sunnyvale, CA, United States | not published |
+| [Cashier - Victorville](https://midas-tools.pages.dev/job/0b712mfh59p/) | Rebel Convenience Stores | Victorville, CA, United States | not published |
 
 ## About the numbers
 

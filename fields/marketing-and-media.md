@@ -1,6 +1,6 @@
 # Marketing and media: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 17:09 UTC. 8,404 of 13,356 open jobs at 4,861 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-28 21:13 UTC. 8,434 of 13,283 open jobs at 4,927 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/marketing-and-media](https://midas-tools.pages.dev/hiring/marketing-and-media/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-27 17:09 UTC. 8,404 of 13,356 open jobs at 4,861 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Best Version Media | 591 | 540 | 5 days | 136 days |
-| NoGigiddy | 148 | 148 | 70 days | 222 days |
-| Hearst | 164 | 127 | 3 days | 61 days |
-| Beauty Barrage | 171 | 120 | 19 days | 297 days |
-| TEGNA Inc. | 139 | 109 | 3 days | over a year |
-| House Buyers of America | 103 | 103 | 165 days | 165 days |
-| Veeva | 69 | 65 | 4 days | over a year |
-| CXG | 60 | 58 | 3 days | 302 days |
-| The New York Times | 58 | 40 | 5 days | 361 days |
-| Bella Baby Photography | 48 | 40 | 5 days | 352 days |
+| Best Version Media | 591 | 540 | 6 days | 137 days |
+| NoGigiddy | 148 | 148 | 71 days | 223 days |
+| Hearst | 164 | 127 | 4 days | 63 days |
+| Beauty Barrage | 171 | 122 | 20 days | 298 days |
+| TEGNA Inc. | 142 | 109 | today | over a year |
+| House Buyers of America | 103 | 103 | 166 days | 166 days |
+| Veeva | 69 | 65 | 6 days | over a year |
+| Abercrombie | 68 | 65 | 11 days | 238 days |
+| CXG | 60 | 58 | 4 days | 303 days |
+| The New York Times | 58 | 40 | 6 days | 362 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Brand Specialist - McClean, VA](https://midas-tools.pages.dev/job/1vl8mah4y7y/) | Beauty Barrage | McClean, VA | $25 – $28 an hour |
+| [Brand Specialist - Mt. Pleasant, SC](https://midas-tools.pages.dev/job/0idhp067yuy/) | Beauty Barrage | Mt. Pleasant, SC | $24 – $26 an hour |
+| [Senior Insights Analyst, Content (NPR Music)](https://midas-tools.pages.dev/job/1fgibrng9z4/) | NPR | Remote | $99.4k – $113.5k a year |
+| [Event Coordinator](https://midas-tools.pages.dev/job/0x79qkpaxto/) | Champions Club Texas | Dallas, TX | $19 – $25 an hour |
+| [Head of Field & Channel Marketing](https://midas-tools.pages.dev/job/085hfd42vvi/) | Versa Networks | Santa Clara, CA, United States | $175k – $220k a year |
+| [Principal, Enterprise Growth](https://midas-tools.pages.dev/job/1mfe3p92ckw/) | Incubeta | United States | $220k – $225k a year |
+| [Senior Field Marketing Manager](https://midas-tools.pages.dev/job/11l62sw84bn/) | REMARCABLE INC | Omaha, NE Hybrid | not published |
+| [Senior Field Marketing Manager](https://midas-tools.pages.dev/job/1dpjwjc2a9j/) | REMARCABLE INC | Dallas, Texas | not published |
+| [Senior Director, Media Solutions & Strategy](https://midas-tools.pages.dev/job/1efc7ftch1n/) | EMARKETER | New York, New York, United States | $110k – $187.5k a year |
+| [Senior Technical Writer-Editor](https://midas-tools.pages.dev/job/10aip5hcv5j/) | Viderity Inc. | Alexandria, Virginia, United States | not published |
+| [Content Strategist and Copywriter](https://midas-tools.pages.dev/job/174xs186c5f/) | LAGOS | Philadelphia, PA | not published |
+| [Field Marketing Specialist, Cannabis PT (Greater Albany)](https://midas-tools.pages.dev/job/1o357ci59ln/) | iAnthus Capital | Albany, NY, United States | not published |
+| [Senior Amazon Brand Manager](https://midas-tools.pages.dev/job/1dulsvf2pea/) | GNO Partners | United States | not published |
+| [Technical Writer Senior](https://midas-tools.pages.dev/job/1w71hnlbm1b/) | Rsc2 Inc | Aberdeen Proving Ground, MD, United Sta… | $85k – $190k a year |
+| [Bilingual Social Media Video Content Creator](https://midas-tools.pages.dev/job/09gjkr4h9hv/) | VentureTech Solutions | Davie, FL, United States | not published |
+| [Field Marketing Manager](https://midas-tools.pages.dev/job/1ad88dxa0ki/) | Sysdig | Flexible - USA | $90.6k – $113.3k a year |
+| [License Renewal & Growth Manager](https://midas-tools.pages.dev/job/1lll0xzdzxw/) | Eficode | Boston, United States | not published |
+| [Freelance English into Mongolian - Technical Marketing](https://midas-tools.pages.dev/job/1a3d30q6kin/) | TransPerfect | Lisbon, Lisboa, Portugal | not published |
 | [Practice Growth Advisor](https://midas-tools.pages.dev/job/0bol2d3ehd0/) | HIP | Cantonment, FL, United States | not published |
 | [Head of Content & Creator Studio](https://midas-tools.pages.dev/job/0s8cbio9o9m/) | Truly Free | Williamsburg, Michigan, United States | $90k – $115k a year |
-| [Technical Writer II](https://midas-tools.pages.dev/job/15ntsrefxv5/) | Synectic Solutions Inc | Norco, CA, United States | $40.73 – $42.55 an hour |
-| [Senior Loyalty Marketing Lead](https://midas-tools.pages.dev/job/0ddq7d7kgfl/) | Xero | US: San Mateo (1875 South Grant Street) | $180k – $215k a year |
-| [Growth Product Manager, HTS Media](https://midas-tools.pages.dev/job/0bbgsqg1kzh/) | Hopper | New York - Remote | $160k – $190k a year |
-| [Growth](https://midas-tools.pages.dev/job/19056ny2ceh/) | Moment | New York, NY | $200k – $250k a year |
-| [Product Marketing Manager](https://midas-tools.pages.dev/job/0usnl2jc9sl/) | Matter Labs | United States | $120k – $200k a year |
-| [Event Manager - Sacramento (part-time)](https://midas-tools.pages.dev/job/08u1jo6irs7/) | Fever | Sacramento | not published |
-| [Senior Growth Marketing Manager](https://midas-tools.pages.dev/job/1ewbs7n5jsk/) | Newcode.ai | Chicago, IL, United States | not published |
-| [RESIDENTIAL SUPPORT SPECIALIST, INTERMEDIATE, ENHANCED - FLOAT, FULL-TIME, SUN-…](https://midas-tools.pages.dev/job/1tp5uc5c0ce/) | InterCommunity Health Care | Hartford, CT, United States | not published |
-| [RESIDENTIAL SUPPORT SPECIALIST, INTERMEDIATE ENHANCED, FULL-TIME, TUES - SAT, 7…](https://midas-tools.pages.dev/job/0q3ge3u8v5q/) | InterCommunity Health Care | Hartford, CT, United States | not published |
-| [Omni Activation Specialist](https://midas-tools.pages.dev/job/1x8oasq2a5h/) | Hard Rock Digital | Tampa, Florida, United States | not published |
-| [Marketing Intern - Summer 2027](https://midas-tools.pages.dev/job/0woqqrlflw8/) | Vital Lyfe | Los Angeles - Greater Area | $26 – $30 an hour |
-| [Product Marketing MBA Intern (Contract)](https://midas-tools.pages.dev/job/0g2lpa67p1k/) | HeyGen | Los Angeles, San Francisco | $6,000 – $10k a month |
-| [Community Manager, US East](https://midas-tools.pages.dev/job/0x4bfb64oye/) | HeyGen | US East (Remote) | not published |
-| [Partner Development Manager, Growth](https://midas-tools.pages.dev/job/0syall010ye/) | OpenRouter | Remote (US) | $180k – $220k a year |
-| [Marketing Intern, North America (B2B Events & Growth)](https://midas-tools.pages.dev/job/0q92fh0c4w1/) | Meshy | Bay Area Office | not published |
-| [Field Marketing Manager](https://midas-tools.pages.dev/job/0rnrev1fsj9/) | Cision | Remote - USA | $75k – $90k a year |
-| [Creator & Influencer Marketing Lead](https://midas-tools.pages.dev/job/0swdh0j0wkj/) | Perplexity | San Francisco | $175k – $225k a year |
-| [Customer Marketing Manager](https://midas-tools.pages.dev/job/1dwo6r90t2g/) | Perplexity | San Francisco | $200k – $290k a year |
 
 ## About the numbers
 

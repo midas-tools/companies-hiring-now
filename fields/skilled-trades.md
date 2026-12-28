@@ -1,6 +1,6 @@
 # Skilled trades: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 17:09 UTC. 17,492 of 26,978 open jobs at 5,439 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-28 21:13 UTC. 17,811 of 27,932 open jobs at 5,827 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/skilled-trades](https://midas-tools.pages.dev/hiring/skilled-trades/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-27 17:09 UTC. 17,492 of 26,978 open jobs at 5,439
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Isuzu Veterans Apprenticeship Program (IVAP) | 301 | 301 | 170 days | 173 days |
-| TruBlue Home Service Ally | 301 | 291 | 1 day | 348 days |
-| ARCO Companies | 254 | 228 | 8 days | 127 days |
-| CentiMark Corporation | 386 | 185 | 3 days | 317 days |
-| Rinvio | 178 | 178 | 54 days | 68 days |
-| SpaceX | 272 | 175 | 3 days | 289 days |
-| Michels Corporation | 186 | 158 | 4 days | over a year |
-| Sila | 144 | 137 | 3 days | over a year |
-| Bath Concepts Independent Dealers | 198 | 136 | 4 days | 305 days |
-| Loenbro | 188 | 136 | 3 days | over a year |
+| Isuzu Veterans Apprenticeship Program (IVAP) | 301 | 301 | 171 days | 175 days |
+| TruBlue Home Service Ally | 301 | 291 | 2 days | 349 days |
+| ARCO Companies | 253 | 227 | 9 days | 128 days |
+| CentiMark Corporation | 386 | 185 | today | 318 days |
+| SpaceX | 272 | 175 | 4 days | 290 days |
+| Michels Corporation | 186 | 158 | 5 days | over a year |
+| Sila | 143 | 137 | 17 days | over a year |
+| Bath Concepts Independent Dealers | 197 | 136 | 5 days | 306 days |
+| Loenbro | 187 | 136 | 4 days | over a year |
+| Phillips Tank and Structure - Steel Valley Fabricators | 149 | 135 | today | 322 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Maintenance Technician](https://midas-tools.pages.dev/job/1jz7x01etbu/) | The Copper River Family of Companies | Clackamas, Oregon, United States | not published |
-| [Craftsman / Carpenter - Remodeling Experience](https://midas-tools.pages.dev/job/15um3wb9940/) | TruBlue Home Service Ally | Fort Myers, FL, United States | $30 – $35 an hour |
-| [Oil Changers +Repair A- Level Automotive Technician (847)](https://midas-tools.pages.dev/job/1l6z8es1xta/) | Oil Changers | Cedar Park, TX, United States | $28 – $35 an hour |
-| [Oil Changers +Repair B Automotive Technician (847)](https://midas-tools.pages.dev/job/0nyjxzgd17s/) | Oil Changers | Cedar Park, TX, United States | not published |
-| [DC Power Telecom Technician (Level IV Installer)](https://midas-tools.pages.dev/job/0al9m7538ce/) | Vantage Point Solutions | Fargo, ND, United States | not published |
-| [HVAC Install Manager](https://midas-tools.pages.dev/job/19zhvfbhjng/) | Intermountain Home Services LLC | Salt Lake City, UT, United States | not published |
-| [Plumbing Install Manager](https://midas-tools.pages.dev/job/1px08aihb4k/) | Intermountain Home Services LLC | Salt Lake City, UT, United States | not published |
-| [Maintenance Technician (Atlanta, GA)](https://midas-tools.pages.dev/job/1ypkwll4pt5/) | Hassle Free Home Services | Atlanta, GA, United States | $30 – $35 an hour |
-| [Construction Coordinator - Route Based](https://midas-tools.pages.dev/job/03837zu56ba/) | Project Resources Group, Inc. | Dyersburg, TN | $28 – $32 an hour |
-| [Construction Coordinator - Route Based](https://midas-tools.pages.dev/job/10sinu09z7q/) | Project Resources Group, Inc. | Carbondale, IL | $29 – $33 an hour |
-| [Senior Construction Estimator](https://midas-tools.pages.dev/job/0bi105afp9x/) | Harmony Homes | Las Vegas, NV, United States | not published |
-| [Customer Service Specialist](https://midas-tools.pages.dev/job/0ghjfom15o1/) | Jacuzzi Group | Pacific, WA, United States | not published |
-| [Maintenance Electrician](https://midas-tools.pages.dev/job/148yt8898rs/) | Synectic Solutions Inc | Norco, CA, United States | $35.56 – $38.85 an hour |
-| [Foreman 1](https://midas-tools.pages.dev/job/15w7suggt77/) | Network Connex | Hamlet, NC | not published |
-| [Landscape Crew Leader (Maintenance)](https://midas-tools.pages.dev/job/0r5nt025bpr/) | Sunrise Landscape | Ocala, FL, United States | $18 – $21 an hour |
-| [Sunrise Landscape Interviews/Entrevistas](https://midas-tools.pages.dev/job/1lw8thda8k1/) | Sunrise Landscape | Venice, FL, United States | $18 – $26 an hour |
-| [Plumber / Plumbing Mechanic](https://midas-tools.pages.dev/job/0s86qvw4613/) | Siegman Forced Air Systems | Westminster, Maryland, United States | $26 – $35 an hour |
-| [Journeyman Electrician](https://midas-tools.pages.dev/job/0u7qrnp22ph/) | Enterprise Mangement Solutions Inc | Baltimore, Maryland, United States | $15 – $30 an hour |
-| [Field Service Technician](https://midas-tools.pages.dev/job/10qjm0fd3vu/) | Xos, Inc. | Remote, NV, U.S. | not published |
-| [Field Service Technician](https://midas-tools.pages.dev/job/1lvtojedqln/) | Xos, Inc. | Remote, OR, U.S. | not published |
+| [HVAC Brazer – 2nd Shift (Chillers)](https://midas-tools.pages.dev/job/0vv2i7vhsm2/) | Smardt | Phoenix, Arizona, United States | not published |
+| [A&P Mechanic](https://midas-tools.pages.dev/job/0g9rovvasn2/) | DST llc | Hagerstown, Maryland, United States | not published |
+| [Maintenance Technician](https://midas-tools.pages.dev/job/1ibtqvi6egt/) | Whisker | Juneau, WI, United States | not published |
+| [Automotive Service Technician / Mechanic New Honda Dealership](https://midas-tools.pages.dev/job/0rp6sp258xi/) | CMA's Lexington Park Honda | California, MD, United States | $80k – $120k a year |
+| [2nd Shift Production Maintenance Technician](https://midas-tools.pages.dev/job/07omdxt9zua/) | Standex Engraving | Fraser, MI, United States | not published |
+| [Lube Technician](https://midas-tools.pages.dev/job/1iwjovkcjmw/) | Martin Automotive Group | Beavercreek, OH, United States | $20 – $25 an hour |
+| [Lead Auto Painter ($6,000 Bonus) - Rio Linda, CA](https://midas-tools.pages.dev/job/1ujhcms5j29/) | Carvana | Rio Linda, CA | $31 – $39 an hour |
+| [Cemetery Groundskeeper](https://midas-tools.pages.dev/job/0ynv2r4kv22/) | Everstory Partners | Muskegon, MI, United States | $18 – $20 an hour |
+| [Master HVAC Technician](https://midas-tools.pages.dev/job/1t70nzbkd9c/) | Vireo Health | Denver, CO, United States | $80k – $85k a year |
+| [Automotive Quick Lube Technician / Oil Change Tech](https://midas-tools.pages.dev/job/1tbi86k09g2/) | Don Johnson Motors | Rice Lake, WI, United States | not published |
+| [Ford Certified Automotive Technician](https://midas-tools.pages.dev/job/00839ng0l66/) | Don Johnson's Cumberland Motors | Cumberland, WI, United States | not published |
+| [Senior Construction Project Manager](https://midas-tools.pages.dev/job/1kib9w7elxv/) | BH Properties | Phoenix, AZ, United States | not published |
+| [Experienced Automotive Technician](https://midas-tools.pages.dev/job/1bpj88eb945/) | Carvana | Winder , GA | $19 – $30 an hour |
+| [Licensed Residential Service Plumber (Journeyman or Master license Required)](https://midas-tools.pages.dev/job/1yll4rghxne/) | Valley Heating & Cooling | Decatur, AL, United States | not published |
+| [Heavy Equipment Shop Technician (Mechanic)](https://midas-tools.pages.dev/job/1911ldo04et/) | EquipmentShare | Haskell, TX (On-site) | not published |
+| [Heavy Equipment Field Technician (Mechanic)](https://midas-tools.pages.dev/job/0f04gqyk31l/) | EquipmentShare | Jacksonville, FL | not published |
+| [Waterproofing Sales Rep - Transition to Sewer Sales ($2,500 sign-on bonus)](https://midas-tools.pages.dev/job/02aav3yi6zp/) | J. Blanton Plumbing | Northbrook, IL, United States | not published |
+| [Director of Safety - Construction](https://midas-tools.pages.dev/job/1200nsx5fc5/) | Lee Construction Group, Inc. | Charlottesville, VA, United States | not published |
+| [Maintenance Technician](https://midas-tools.pages.dev/job/18ak7ecaxcz/) | Lefferts Investments | Miami Beach, FL, United States | not published |
+| [Superintendent](https://midas-tools.pages.dev/job/1as27le710a/) | Griffith Company | Los Angeles County, CA, United States | $130k – $200k a year |
 
 ## About the numbers
 

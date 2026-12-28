@@ -1,6 +1,6 @@
 # Design and arts: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 17:09 UTC. 2,913 of 4,242 open jobs at 2,080 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-28 21:13 UTC. 2,993 of 4,285 open jobs at 2,106 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/design-and-arts](https://midas-tools.pages.dev/hiring/design-and-arts/)**
 
@@ -8,21 +8,26 @@ United States, updated 2026-12-27 17:09 UTC. 2,913 of 4,242 open jobs at 2,080 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| CannonDesign | 37 | 32 | 11 days | over a year |
-| Olsson | 32 | 26 | 8 days | 256 days |
-| Cgsfederal | 25 | 25 | 276 days | 313 days |
-| SpaceX | 26 | 21 | 4 days | 212 days |
-| Bath Planet | 20 | 20 | 59 days | 206 days |
-| Anduril Industries | 23 | 18 | 4 days | 330 days |
-| Benesch | 19 | 17 | 8 days | over a year |
-| SharkNinja | 16 | 15 | 18 days | 297 days |
-| Lessen | 15 | 15 | 81 days | over a year |
-| Ladgov Corporation | 17 | 14 | 4 days | 306 days |
+| DaBella | 68 | 67 | 18 days | 363 days |
+| CannonDesign | 37 | 33 | 13 days | over a year |
+| Olsson | 32 | 26 | 9 days | 258 days |
+| Sigma Technologies | 26 | 22 | 6 days | 74 days |
+| SpaceX | 27 | 21 | today | 213 days |
+| Bath Planet | 20 | 20 | 60 days | 208 days |
+| Anduril Industries | 23 | 18 | 5 days | 332 days |
+| Benesch | 19 | 17 | 9 days | over a year |
+| SharkNinja | 16 | 15 | 19 days | 299 days |
+| Lessen | 15 | 15 | 82 days | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Interior Designer - Entry Level](https://midas-tools.pages.dev/job/0hapicb1l8k/) | CannonDesign | Dallas, TX | not published |
+| [Voice Actor](https://midas-tools.pages.dev/job/1jjlr6q0az3/) | Blobby Media Inc. | Toronto, ON, Canada | not published |
+| [Graphic Designer](https://midas-tools.pages.dev/job/1m3qxls4vo3/) | Tito's Handmade Vodka | Austin, TX, United States | not published |
+| [Associate Designer - Packs & Equipment](https://midas-tools.pages.dev/job/1qg0vby7b8v/) | Cotopaxi | Salt Lake City, UT, United States | $65k – $70k a year |
+| [Staff Product Manager, Core UX](https://midas-tools.pages.dev/job/0phpgiy6ksh/) | MetaMask | United States - Remote, EMEA - Remote | $156k – $244k a year |
 | [VP, Engineering - Data Center Design](https://midas-tools.pages.dev/job/0evw0da4exo/) | Lambda | Remote, USA | $400k – $500k a year |
 | [Design Director](https://midas-tools.pages.dev/job/05gcyjki61r/) | Yondr Group | Aldie, Virginia, United States | not published |
 | [Creative Lead, Design](https://midas-tools.pages.dev/job/1s7w718jh2f/) | Airbnb | San Francisco, CA | $164k – $187k a year |
@@ -38,11 +43,6 @@ United States, updated 2026-12-27 17:09 UTC. 2,913 of 4,242 open jobs at 2,080 e
 | [Art Director Intern](https://midas-tools.pages.dev/job/0iczvhl8gib/) | Tombras | Knoxville, TN | not published |
 | [Senior/Staff Product Designer](https://midas-tools.pages.dev/job/1kocquecrbj/) | Tyba | SF Bay Area | $185k – $235k a year |
 | [Junior Digital Graphic Designer](https://midas-tools.pages.dev/job/1y5my9l9xpn/) | Maxxima | Hauppauge, NY, United States | $50k – $60k a year |
-| [Staff Product Designer](https://midas-tools.pages.dev/job/075ihkr1zxb/) | Assured | Remote | $190k – $280k a year |
-| [Staff Product Designer, Agentic Experiences](https://midas-tools.pages.dev/job/0bg8vuy3c74/) | Assured | Remote | $190k – $280k a year |
-| [Performance Creative Ad Strategist](https://midas-tools.pages.dev/job/0chw8j21t4b/) | OUAI | Los Angeles, CA, United States | not published |
-| [First-Principles Prize Designer](https://midas-tools.pages.dev/job/1ts7hs0dt5x/) | XPRIZE Foundation | (Multiple States), United States | $120k – $140k a year |
-| [Senior Product Designer](https://midas-tools.pages.dev/job/06yst77imh6/) | WellTheory | Remote - US | $150k – $175k a year |
 
 ## About the numbers
 

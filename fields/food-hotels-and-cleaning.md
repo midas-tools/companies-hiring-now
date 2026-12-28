@@ -1,6 +1,6 @@
 # Food, hotels and cleaning: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 17:09 UTC. 11,078 of 18,443 open jobs at 3,309 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-28 21:13 UTC. 12,524 of 20,668 open jobs at 3,673 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/food-hotels-and-cleaning](https://midas-tools.pages.dev/hiring/food-hotels-and-cleaning/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-27 17:09 UTC. 11,078 of 18,443 open jobs at 3,309
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Top Shelf Trivia | 522 | 503 | 16 days | 351 days |
-| Peet's | 307 | 301 | 24 days | 209 days |
-| DoorDash High Volume | 232 | 222 | 9 days | over a year |
-| Nexodus Clean | 270 | 192 | 7 days | 124 days |
-| Solidcore | 191 | 186 | 15 days | over a year |
-| Burtons Grill & Bar Red Heat American Tavern | 185 | 165 | 3 days | 96 days |
-| Cousins Subs Inc | 125 | 122 | 4 days | 341 days |
-| Arcis | 149 | 120 | 5 days | 260 days |
-| Cscgeneration 2 | 135 | 118 | 3 days | 347 days |
-| Proof | 117 | 116 | 19 days | over a year |
+| Top Shelf Trivia | 522 | 503 | 17 days | 352 days |
+| Peet's | 343 | 337 | 25 days | 210 days |
+| DoorDash High Volume | 232 | 222 | 10 days | over a year |
+| Nexodus Clean | 270 | 192 | 8 days | 126 days |
+| Solidcore | 191 | 186 | 16 days | over a year |
+| Burtons Grill & Bar Red Heat American Tavern | 185 | 165 | 5 days | 98 days |
+| Arcis | 163 | 135 | 1 day | 355 days |
+| Cousins Subs Inc | 129 | 126 | 5 days | 343 days |
+| Weis | 195 | 121 | 5 days | 189 days |
+| Cscgeneration 2 | 135 | 118 | 4 days | 349 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Janitoral Compliance Night Manager - 2nd Shift](https://midas-tools.pages.dev/job/1f5ej9fcbfd/) | City Wide Facility Solutions | Findlay, Ohio, United States | not published |
-| [Assistant Deli Manager](https://midas-tools.pages.dev/job/0zcvk6n2unw/) | Brookshire's | Whitehouse,TX - 601 Hwy. 110 North | not published |
-| [Deli Sales Associate](https://midas-tools.pages.dev/job/1gtn1v1gl1w/) | Weis | 030 - Huntingdon, PA | not published |
-| [Cook](https://midas-tools.pages.dev/job/0o37sll6wbv/) | Arcis | The Woodlands Country Club, Player Cour… | not published |
-| [Housekeeping Utility Worker](https://midas-tools.pages.dev/job/0lmeqy5fwkw/) | Erickson | Glen Mills, PA | not published |
-| [Line Cook](https://midas-tools.pages.dev/job/0jzebhh97a0/) | Erickson | Naples, FL | $20.7 – $23 an hour |
-| [Catering Sales Associate](https://midas-tools.pages.dev/job/08o3rk7ma1h/) | Seneca Niagara Falls Gaming Corporation | Niagara Falls, NY | not published |
-| [Food Service Worker](https://midas-tools.pages.dev/job/01f8k5i71x8/) | Montefiore | 160 North Midland Avenue | not published |
-| [Barista - The Atrium at Snowbird](https://midas-tools.pages.dev/job/165rdp6gv8u/) | Snowbird Operations LLC | Snowbird, UT | not published |
-| [Inn Lead Cook - Flex](https://midas-tools.pages.dev/job/1541gl4md89/) | Biltmore | Biltmore Estate | not published |
-| [Exhibition Cook Vista](https://midas-tools.pages.dev/job/1fk8i39796p/) | Snoqualmie Casino & Hotel | Snoqualmie, WA, United States | $23.67 – $24.85 an hour |
-| [Line Cook Vista Prime Steak and Seafood](https://midas-tools.pages.dev/job/05r55pzea0v/) | Snoqualmie Casino & Hotel | Snoqualmie, WA, United States | $21.91 – $23 an hour |
-| [Lead Cook (Full Time - Client Site)](https://midas-tools.pages.dev/job/152081jk6oz/) | Just Fare | San Francisco, CA, United States | $25 – $26 an hour |
-| [Host - Cecconi's Dumbo](https://midas-tools.pages.dev/job/12cy9j28nx7/) | Soho House & Co. | Cecconi's Dumbo, 55 Water St, Brooklyn,… | not published |
-| [Line Cook (4am Start)](https://midas-tools.pages.dev/job/0aalizwfyw1/) | Just Fare | Oakland, CA, United States | $23 an hour |
-| [Server](https://midas-tools.pages.dev/job/09xngmjjcx0/) | Fabio Viviani Hospitality Group | Cincinnati, OH, United States | not published |
-| [Deli Clerk](https://midas-tools.pages.dev/job/0848lhkfabs/) | Polly Country Market | Chelsea, MI, United States | not published |
-| [Front Desk Coordinator - San Diego, CA](https://midas-tools.pages.dev/job/10bdd0dcp5r/) | The Joint Chiropractic | San Diego, CA, United States | $18 – $20 an hour |
-| [Cooks & Dishwashers](https://midas-tools.pages.dev/job/1obo81kc59v/) | Ram Restaurant & Brewery - Boise | Boise, ID, United States | not published |
-| [Server, Bartender, Host/Hostess, Busser, Expo](https://midas-tools.pages.dev/job/1fsd0yk0ml6/) | Ram Restaurant & Brewery - Boise | Boise, ID, United States | not published |
+| [Head Bartender](https://midas-tools.pages.dev/job/0cjzucc3odp/) | Cordillera Ranch Club Management LLC | Boerne, TX, United States | not published |
+| [Part-Time Estate Sale Clean Out Team Member](https://midas-tools.pages.dev/job/12y3zg90qi2/) | Caring Transitions | Liberty Hill, Copperas Cove, TX, United… | not published |
+| [Food Service Assistant - Part Time](https://midas-tools.pages.dev/job/0l3i5vjb9v3/) | Volunteers Of America, Utah | Salt Lake City, UT, United States | $17 an hour |
+| [Line Cook](https://midas-tools.pages.dev/job/1o3c51bempc/) | Postino WineCafe | Southlake, TX, United States | $18 – $20 an hour |
+| [Cleaning Technician - Residential & Deep Clean - High starting pay - 16-18 per…](https://midas-tools.pages.dev/job/0l2fumwah62/) | Mandy's Cleaning Service | Mobile, AL, United States | $16 – $18 an hour |
+| [Front Desk Coordinator - San Diego, CA](https://midas-tools.pages.dev/job/06xdoohhfyi/) | The Joint Chiropractic | National City, CA, United States | $18 – $20 an hour |
+| [Dishwasher](https://midas-tools.pages.dev/job/1vrmpplhuip/) | Picazzo's Gilbert | Gilbert, AZ, United States | not published |
+| [Line Cook](https://midas-tools.pages.dev/job/053i8w6da0s/) | Picazzo's Gilbert | Maricopa, AZ, United States | not published |
+| [Pizza Artisan - Cook](https://midas-tools.pages.dev/job/0hy276ml3no/) | Farrelli's Pizza / McNamara's Pub & Eat… | Lacey, WA, United States | $17.13 – $24.5 an hour |
+| [Dishwasher](https://midas-tools.pages.dev/job/1crchha6fvs/) | Intown Golf Club | Atlanta, Ga | $17 – $19 an hour |
+| [AM PANTRY COOK](https://midas-tools.pages.dev/job/1h0fg3mgy6z/) | Elephante Scottsdale | Scottsdale, AZ, United States | $20 – $23 an hour |
+| [Cook](https://midas-tools.pages.dev/job/0vonzj4gxsv/) | Arcis | Meadowlark Golf Club - Huntington Beach… | not published |
+| [banquet server-1](https://midas-tools.pages.dev/job/0w8lb75dkt8/) | Arcis | Arrowhead Golf Club - Littleton, CO | not published |
+| [Line Cook (Full Time) - Lake Oswego, OR.](https://midas-tools.pages.dev/job/18l9wki9jje/) | Willamette Valley Vineyards | Lake Oswego, OR, United States | not published |
+| [Kitchen Lead](https://midas-tools.pages.dev/job/1egnjlflh15/) | Tokyo Joes LLC | Lakewood, CO, United States | not published |
+| [Kitchen Lead](https://midas-tools.pages.dev/job/0e72q6q59ro/) | Tokyo Joes LLC | Highlands Ranch, CO, United States | not published |
+| [Bartender](https://midas-tools.pages.dev/job/0xud8dg3eea/) | Oregano's | Mesa, AZ, United States | not published |
+| [Server @ the AC Hotel Raleigh Downtown](https://midas-tools.pages.dev/job/12o0kj6ioyu/) | Summit Hospitality Incorporated | Raleigh, NC, United States | not published |
+| [P/T SERVER (Hotel) Hilton Garden Inn Mt Laurel, NJ](https://midas-tools.pages.dev/job/12qxkzf9ujz/) | Blue Sky Hospitality Solutions | Mt. Laurel, NJ, United States | not published |
+| [Host](https://midas-tools.pages.dev/job/1me6l9e4gp3/) | Jaleo Vegas LLC | Las Vegas, NV, United States | not published |
 
 ## About the numbers
 

@@ -1,6 +1,6 @@
 # Office and admin: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 17:09 UTC. 6,951 of 12,243 open jobs at 4,795 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-28 21:13 UTC. 7,319 of 12,913 open jobs at 5,124 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/office-and-admin](https://midas-tools.pages.dev/hiring/office-and-admin/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-27 17:09 UTC. 6,951 of 12,243 open jobs at 4,795 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Gopuff | 249 | 248 | 19 days | over a year |
-| Veterinary Emergency Group (VEG) | 201 | 146 | today | over a year |
-| Lsaweb | 131 | 130 | 26 days | over a year |
-| EōS Fitness | 108 | 107 | 11 days | over a year |
-| Cgsfederal | 92 | 92 | 137 days | 304 days |
-| Apartment Life | 105 | 86 | 3 days | over a year |
-| Sage Haus | 185 | 83 | 2 days | 261 days |
-| Propio Language Services | 77 | 76 | 16 days | 131 days |
-| Ethos Veterinary Health | 112 | 73 | 3 days | 331 days |
-| Leigh and Co. | 72 | 71 | 4 days | 249 days |
+| Gopuff | 249 | 248 | 20 days | over a year |
+| Veterinary Emergency Group (VEG) | 200 | 146 | 4 days | over a year |
+| Lsaweb | 131 | 130 | 28 days | over a year |
+| EōS Fitness | 108 | 107 | 12 days | over a year |
+| Apartment Life | 105 | 86 | 4 days | over a year |
+| Sage Haus | 186 | 83 | today | 263 days |
+| Propio Language Services | 77 | 76 | 17 days | 132 days |
+| Ethos Veterinary Health | 112 | 73 | 4 days | 333 days |
+| Leigh and Co. | 72 | 71 | 5 days | 250 days |
+| Abercrombie | 60 | 58 | 4 days | 238 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [USA - Hub Operations Coordinator](https://midas-tools.pages.dev/job/0oboom7lpcg/) | ISS Group Holdings Limited | Houston, Texas, United States | not published |
-| [Behavior & Residential Services Coordinator - Grand Junction](https://midas-tools.pages.dev/job/1nnr4v3cg5r/) | Sample Supports | Fort Collins, Colorado, United States | not published |
-| [Executive Assistant](https://midas-tools.pages.dev/job/0ix026gbyob/) | BAE Systems OneArc USA, Inc | McLean, Virginia, United States | not published |
-| [Coordinator, People Business Partners](https://midas-tools.pages.dev/job/1rwgnhq49uz/) | Vast | Long Beach, California, United States | not published |
-| [Account Coordinator](https://midas-tools.pages.dev/job/118q3fxex4j/) | Wave Sports & Entertainment | New York, NY, United States | $65k – $80k a year |
-| [Receptionist](https://midas-tools.pages.dev/job/1expw8ohtiv/) | SPS North America | Austin, Texas, United States | not published |
-| [Intake Coordinator](https://midas-tools.pages.dev/job/037dmp9h8zr/) | Jet Health Inc | Boise, ID, United States | $22 – $27 an hour |
-| [House Manager & Family Assistant](https://midas-tools.pages.dev/job/15txwza1gs6/) | Sage Haus | Palmetto Bay, FL, United States | $40 – $50 an hour |
-| [Senior Jira Administrator](https://midas-tools.pages.dev/job/016w0gqdhoq/) | Form Energy | Remote (USA) | $111.9k – $160.8k a year |
-| [HCBA Office Assistant – Bilingual (English/Spanish)](https://midas-tools.pages.dev/job/1f4rw195ifo/) | Access TLC | Moorpark, CA, United States | $19 an hour |
-| [Executive Assistant](https://midas-tools.pages.dev/job/16qhw7ggr8q/) | Shegerian & Associates | Los Angeles, CA, United States | $27 – $35 an hour |
-| [Fact Witness Coordinator](https://midas-tools.pages.dev/job/1kxkqctfss7/) | KMRG, LLC | Pierre, SD, United States | not published |
-| [Moving Coordinator](https://midas-tools.pages.dev/job/1ads7xwlnu4/) | 2 Brothers Moving & Delivery | Portland, OR, United States | $22 – $25 an hour |
-| [Beans & Brew Clerk](https://midas-tools.pages.dev/job/1envkb0fq1e/) | Ridley’s Family Markets | Spring Creek, NV, United States | not published |
-| [Emergency Veterinary Assistant (Relief) - Shrewsbury, MA](https://midas-tools.pages.dev/job/0ntclot7j4f/) | Veterinary Emergency Group (VEG) | Shrewsbury, Massachusetts, United States | $18.5 – $44 an hour |
-| [Assistant Director of Food and Beverage](https://midas-tools.pages.dev/job/1retpr7a6ph/) | Bentley Legacy Group LLC | Bozeman, MT, United States | not published |
-| [Plan Administrator Intern](https://midas-tools.pages.dev/job/0h70xfdevms/) | Soltis Investment Advisors | Lehi, UT | not published |
-| [Community Supports Lead Care Coordinator (Housing)](https://midas-tools.pages.dev/job/02gbcz8iom4/) | Pacific Health Group | Riverside, CA, United States | $29 – $33 an hour |
-| [Community Supports Lead Care Coordinator (Housing)](https://midas-tools.pages.dev/job/1rdc86t8d0b/) | Pacific Health Group | San Francisco, CA, United States | $30 – $35 an hour |
-| [Public Policy Coordinator III](https://midas-tools.pages.dev/job/02mrzldcxnd/) | Linda Werner & Associates | United States | not published |
+| [Veterinary Assistant](https://midas-tools.pages.dev/job/0cnu3ep5mmv/) | Veterinary Eye Center of Massachusetts | Newton, MA | $21 – $25 an hour |
+| [Licensing Coordinator](https://midas-tools.pages.dev/job/1glwovr5t5i/) | PocketWatch, Inc. | Los Angeles, CA or New York City, NY, U… | $70k – $73k a year |
+| [Assistant Produce Manager](https://midas-tools.pages.dev/job/11w2bna6htd/) | Brookshire's | Farmersville,TX - 1705 West Audie Murph… | not published |
+| [Activities Assistant](https://midas-tools.pages.dev/job/1kqgddfdebh/) | Otterbein SeniorLife | Jackson, MI | not published |
+| [Meat Clerk - Part-Time](https://midas-tools.pages.dev/job/0q09loe0wml/) | Ridley’s Family Markets | Buhl, ID, United States | not published |
+| [Volkswagen Warranty Administrator](https://midas-tools.pages.dev/job/16nd6it74oc/) | Automotive Warranty Network | United States | $45k – $65k a year |
+| [Workplace Operations Associate](https://midas-tools.pages.dev/job/03mwatlj8da/) | EliseAI | San Francisco | $25 – $35 an hour |
+| [Administrative Manager II](https://midas-tools.pages.dev/job/0c7wmqp8m8k/) | Prosync | Naval Support Activity Crane, IN, Unite… | not published |
+| [Administrative Manager I](https://midas-tools.pages.dev/job/0ab6mu80ftm/) | Prosync | Naval Support Activity Crane, IN, Unite… | not published |
+| [Veterinary Programming & Records Coordinator](https://midas-tools.pages.dev/job/1qwv4ba0owe/) | Utica Zoological Society | Utica, NY, United States | $21 – $23 an hour |
+| [Medical Receptionist](https://midas-tools.pages.dev/job/07s5oupkqh7/) | ConvenientMD | Exeter, New Hampshire, United States | not published |
+| [Medical Receptionist](https://midas-tools.pages.dev/job/0ms8s8ydz5j/) | ConvenientMD | Nashua, New Hampshire, United States | not published |
+| [Office Services Specialist](https://midas-tools.pages.dev/job/0cz6bbmlxre/) | SPS North America | Austin, Texas, United States | not published |
+| [Events Coordinator](https://midas-tools.pages.dev/job/02nm6t83k4n/) | Wonderist Agency | San Diego, CA | $25 – $40 an hour |
+| [Investor Operations Associate](https://midas-tools.pages.dev/job/0vjlzb02d52/) | Point Digital Finance, Inc. | United States | $88.4k – $97.7k a year |
+| [Property Administrator III – Strategic Systems](https://midas-tools.pages.dev/job/01zgnpc4vm0/) | Voyager Technologies, Inc. | Pueblo, CO | $90k – $130k a year |
+| [Park Assistant Manager](https://midas-tools.pages.dev/job/0y92h4uldua/) | Kids Empire MN LLC | Roseville, MN, United States | $18 an hour |
+| [Assistant Operating Partner(Scottsdale)](https://midas-tools.pages.dev/job/0srj9n8edqg/) | PopStroke Holdings LLC | Scottsdale, AZ | not published |
+| [Intake Coordinator - Emerson, NJ](https://midas-tools.pages.dev/job/1m0hdxehgiu/) | Local Infusion | Emerson, NJ | $24 – $25 an hour |
+| [Service Operations Coordinator](https://midas-tools.pages.dev/job/0dgpxdrjiul/) | Holtzman Oil Corp./Holtzman Propane | Mount Jackson, VA, United States | not published |
 
 ## About the numbers
 

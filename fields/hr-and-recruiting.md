@@ -1,6 +1,6 @@
 # HR and recruiting: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 17:09 UTC. 3,628 of 6,274 open jobs at 3,099 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-28 21:13 UTC. 3,531 of 6,033 open jobs at 3,159 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/hr-and-recruiting](https://midas-tools.pages.dev/hiring/hr-and-recruiting/)**
 
@@ -8,21 +8,33 @@ United States, updated 2026-12-27 17:09 UTC. 3,628 of 6,274 open jobs at 3,099 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Anduril Industries | 87 | 53 | 8 days | over a year |
-| SpaceX | 89 | 50 | 3 days | 192 days |
+| Anduril Industries | 87 | 53 | 9 days | over a year |
+| SpaceX | 89 | 50 | 4 days | 193 days |
 | House Buyers of America | 43 | 43 | over a year | over a year |
-| OOS Management Corp. | 37 | 36 | 27 days | 292 days |
-| Dane Street, LLC | 37 | 27 | 10 days | 214 days |
-| Morgan & Morgan, P.A. | 31 | 26 | 5 days | 397 days |
-| Cgsfederal | 22 | 22 | 109 days | over a year |
-| Aya Healthcare Inc. | 22 | 21 | 4 days | over a year |
-| Veterinary Emergency Group (VEG) | 33 | 19 | 3 days | 206 days |
-| Brex | 23 | 18 | 17 days | 309 days |
+| Dane Street, LLC | 37 | 27 | 11 days | 216 days |
+| Morgan & Morgan, P.A. | 31 | 26 | 7 days | 398 days |
+| Veterinary Emergency Group (VEG) | 33 | 19 | 4 days | 207 days |
+| Brex | 23 | 18 | 18 days | 310 days |
+| Axon | 21 | 17 | 5 days | 244 days |
+| Carvana | 22 | 16 | 12 days | 158 days |
+| KMO Burger | 16 | 14 | 11 days | 171 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Talent Acquisition I Recruiter, Product & Design](https://midas-tools.pages.dev/job/0vumf4licqs/) | Rogo | New York City or San Francisco | $150k – $215k a year |
+| [Store Trainer](https://midas-tools.pages.dev/job/1gh0hwd44pn/) | Brookshire's | Tulsa,OK - 11005 E. 41st St. | not published |
+| [Senior Payroll Specialist](https://midas-tools.pages.dev/job/15xk4i9beqh/) | CLEAR - Corporate | New York, New York, United States | $89k – $110k a year |
+| [Senior Compensation Specialist](https://midas-tools.pages.dev/job/1wru66rk1nj/) | CLEAR - Corporate | New York, New York, United States | $120k – $150k a year |
+| [HR Administrator](https://midas-tools.pages.dev/job/170k20kkztk/) | Vireo Health | Palatka, FL, United States | not published |
+| [Part-Time Recruiter](https://midas-tools.pages.dev/job/1w1quazlbfc/) | Baystate Interpreters | Gardner, MA, United States | not published |
+| [Field Sales Trainer](https://midas-tools.pages.dev/job/0w5a8n80x7v/) | Home Genius Exteriors | Denver, CO, United States | $45k – $185k a year |
+| [Founding Talent Recruiter](https://midas-tools.pages.dev/job/1sb5v2s1yln/) | Formance | New York | $150k – $230k a year |
+| [Trainer and Floater](https://midas-tools.pages.dev/job/0cz4lv56hzk/) | Community Medical and Dental Care Inc | Monsey, NY, United States | not published |
+| [Self Direction Staffing Supports Coordinator](https://midas-tools.pages.dev/job/0bdn4y2jyxg/) | AIM Services Inc | Saratoga Springs, NY, United States | $24 – $26 an hour |
+| [Manager, People Operations (Human Resources)](https://midas-tools.pages.dev/job/08xlzws97sv/) | Hopscotch Primary Care | Chicago, IL | $100k – $120k a year |
+| [Payroll Coordinator](https://midas-tools.pages.dev/job/0wjhyu17k4m/) | Parallel Management Group | NOVI, MI, United States | not published |
 | [Grounds Keeper - Oxford Square Apartments - Clinton Township - $18 to $20 per hr](https://midas-tools.pages.dev/job/0q8y87v7v3o/) | KMG Prestige | Clinton Township, MI, United States | $18 – $20 an hour |
 | [Grounds keeper - Arborview Apartments - Pontiac, MI - $18.00 to $20.00 per hr](https://midas-tools.pages.dev/job/027d4aa102s/) | KMG Prestige | Pontiac, MI, United States | $18 – $20 an hour |
 | [HR Generalist](https://midas-tools.pages.dev/job/02h8rzze6rc/) | GSP Marketing Technologies | Madison, WI, United States | not published |
@@ -31,18 +43,6 @@ United States, updated 2026-12-27 17:09 UTC. 3,628 of 6,274 open jobs at 3,099 e
 | [Senior Compensation Analyst](https://midas-tools.pages.dev/job/1aiyqqu3pc3/) | Tailscale | Remote (United States) | $142k – $200k a year |
 | [Technical Recruiter](https://midas-tools.pages.dev/job/13cj96t5rtv/) | Harmonic | Palo Alto | $175k – $275k a year |
 | [Payroll Specialist](https://midas-tools.pages.dev/job/121lap444b5/) | Lifehouse Agency | San Rafael, CA, United States | not published |
-| [Human Resources Manager](https://midas-tools.pages.dev/job/1nj5n1s80c3/) | Windward Life Care | San Diego, CA, United States | $47 – $50 an hour |
-| [HR Specialist](https://midas-tools.pages.dev/job/1yhqzjhfiy2/) | NGC Transmission Equipment (America), I… | Fort Worth, TX, United States | $60k – $80k a year |
-| [HR Specialist (Bilingual English/Chinese)](https://midas-tools.pages.dev/job/0n588fk75im/) | NGC Transmission Equipment (America), I… | Fort Worth, TX, United States | $60k – $70k a year |
-| [VP, Strategic Partnerships - Clinical Trial Recruitment](https://midas-tools.pages.dev/job/09kfpe107v8/) | Impiricus | Atlanta, GA, New York, NY, or Remote, U… | $300k – $500k a year |
-| [Payroll Specialist](https://midas-tools.pages.dev/job/0iz4ymfcqzp/) | Trueline | Boise, ID, United States | $69.4k – $78.7k a year |
-| [Human Resources Generalist Recruiter](https://midas-tools.pages.dev/job/115d89q9xxu/) | Pegatron Technologies LLC | Georgetown, TX, United States | not published |
-| [US - HR Operations Intern](https://midas-tools.pages.dev/job/1dj7ibq0ibr/) | AIRS Medical Inc | Schaumburg, IL, United States | not published |
-| [Trainer, Global Sales Enablement](https://midas-tools.pages.dev/job/09yorvr2rdt/) | Mitratech | Remote US | $70k – $85k a year |
-| [People Ops Business Partner - Team Lead](https://midas-tools.pages.dev/job/1p6cqkgcw27/) | Reserv | Remote (Atlanta, GA) | not published |
-| [Senior Technical Recruiter](https://midas-tools.pages.dev/job/13wzs6sicui/) | Blink Health | New York, NY | not published |
-| [Intern - Human Resources](https://midas-tools.pages.dev/job/1rtr48n2hd5/) | Hays Electrical Services | Houston, TX, United States | not published |
-| [Senior Compensation Analyst - Comp Operations](https://midas-tools.pages.dev/job/1dsgao1538l/) | Snowflake | US-CA-Menlo Park | $126k – $165.9k a year |
 
 ## About the numbers
 

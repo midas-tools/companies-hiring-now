@@ -1,6 +1,6 @@
 # Engineering: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 17:09 UTC. 18,721 of 25,804 open jobs at 4,831 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-28 21:13 UTC. 18,574 of 25,414 open jobs at 4,952 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/engineering](https://midas-tools.pages.dev/hiring/engineering/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-27 17:09 UTC. 18,721 of 25,804 open jobs at 4,831
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| SpaceX | 963 | 702 | 2 days | 245 days |
-| Anduril Industries | 900 | 692 | 3 days | over a year |
-| Langan Engineering & Environmental Services | 394 | 350 | 4 days | 187 days |
-| Shield | 248 | 198 | 2 days | 150 days |
-| Davies Risk Services | 310 | 175 | 3 days | 354 days |
-| Olsson | 169 | 144 | 3 days | over a year |
-| Relativity Space | 155 | 135 | 4 days | over a year |
-| Rocket Lab Corporation | 184 | 128 | 3 days | over a year |
-| K2 Space | 127 | 111 | 2 days | over a year |
-| Holder Construction | 119 | 111 | 4 days | 285 days |
+| SpaceX | 962 | 701 | 3 days | 246 days |
+| Anduril Industries | 901 | 691 | today | over a year |
+| Langan Engineering & Environmental Services | 394 | 350 | 5 days | 188 days |
+| Shield | 248 | 198 | 3 days | 151 days |
+| Davies Risk Services | 310 | 175 | 4 days | 355 days |
+| Olsson | 169 | 144 | 4 days | over a year |
+| Relativity Space | 155 | 135 | 5 days | over a year |
+| Rocket Lab Corporation | 184 | 129 | 4 days | over a year |
+| K2 Space | 127 | 111 | 3 days | over a year |
+| Holder Construction | 119 | 111 | 5 days | 286 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [2027 Entry-level Wastewater Engineer (Tampa, FL)](https://midas-tools.pages.dev/job/1czu2tw2f43/) | Woodard & Curran | Tampa, FL | $60k – $75k a year |
+| [2027 Entry-level Industrial Water Engineer (Chesterbrook, PA)](https://midas-tools.pages.dev/job/0g2ogx83qut/) | Woodard & Curran | Chesterbrook, PA | $70k – $85k a year |
+| [Chief Engineer (Staff Engineer)](https://midas-tools.pages.dev/job/0do7qvmgwzt/) | INTERFACE.AI | San Francisco | $300k – $350k a year |
+| [Staff Platform & Reliability Engineer](https://midas-tools.pages.dev/job/12kv9p5331c/) | INTERFACE.AI | San Francisco | $260k – $320k a year |
+| [Support Engineer](https://midas-tools.pages.dev/job/0on8lnz4i0o/) | GSB Solutions | Ada, Michigan, United States | $30 – $32 an hour |
+| [Engineering Intern](https://midas-tools.pages.dev/job/0qf8q111zta/) | Toole Design Group LLC | Seattle, WA, United States | $25 – $32 an hour |
+| [Radar Phased Array Engineer I](https://midas-tools.pages.dev/job/1090svk767d/) | Rocket Lab Corporation | Long Beach, CA | $88k – $121k a year |
+| [Senior Solutions Engineer, Contracts](https://midas-tools.pages.dev/job/0ril6ic6qfs/) | Turquoise Health | Remote | $145k – $170k a year |
+| [Senior Director of Field Engineering & Operations](https://midas-tools.pages.dev/job/16nyhx1buzs/) | Dynamic Eco Home | Richardson, TX | $200k – $250k a year |
+| [Senior Staff NPI Manufacturing Engineer](https://midas-tools.pages.dev/job/0ah4472bij0/) | Halo Industries, Inc. | Santa Clara, CA, United States | $150k – $180k a year |
+| [Head of Manufacturing Engineering](https://midas-tools.pages.dev/job/1totumx1a5y/) | Foundational Industries | San Francisco Bay Area | $150k – $250k a year |
+| [Engineer- Manufacturing/Tooling](https://midas-tools.pages.dev/job/11hdto4byui/) | Shively Diversified Management Services | Toledo, OH, United States | not published |
+| [Application Engineer 4](https://midas-tools.pages.dev/job/10924oub2tm/) | Wyetech | Annapolis Junction, MD, United States | $91.22 – $123.52 an hour |
+| [Senior Equipment Engineer (Semiconductor)](https://midas-tools.pages.dev/job/0j47iw5k49u/) | Halo Industries, Inc. | Santa Clara, CA, United States | $110k – $125k a year |
+| [Solutions Engineer, Ledger](https://midas-tools.pages.dev/job/1yvxtf6hi1z/) | Formance | New York | $160k – $200k a year |
+| [IT Architect (m/w/d)](https://midas-tools.pages.dev/job/107769523yp/) | Proact Deutschland GmbH | Office Nürnberg | not published |
+| [Senior QPU Design Engineer](https://midas-tools.pages.dev/job/1wf6jm5hfix/) | IonQ | Bothell, Washington, United States | $124k – $186k a year |
+| [Engineer, Power Plant Control](https://midas-tools.pages.dev/job/0ud60h393oa/) | Power Factors | Boston, MA, United States | not published |
 | [Sr. IT Engineer - Networking](https://midas-tools.pages.dev/job/1v94h6w1xkj/) | SHI | US - TX - Fort Worth Warehouse | $120k – $180k a year |
 | [Professional Land Surveyor Grapevine, TX](https://midas-tools.pages.dev/job/0kkx2gt5syn/) | Blew & Associates, P.A. | Grapevine, TX, United States | not published |
-| [Manufacturing Engineer, NPI](https://midas-tools.pages.dev/job/1cxqro2j66d/) | THE BOT COMPANY | San Francisco | $200k – $350k a year |
-| [DevSecOps Engineer](https://midas-tools.pages.dev/job/08pz1c9hw2z/) | Linero | New York City | $200k – $300k a year |
-| [Founding Customer Success Engineer](https://midas-tools.pages.dev/job/0c83d2r8k5x/) | Tracebit | New York | $140k – $180k a year |
-| [Manufacturing Engineer](https://midas-tools.pages.dev/job/19qnd3z5zh2/) | Winbro Group Technologies | Rock Hill, SC, United States | not published |
-| [Field Service Engineer - North](https://midas-tools.pages.dev/job/0kntkx5lvay/) | Winbro Group Technologies | Springfield, OH, United States | not published |
-| [Senior RAG Engineer](https://midas-tools.pages.dev/job/0rlgzf7l5ig/) | Newcode.ai | Oslo, Norway | not published |
-| [Salesforce Engineer Intern](https://midas-tools.pages.dev/job/10mprcn3v0f/) | Lucid Motors | Amsterdam, NH | not published |
-| [Senior Legal Engineer](https://midas-tools.pages.dev/job/0uqehwk8cwy/) | Newcode.ai | New York, NY, United States | not published |
-| [Licensed Land Surveyor](https://midas-tools.pages.dev/job/1t2q7ss5y2d/) | Hire Resolve.com | Hillsborough, NJ, United States | $110k – $140k a year |
-| [Electrical Engineer, US Codes & Design Validation](https://midas-tools.pages.dev/job/1fccynpk8fl/) | Runware | New York, NY, United States | not published |
-| [Supply Chain Engineer Internship - Summer 2027](https://midas-tools.pages.dev/job/1czglbm3yjk/) | Vital Lyfe | Los Angeles - Greater Area | $28 – $30 an hour |
-| [Customer Engineer, Inference Systems (Mid/Senior)](https://midas-tools.pages.dev/job/1e3t291jyvj/) | Positron AI | Remote (United States) | $160k – $270k a year |
-| [Senior Wire Harness Design Engineer](https://midas-tools.pages.dev/job/0qagxpb24do/) | Relativity Space | Colorado, USA | $132k – $198k a year |
-| [Junior Quality Engineer](https://midas-tools.pages.dev/job/0zii5w080ly/) | Epia Neuro | Alameda HQ | $75k – $95k a year |
-| [Senior Construction Engineer](https://midas-tools.pages.dev/job/1b75pmr9n9v/) | Harmony Homes | Las Vegas, NV, United States | not published |
-| [GTM Engineer](https://midas-tools.pages.dev/job/0fvghx4dnrl/) | LlamaIndex | San Francisco | $120k – $180k a year |
-| [Senior Substation SCADA Electrical Engineer](https://midas-tools.pages.dev/job/006gu68706e/) | Wade Trim | Midwest | not published |
-| [Manager, Solutions Engineer (Healthcare)](https://midas-tools.pages.dev/job/13ysaem1uz0/) | Netskope | United States | $185k – $293k a year |
 
 ## About the numbers
 

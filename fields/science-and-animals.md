@@ -1,6 +1,6 @@
 # Science and animals: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 17:09 UTC. 3,920 of 5,565 open jobs at 1,493 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-28 21:13 UTC. 3,931 of 5,549 open jobs at 1,519 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/science-and-animals](https://midas-tools.pages.dev/hiring/science-and-animals/)**
 
@@ -8,23 +8,26 @@ United States, updated 2026-12-27 17:09 UTC. 3,920 of 5,565 open jobs at 1,493 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Western Veterinary Partners | 328 | 274 | 2 days | 148 days |
-| Veterinary Emergency Group (VEG) | 227 | 191 | 4 days | over a year |
-| Ethos Veterinary Health | 255 | 183 | 3 days | 333 days |
-| Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | 140 | 131 | 16 days | 350 days |
-| Petfolk | 116 | 94 | 2 days | 360 days |
-| VetEvolve | 99 | 91 | 16 days | over a year |
-| Veterinary Practice Partners | 168 | 89 | 3 days | over a year |
-| DVM Focus | 85 | 85 | 65 days | 105 days |
-| Modern Animal | 74 | 73 | 25 days | over a year |
-| Veritas Veterinary Partners | 65 | 60 | 5 days | over a year |
+| Western Veterinary Partners | 327 | 275 | 4 days | 150 days |
+| Veterinary Emergency Group (VEG) | 227 | 191 | 5 days | over a year |
+| Ethos Veterinary Health | 255 | 183 | today | 335 days |
+| Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | 140 | 131 | 17 days | 351 days |
+| Petfolk | 116 | 94 | 4 days | 361 days |
+| VetEvolve | 99 | 91 | 17 days | over a year |
+| Veterinary Practice Partners | 168 | 89 | 4 days | over a year |
+| DVM Focus | 85 | 85 | 66 days | 106 days |
+| Modern Animal | 74 | 73 | 26 days | over a year |
+| Veritas Veterinary Partners | 65 | 59 | today | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Wildlife Service Manager](https://midas-tools.pages.dev/job/19tnqxded7m/) | Thomas Pest Services | Albany, NY, United States | $70k – $80k a year |
+| [Laboratory Manager](https://midas-tools.pages.dev/job/0zozgn9lper/) | Optima Medical | Prescott Valley, Arizona | not published |
+| [Veterinary Business Partner](https://midas-tools.pages.dev/job/12o0u6w9wrc/) | Petfolk | San Antonio, TX | not published |
+| [Veterinary Technician](https://midas-tools.pages.dev/job/1picedeb3g4/) | Western Veterinary Partners | Stuart, FL | $21 – $23 an hour |
 | [Environmental Specialist](https://midas-tools.pages.dev/job/1jn8imc0rb0/) | LG Electronics | Clarksville, TN | not published |
-| [Native Arabic Speakers from Saudi Arabia in NYC: Paid In-Person Research Study](https://midas-tools.pages.dev/job/0onn8d1iflw/) | Mindrift | New York, United States | not published |
 | [Veterinary Technician](https://midas-tools.pages.dev/job/1onpetj3dsq/) | Petroglyph & Coronado Pet Hospitals | Albuquerque, NM, United States | not published |
 | [Laboratory Supervisor](https://midas-tools.pages.dev/job/0ru0h3l1wop/) | Izzio Artisan Bakery LLC | Thornton, CO, United States | $36 – $38 an hour |
 | [Laboratory Supervisor](https://midas-tools.pages.dev/job/09zq31qe6vs/) | Izzio Artisan Bakery LLC | Louisville, CO, United States | $36 – $38 an hour |
@@ -40,9 +43,6 @@ United States, updated 2026-12-27 17:09 UTC. 3,920 of 5,565 open jobs at 1,493 e
 | [Environmental Specialist](https://midas-tools.pages.dev/job/0wnifypbtpj/) | Triumvirate Environmental | Melrose Park, IL | not published |
 | [Senior Scientist - High Power Microwave](https://midas-tools.pages.dev/job/0vr2xut3s4q/) | GRVTY | Albuquerque, New Mexico, United States | not published |
 | [Registered Veterinary Technician (RVT)](https://midas-tools.pages.dev/job/0sak1mv5thy/) | Western Veterinary Partners | Batavia, OH | $22 – $26 an hour |
-| [Veterinary Technician - Ophthalmology](https://midas-tools.pages.dev/job/0ov88r879k6/) | Ethos Veterinary Health | San Diego, CA, United States | $24 – $48 an hour |
-| [Scientist, Protein Biophysics](https://midas-tools.pages.dev/job/0j70xm7jren/) | Terray Therapeutics, Inc. | Monrovia, CA | $140k – $180k a year |
-| [Veterinary Technician](https://midas-tools.pages.dev/job/07be25oa6b2/) | Western Veterinary Partners | Phoenix, AZ | $19 – $24 an hour |
 
 ## About the numbers
 

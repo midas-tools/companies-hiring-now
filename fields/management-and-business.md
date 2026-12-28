@@ -1,6 +1,6 @@
 # Management and business: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 17:09 UTC. 18,566 of 29,766 open jobs at 9,192 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-28 21:13 UTC. 18,833 of 29,867 open jobs at 9,575 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/management-and-business](https://midas-tools.pages.dev/hiring/management-and-business/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-27 17:09 UTC. 18,566 of 29,766 open jobs at 9,192
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| EōS Fitness | 1,030 | 1,023 | 9 days | over a year |
-| House Buyers of America | 244 | 244 | 129 days | over a year |
-| Crunch Fitness - CR Holdings | 240 | 198 | 8 days | 364 days |
-| SpaceX | 251 | 142 | 5 days | 212 days |
-| Carvana | 255 | 141 | 3 days | over a year |
-| Anduril Industries | 191 | 133 | 4 days | over a year |
-| Joy Memories | 131 | 131 | 54 days | 110 days |
-| Cgsfederal | 118 | 118 | 218 days | 319 days |
-| Veeva | 107 | 103 | 24 days | over a year |
-| Tsmg | 96 | 96 | 80 days | over a year |
+| EōS Fitness | 1,030 | 1,023 | 10 days | over a year |
+| House Buyers of America | 244 | 244 | 131 days | over a year |
+| Crunch Fitness - CR Holdings | 239 | 197 | 10 days | 358 days |
+| Carvana | 253 | 142 | 4 days | over a year |
+| SpaceX | 251 | 142 | 6 days | 213 days |
+| Anduril Industries | 191 | 133 | 5 days | over a year |
+| Joy Memories | 131 | 131 | 55 days | 111 days |
+| Veeva | 107 | 103 | 25 days | over a year |
+| WealthBridge Financial Group | 107 | 94 | today | 300 days |
+| National Water Services | 76 | 71 | 7 days | 363 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Lead Budtender - High Plainz Strains of Fort Lupton](https://midas-tools.pages.dev/job/0dx2r4kgp6a/) | Nature's Herbs and Wellness / High Plai… | Fort Lupton, CO, United States | not published |
-| [Winter / Spring Intern - Venue Operations](https://midas-tools.pages.dev/job/12w61e9aapk/) | New York City Ballet | New York, United States | not published |
-| [Daytime Car Wash Attendant - Leeds/Moody](https://midas-tools.pages.dev/job/0fuav4xk9as/) | Raindrop Car Wash | Leeds, Alabama, United States | not published |
-| [Survey Technician (Crew Chief)](https://midas-tools.pages.dev/job/16yfgmiixf4/) | Blew & Associates, P.A. | United States | not published |
-| [Senior Director, Forward Deployed Engineering](https://midas-tools.pages.dev/job/188g4vy81da/) | Fin | Chicago, Illinois | $319.5k – $390k a year |
-| [Partner Manager LATAM](https://midas-tools.pages.dev/job/19cqp0m1p01/) | N8n | Massachusetts, United States | $225k – $302.5k a year |
-| [VP, Engineering](https://midas-tools.pages.dev/job/1hikjkik2ff/) | Banyan Software | Denver, CO, USA | $160k – $200k a year |
-| [VP, Data Center Power & Site Development](https://midas-tools.pages.dev/job/1c572yab6f9/) | Lambda | Remote, USA | $400k – $500k a year |
-| [Senior Vice President, Partner Relations](https://midas-tools.pages.dev/job/0hukadxh5ds/) | Ensemble | United States | not published |
-| [Family Program Site Manager](https://midas-tools.pages.dev/job/0aunn0h55ec/) | Vision House | Renton, WA, United States | $32 – $35 an hour |
-| [Corporate Development Associate](https://midas-tools.pages.dev/job/02o0vgmkv0f/) | Solen Software Group | Toronto, ON, Canada | not published |
-| [Head of Search](https://midas-tools.pages.dev/job/1o7fq94gg66/) | Argyle | US (Remote) | $120k – $140k a year |
-| [Business Analyst Intern](https://midas-tools.pages.dev/job/0gx70ixaj9y/) | Lucid Motors | Amsterdam, NH | not published |
-| [Senior Technology Alliances Manager](https://midas-tools.pages.dev/job/0uwyrd8l8it/) | Sprout Social | Remote US | $192k – $316k a year |
-| [Senior Technology Alliances Manager](https://midas-tools.pages.dev/job/1awwedu2g3t/) | Sprout General Referrals | Remote US | $192k – $316k a year |
-| [Head of Forward Deployed Engineering](https://midas-tools.pages.dev/job/0uz6kcomacp/) | Newcode.ai | Chicago, IL, United States | not published |
-| [Director, Pricing & Monetization](https://midas-tools.pages.dev/job/1d856c9dcm5/) | TeamViewer Germany GmbH | London, United Kingdom | not published |
-| [Senior Continuous Improvement Consultant - New York, USA](https://midas-tools.pages.dev/job/1phyazydsfs/) | Helprise | New York, NY, United States | not published |
-| [Senior Business Analyst](https://midas-tools.pages.dev/job/14rwtao7w6x/) | Fortuna Business Management Consulting | Sacramento, CA, United States | not published |
-| [Senior Director, CX Business and Innovation](https://midas-tools.pages.dev/job/01msq1ee7d1/) | EDB | Remote - United States | not published |
+| [Manager, Consumer Products Licensing](https://midas-tools.pages.dev/job/1oo7zxwmbcp/) | PocketWatch, Inc. | Los Angeles, CA or New York City, NY, U… | $95k – $110k a year |
+| [Temporary Senior Insights Analyst, Collaborative Journalism](https://midas-tools.pages.dev/job/1wdg7w71az2/) | NPR | Remote | $99.4k – $113.5k a year |
+| [Full- Time Team Lead](https://midas-tools.pages.dev/job/0mvgpefda8k/) | Sky Zone | Torrance, CA | not published |
+| [Property Manager](https://midas-tools.pages.dev/job/0evqkatblhx/) | United Property Associates | Norfolk, Virginia, United States | not published |
+| [Baleen Events Manager](https://midas-tools.pages.dev/job/0otf34v1oih/) | LaPlaya Beach & Golf Resort, a Noble Ho… | Naples, FL, United States | $60k – $65k a year |
+| [Front/Service Lead](https://midas-tools.pages.dev/job/1uqswx4joaa/) | Tokyo Joes LLC | Mesa, AZ, United States | not published |
+| [Front/Service Lead](https://midas-tools.pages.dev/job/12h1nq6hkfq/) | Tokyo Joes LLC | Lakewood, CO, United States | not published |
+| [Quality Inspection Technician](https://midas-tools.pages.dev/job/1ozi5ph2w2f/) | Invinity | 2793 Loker Ave W Carlsbad, CA | $30 – $32 an hour |
+| [Part-Time Estate Sale & Online Auction Associate](https://midas-tools.pages.dev/job/0weft50clvq/) | Caring Transitions | San Francisco, CA, United States | not published |
+| [Director, IT](https://midas-tools.pages.dev/job/07ff7wb73xx/) | Shipfusion | Carol Stream, Illinois, United States | $140k – $180k a year |
+| [Team Lead](https://midas-tools.pages.dev/job/0ms5lfd9d65/) | Premier Marine | Big Lake, MN, United States | not published |
+| [Business Operations](https://midas-tools.pages.dev/job/0oly4yndjcr/) | Stripe | San Francisco, CA | $124k – $186k a year |
+| [Lead Auto Body Technician ($6,000 Bonus) - Rio Linda, CA](https://midas-tools.pages.dev/job/1y7o6qj0hem/) | Carvana | Rio Linda, California | $31 – $39 an hour |
+| [Home Care Director of Operations](https://midas-tools.pages.dev/job/1rehjtj2o8k/) | BAYADA Home Health Care | Greenville, NC 27833 | not published |
+| [Bilingual English and Spanish Store Team Leader (R14388)](https://midas-tools.pages.dev/job/1hq2k1kh69p/) | Oportun | Compton, CA | $24 – $28 an hour |
+| [2027 Business Operations Intern](https://midas-tools.pages.dev/job/0k94d8plowp/) | LA Clippers | Inglewood, CA | not published |
+| [2027 Business Operations Intern - Sustainability](https://midas-tools.pages.dev/job/0im6tnijl37/) | LA Clippers | Inglewood, CA | not published |
+| [Store Supervisor (Full-Time)](https://midas-tools.pages.dev/job/0bt3y7hh7q6/) | STUDS | 1623 West Snow Circle Tampa, FL 33606 | not published |
+| [Cultivation Associate](https://midas-tools.pages.dev/job/1onuz3llazx/) | Curaleaf | Mt. Dora, FL | not published |
+| [Product Strategy & Operations, Crypto S&O](https://midas-tools.pages.dev/job/0u2uwrzf120/) | Stripe | New York, NY | $161.6k – $238.7k a year |
 
 ## About the numbers
 

@@ -1,6 +1,6 @@
 # Projects and product: employers with jobs open 30 days or more
 
-United States, updated 2026-12-27 17:09 UTC. 6,125 of 8,947 open jobs at 3,874 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-28 21:13 UTC. 6,101 of 8,929 open jobs at 3,960 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/projects-and-product](https://midas-tools.pages.dev/hiring/projects-and-product/)**
 
@@ -8,21 +8,32 @@ United States, updated 2026-12-27 17:09 UTC. 6,125 of 8,947 open jobs at 3,874 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Anduril Industries | 120 | 91 | 8 days | over a year |
-| Michels Corporation | 75 | 68 | 8 days | over a year |
-| Veeva | 72 | 67 | 15 days | over a year |
-| Cgsfederal | 61 | 61 | 53 days | 302 days |
-| Loenbro | 51 | 36 | 3 days | over a year |
-| Langan Engineering & Environmental Services | 41 | 34 | 9 days | 187 days |
-| Atwell, LLC | 39 | 31 | 17 days | 339 days |
-| Consigli Construction | 32 | 30 | 16 days | 353 days |
-| Primee | 32 | 28 | 11 days | over a year |
-| Stripe | 33 | 27 | 8 days | 339 days |
+| Anduril Industries | 120 | 91 | 9 days | over a year |
+| Michels Corporation | 74 | 67 | 10 days | over a year |
+| Veeva | 72 | 67 | 16 days | over a year |
+| Loenbro | 50 | 35 | 4 days | over a year |
+| Langan Engineering & Environmental Services | 41 | 34 | 10 days | 188 days |
+| Atwell, LLC | 39 | 31 | 19 days | 340 days |
+| Consigli Construction | 32 | 30 | 17 days | 355 days |
+| Primee | 32 | 28 | 12 days | over a year |
+| Stripe | 33 | 27 | 9 days | 340 days |
+| Databricks | 26 | 26 | 34 days | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Founding Product Manager - US Remote](https://midas-tools.pages.dev/job/0iw3zt7g8xo/) | VOIZE | Remote - USA | $170k – $200k a year |
+| [Implementation Manager - Enterprise](https://midas-tools.pages.dev/job/1n9gdu4jcwg/) | CLEAR - Corporate | New York, New York, United States | $130k – $170k a year |
+| [Kupuna Program Coordinator](https://midas-tools.pages.dev/job/1d20ejpbdd5/) | YMCA of Honolulu | Kailua, HI, United States | $21.5 – $23.5 an hour |
+| [Program Manager](https://midas-tools.pages.dev/job/1r38hiq98aj/) | SunStrong Management, LLC | United States | not published |
+| [Senior Product Manager](https://midas-tools.pages.dev/job/09d70zq6gzl/) | Tripledot Studios | Dallas | $120k – $140k a year |
+| [Program Manager](https://midas-tools.pages.dev/job/0pqik75ijo5/) | Foundational Industries | San Francisco Bay Area | $65 – $85 an hour |
+| [Lending Product Owner-Senior](https://midas-tools.pages.dev/job/1txpzsk4dec/) | Sunward Federal Credit Union | Albuquerque, NM, United States | $83.5k – $104.4k a year |
+| [Sustainability Program Manager (6402)](https://midas-tools.pages.dev/job/03rzdx92dp1/) | itD Tech | San Jose | not published |
+| [Implementation Executive - AMER](https://midas-tools.pages.dev/job/1dmqvsw8qdu/) | Evotix Limited | US - Remote | $55k – $70k a year |
+| [Product Specialist](https://midas-tools.pages.dev/job/0d7nc4c8nzu/) | Sarasota Ford | Sarasota, FL, United States | not published |
+| [(Senior) Product Manager (m/f/d) - zvoove Insights](https://midas-tools.pages.dev/job/0he9ga9e2y2/) | zvoove Group GmbH | DE München | not published |
 | [Project Manager / Senior Project Manager](https://midas-tools.pages.dev/job/0xzmji3ibzw/) | Forbes Bros. Group of Companies | Salt Lake City, Utah | $120k – $160k a year |
 | [Program Manager](https://midas-tools.pages.dev/job/03q7brn8mdv/) | Synectic Solutions Inc | Norco, CA, United States | $150k – $165k a year |
 | [Project Coordinator / Program Manager Support](https://midas-tools.pages.dev/job/12ay6ke89x8/) | Synectic Solutions Inc | Norco, CA, United States | $88k – $106k a year |
@@ -32,17 +43,6 @@ United States, updated 2026-12-27 17:09 UTC. 6,125 of 8,947 open jobs at 3,874 e
 | [Project Manager](https://midas-tools.pages.dev/job/1eqkmvxb112/) | Fortuna Business Management Consulting | Sacramento, CA, United States | not published |
 | [Senior Product Manager, Pricing](https://midas-tools.pages.dev/job/0els6dt37dz/) | Nivoda | NYC | $180k – $225k a year |
 | [Senior Product Manager, Fulfilment](https://midas-tools.pages.dev/job/17wh5wshug5/) | Nivoda | Amsterdam | $180k – $225k a year |
-| [Principal Product Manager - Domain PM](https://midas-tools.pages.dev/job/1i4wrtolryk/) | INTERFACE.AI | San Francisco | $300k – $330k a year |
-| [Senior Product Manager](https://midas-tools.pages.dev/job/0f6szg0gphx/) | INTERFACE.AI | San Francisco | $180k – $215k a year |
-| [Senior Technical Project Manager](https://midas-tools.pages.dev/job/141zxch29qb/) | Motivo | Rancho Dominguez, CA | $125k – $140k a year |
-| [Internship – Technical Product Management](https://midas-tools.pages.dev/job/0dy5ftaii5v/) | QuEra Computing, Inc. | Boston, MA, USA | not published |
-| [Program Manager, Paducah](https://midas-tools.pages.dev/job/1cn3o4f2zka/) | General Matter | Paducah, KY | $130k – $180k a year |
-| [Sr. Project Manager - Public Works](https://midas-tools.pages.dev/job/1078jp3ftm5/) | Atwell, LLC | Mill Creek, Washington, United States | $125k – $170k a year |
-| [Civil Project Manager - Land Development](https://midas-tools.pages.dev/job/0zmoif91s1o/) | Atwell, LLC | Phoenix, Arizona, United States | not published |
-| [Program Manager](https://midas-tools.pages.dev/job/0oy8od6hj3s/) | Octant Bio | Emeryville, California, United States | $150k – $185k a year |
-| [Sr Technical Product Manager, Platform](https://midas-tools.pages.dev/job/02j3pgt1vmu/) | Sunwave Health | United States | not published |
-| [Information Assurance Specialist Project Manager - TS/SCI](https://midas-tools.pages.dev/job/1t6a2r51hm0/) | Essnova Solutions, Inc. | Silver Spring, MD, United States | not published |
-| [Real Estate Project Coordinator](https://midas-tools.pages.dev/job/00mrujtclof/) | ALO | Beverly Hills, California, United States | $85k – $95k a year |
 
 ## About the numbers
 
