@@ -1,6 +1,6 @@
 # Healthcare: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 37,470 of 65,414 open jobs at 5,867 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 38,547 of 68,733 open jobs at 6,225 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/healthcare](https://midas-tools.pages.dev/hiring/healthcare/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-28 21:13 UTC. 37,470 of 65,414 open jobs at 5,867
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| BAYADA Home Health Care | 2,151 | 914 | 3 days | over a year |
-| LifeStance | 1,413 | 721 | 4 days | 270 days |
-| Upstream Rehabilitation | 1,088 | 590 | 2 days | over a year |
-| Commonwealth Medical Services | 657 | 550 | 6 days | 364 days |
-| Moffitt | 488 | 360 | today | 187 days |
-| BlueSky Telepsych | 409 | 354 | 2 days | over a year |
-| FeldCare Connects | 504 | 349 | 3 days | 151 days |
-| Lyra Health | 327 | 301 | 6 days | over a year |
-| Harmony United Psychiatric Care | 353 | 285 | today | 265 days |
-| VitalCaring Group | 353 | 284 | today | 318 days |
+| BAYADA Home Health Care | 2,151 | 923 | 4 days | over a year |
+| LifeStance | 1,412 | 712 | today | 271 days |
+| Upstream Rehabilitation | 1,088 | 590 | 3 days | over a year |
+| Commonwealth Medical Services | 660 | 549 | today | 360 days |
+| Moffitt | 510 | 376 | 1 day | 189 days |
+| BlueSky Telepsych | 409 | 354 | 3 days | over a year |
+| FeldCare Connects | 507 | 344 | today | 152 days |
+| Lyra Health | 324 | 298 | 7 days | over a year |
+| Harmony United Psychiatric Care | 353 | 281 | today | 266 days |
+| VitalCaring Group | 358 | 280 | today | 319 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Medical Assistant (MA) - Temple, TX](https://midas-tools.pages.dev/job/0e3cjtvl3h8/) | Total Primary Care | Temple, TX, United States | not published |
-| [Central Sterile Processing Technician (CSPT) Full Time](https://midas-tools.pages.dev/job/17pjwl42nlk/) | Athens Orthopedic Clinic Ambulator | Athens, GA, United States | not published |
-| [Patient Care Associate- 4 Doctors](https://midas-tools.pages.dev/job/1x9br4n8fyt/) | Montefiore | 160 North Midland Avenue | not published |
-| [Occupational Therapist - 10 hrs/week, flexible \[evening & weekends\]](https://midas-tools.pages.dev/job/13f6yvjdnqe/) | ADAPT Community Network | Staten Island, NY, United States | $50 – $60 an hour |
-| [Pediatric Physical Therapist - Brooklyn](https://midas-tools.pages.dev/job/0gk18793fnm/) | ADAPT Community Network | Brooklyn, NY, United States | not published |
-| [Hospice RN Case Manager](https://midas-tools.pages.dev/job/0kbx4ze85jt/) | Grace Hospice | Twin Cities, MN, United States | $83k – $95k a year |
-| [PRN Pharmacist](https://midas-tools.pages.dev/job/10jozlubzs2/) | PurposeMed | San Antonio, Texas | $70 – $75 an hour |
-| [RN Field Educator - Home Health](https://midas-tools.pages.dev/job/0kr5qibegd6/) | BAYADA Home Health Care | Littleton, CO 80120 | not published |
-| [Registered Nurse - RN Home Visits](https://midas-tools.pages.dev/job/0feczza8u5u/) | BAYADA Home Health Care | Denver, CO 80222 | $58 – $63 an hour |
-| [Director of Clinical Services (LPN/RN)(Full-Time) - Walnut Ridge](https://midas-tools.pages.dev/job/1kfm9e89eox/) | Navion Senior Solutions | Walnut Cove, NC, United States | not published |
-| [Full-Time Family Nurse Practitioner - Bloomfield, NJ Urgent Care](https://midas-tools.pages.dev/job/0c5cj9mcfqg/) | Urgent Care Physicians of New Jersey LLC | Bloomfield, NJ, United States | not published |
-| [Registered Nurse (RN) - Urgent Care](https://midas-tools.pages.dev/job/0czvdm41jqc/) | ConvenientMD | Falmouth, Massachusetts, United States | $35.48 – $48 an hour |
-| [Physical Therapy Technician - PRN](https://midas-tools.pages.dev/job/14arsf7086r/) | Upstream Rehabilitation | Waxhaw, NC | not published |
-| [Certified Nursing Assistant CNA](https://midas-tools.pages.dev/job/1jykiu59wvv/) | Cassia | Maple Plain, MN, United States | $22.6 – $24.96 an hour |
-| [Full and Part time Hospice Registered Nurse or Licensed Practical Nurse](https://midas-tools.pages.dev/job/0ahjbarjr4i/) | AdvisaCare | Bay City, MI, United States | not published |
-| [Full and part time Hospice Certified Nursing Assistant](https://midas-tools.pages.dev/job/0t22xib5qhc/) | AdvisaCare | Saginaw, MI, United States | not published |
-| [Board-Certified Behavior Analyst (BCBA) - In Clinic](https://midas-tools.pages.dev/job/0j6cshb6nb8/) | Helping Hands Family | 560 Van Reed Rd, Wyomissing, PA 19610 | $80k – $95k a year |
-| [Lead Board-Certified Behavior Analyst (BCBA) - In Clinic](https://midas-tools.pages.dev/job/0o97a9o0mud/) | Helping Hands Family | 560 Van Reed Rd, Wyomissing, PA 19610 | $80k – $95k a year |
-| [Patient Care Coordinator](https://midas-tools.pages.dev/job/0t09sai3zvw/) | Upstream Rehabilitation | Walterboro, SC | not published |
-| [Clinical Research Assistant](https://midas-tools.pages.dev/job/09w0s7vg9a3/) | Adams Clinical | Dallas, TX | $19 – $24 an hour |
+| [Occupational Therapy Assistant (COTA) - Skilled Nursing](https://midas-tools.pages.dev/job/0ex0me58jy8/) | Concept Rehab & Engage Consulting | Willoughby, OH, United States | not published |
+| [Full Time RN (Registered Nurse)](https://midas-tools.pages.dev/job/0wksweq4lc2/) | BAYADA Home Health Care | Paterson, NJ 07501 | not published |
+| [RN (Registered Nurse)](https://midas-tools.pages.dev/job/1dphtgwfmmp/) | BAYADA Home Health Care | Englewood, NJ 07631 | not published |
+| [Primary Therapist, PRN](https://midas-tools.pages.dev/job/1fl4uofacoh/) | Eating Recovery Center | IL-Northbrook | not published |
+| [Pharmacy Technician - Patient Care](https://midas-tools.pages.dev/job/1ovrmplm26e/) | Pixel Care | Austin, TX, United States | not published |
+| [Health Information Specialist I - Remote](https://midas-tools.pages.dev/job/0wzosjw4cep/) | Datavant | Boise, Idahjo | $15 an hour |
+| [Health Information Specialist I - (Corpus Christi, TX)](https://midas-tools.pages.dev/job/0ybuswi6zpz/) | Datavant | Corpous Christi, Texas | $15 an hour |
+| [Registered Nurse II (RN) - CVICU](https://midas-tools.pages.dev/job/122l7fz0b5n/) | Houston Methodist | HM Texas Medical Center - Walter Tower | not published |
+| [Registered Nurse (II) RN - Pulmonary & Hypertension](https://midas-tools.pages.dev/job/0qacanjlwz5/) | Houston Methodist | HM Texas Medical Center - Dunn Tower | not published |
+| [LPN- 2nd shift](https://midas-tools.pages.dev/job/1tg8xhm9j99/) | Martinsburg Operations LLC | Martinsburg, West Virginia | not published |
+| [CNA, Part-time](https://midas-tools.pages.dev/job/10n5lmu780f/) | (Patewood Post Acute) Greenville Commun… | Patewood Post Acute | $17 – $18 an hour |
+| [CNA, Part-Time](https://midas-tools.pages.dev/job/1f3xtt2i38u/) | (Linley Park Post Acute) Anderson Commu… | Linley Park Post Acute | $18 – $20 an hour |
+| [Certified Nursing Assistant (CNA)](https://midas-tools.pages.dev/job/1jhin80d4gv/) | (Linley Park Post Acute) Anderson Commu… | Linley Park Post Acute | $17 – $18 an hour |
+| [CNA - FT - H](https://midas-tools.pages.dev/job/1dyyb718zg7/) | (San Diego Post Acute) Pepperbush Holdi… | San Diego Post Acute | $21 – $24 an hour |
+| [RN - Toledo Hospital - Emergency Center](https://midas-tools.pages.dev/job/1hs1t8u6bjy/) | ProMedica | Toledo | not published |
+| [RN - Fremont Memorial Hospital - Emergency Center](https://midas-tools.pages.dev/job/1565pxpc7lz/) | ProMedica | Fremont | not published |
+| [Patient Discharge Specialist (68)](https://midas-tools.pages.dev/job/0ucda0q55p3/) | Springfield Memorial Hospital | Springfield Memorial Hospital | not published |
+| [Nurse Consultant – Head Start Program Support](https://midas-tools.pages.dev/job/12bizp14pg6/) | Peers & Partners Inc | Washington, District of Columbia, Unite… | not published |
+| [Licensed Therapist](https://midas-tools.pages.dev/job/0r2yalt8q61/) | Trusted Results Therapy Group | North Myrtle Beach, South Carolina, Uni… | $30 – $55 an hour |
+| [Licensed Clinical Therapist](https://midas-tools.pages.dev/job/0eflbvx67hu/) | Trusted Results Therapy Group | Myrtle Beach, South Carolina, United St… | $30 – $55 an hour |
 
 ## About the numbers
 

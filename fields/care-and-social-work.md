@@ -1,6 +1,6 @@
 # Care and social work: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 5,796 of 11,734 open jobs at 1,716 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 5,824 of 12,312 open jobs at 1,800 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/care-and-social-work](https://midas-tools.pages.dev/hiring/care-and-social-work/)**
 
@@ -8,22 +8,23 @@ United States, updated 2026-12-28 21:13 UTC. 5,796 of 11,734 open jobs at 1,716 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Alpaca Health | 359 | 300 | 4 days | 194 days |
-| Centria Autism | 891 | 196 | 4 days | over a year |
-| BrightBridge ABA | 139 | 137 | 13 days | 352 days |
-| Healthy Kids Programs | 192 | 114 | 4 days | 51 days |
-| Acorn Health | 117 | 114 | 20 days | over a year |
-| Caring Senior Service | 167 | 102 | 4 days | 298 days |
-| ICBD | 157 | 101 | today | 328 days |
-| BAYADA Home Health Care | 220 | 92 | 3 days | over a year |
-| 365 Health Services | 99 | 87 | 4 days | 144 days |
-| Lighthouse Autism Center | 160 | 71 | today | 363 days |
+| Alpaca Health | 369 | 299 | today | 195 days |
+| Centria Autism | 895 | 196 | today | over a year |
+| BrightBridge ABA | 139 | 137 | 14 days | 353 days |
+| Acorn Health | 120 | 116 | today | over a year |
+| Healthy Kids Programs | 192 | 114 | 5 days | 52 days |
+| Caring Senior Service | 172 | 107 | today | 299 days |
+| ICBD | 158 | 101 | today | 329 days |
+| BAYADA Home Health Care | 220 | 92 | 4 days | over a year |
+| 365 Health Services | 99 | 87 | 5 days | 145 days |
+| Lighthouse Autism Center | 160 | 71 | 1 day | 364 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Behavior Technician Opportunity](https://midas-tools.pages.dev/job/18d3d4y6sdo/) | Building Block Resolutions | Claremont, California, United States | $22 – $25 an hour |
+| [CASE MANAGER PRN](https://midas-tools.pages.dev/job/0b7gtu6j58p/) | Moffitt | Magnolia Hospital | not published |
+| [Social Worker - Geriatric Care](https://midas-tools.pages.dev/job/1gxb457bhxo/) | Erickson | Springfield, VA | $68.9k – $89.1k a year |
 | [Registered Behavior Technician (RBT) – Streator](https://midas-tools.pages.dev/job/0y39u0ti0y0/) | Step Forward ABA | Streator, Illinois | $20 – $28 an hour |
 | [Registered Behavior Technician (RBT) – Woodridge](https://midas-tools.pages.dev/job/0kvkjrnhzrd/) | Step Forward ABA | Woodridge, Illinois | $20 – $28 an hour |
 | [Case Manager - Manhattan (Tues-Sat, 10am-6pm)](https://midas-tools.pages.dev/job/04n3dwg2rgr/) | ADAPT Community Network | New York, NY, United States | $28.34 – $29.43 an hour |
@@ -42,7 +43,6 @@ United States, updated 2026-12-28 21:13 UTC. 5,796 of 11,734 open jobs at 1,716 
 | [24-Hour Caregiver](https://midas-tools.pages.dev/job/14s7vmx5bm8/) | Caring Senior Service | Oak Island, NC, United States | not published |
 | [Case Manager \[FT\]](https://midas-tools.pages.dev/job/0awaekmm5hj/) | Community Resources for Justice | Boston, MA | $20 – $27 an hour |
 | [ABA Registered Behavior Technician - Coats, NC](https://midas-tools.pages.dev/job/09ttaypkl9j/) | Lighthouse CH | Coats, NC, United States | not published |
-| [ABA Registered Behavior Technician - Sanford, NC](https://midas-tools.pages.dev/job/00mgfukeu3a/) | Lighthouse CH | Pittsboro, NC, United States | not published |
 
 ## About the numbers
 

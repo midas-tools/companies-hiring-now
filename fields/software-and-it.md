@@ -1,6 +1,6 @@
 # Software and IT: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 20,042 of 27,240 open jobs at 5,706 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 20,044 of 27,597 open jobs at 5,783 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/software-and-it](https://midas-tools.pages.dev/hiring/software-and-it/)**
 
@@ -8,21 +8,24 @@ United States, updated 2026-12-28 21:13 UTC. 20,042 of 27,240 open jobs at 5,706
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| SpaceX | 805 | 572 | today | 240 days |
-| Anduril Industries | 642 | 497 | 4 days | over a year |
-| Accenture Federal Services | 416 | 344 | today | over a year |
-| OpenAI | 215 | 191 | 4 days | over a year |
-| Wyetech LLC | 186 | 186 | 103 days | over a year |
-| Wyetech | 204 | 152 | 5 days | 88 days |
-| Anthropic | 170 | 140 | 1 day | over a year |
-| Databricks | 149 | 139 | 5 days | over a year |
-| Palantir | 139 | 138 | 11 days | over a year |
-| Shield | 158 | 110 | today | 125 days |
+| SpaceX | 813 | 570 | today | 241 days |
+| Anduril Industries | 639 | 488 | today | over a year |
+| Accenture Federal Services | 412 | 342 | today | over a year |
+| OpenAI | 215 | 191 | 5 days | over a year |
+| Wyetech LLC | 186 | 186 | 104 days | over a year |
+| Wyetech | 207 | 151 | today | 89 days |
+| Anthropic | 170 | 140 | 2 days | over a year |
+| Databricks | 148 | 138 | 6 days | over a year |
+| Palantir | 139 | 138 | 12 days | over a year |
+| Shield | 156 | 107 | today | 126 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Site Reliability Engineer Technical Lead](https://midas-tools.pages.dev/job/0cruuez3dhk/) | Bright Vision Technologies | Plano, TX, United States | $100k – $150k a year |
+| [Front End Manager](https://midas-tools.pages.dev/job/03qmax584el/) | Brookshire's | Camden,AR - 1345 Hwy. 4 Spur Southwest | not published |
+| [Senior SharePoint Developer](https://midas-tools.pages.dev/job/1pgh4wve2ie/) | ServBeyond Solutions | Rockville, Maryland, United States | $90 – $95 an hour |
 | [Senior Systems Engineer, Vehicle Security](https://midas-tools.pages.dev/job/16c588vgefk/) | Waymo | Mountain View, CA, USA | $196k – $242k a year |
 | [Senior Software Engineer](https://midas-tools.pages.dev/job/0lcdvg6658j/) | Walrusfi | Remote (US) | $190k – $280k a year |
 | [Senior Infrastructure Engineer](https://midas-tools.pages.dev/job/1yns8fli329/) | Walrusfi | Remote (US) | $190k – $280k a year |
@@ -40,9 +43,6 @@ United States, updated 2026-12-28 21:13 UTC. 20,042 of 27,240 open jobs at 5,706
 | [Senior Software Engineer, Embedded (TS Cleared)](https://midas-tools.pages.dev/job/00n2p3k41p6/) | Apex Technology Inc | Los Angeles | $205k – $300k a year |
 | [Cybersecurity Analyst](https://midas-tools.pages.dev/job/1skwnmeg1br/) | TENEX | Kansas City, MO SOC | not published |
 | [Splunk SWE3 (DA) Software Engineer](https://midas-tools.pages.dev/job/0nq5ug150hh/) | Wyetech | Annapolis Junction, MD, United States | $95.15 – $128.85 an hour |
-| [Full-stack SMART Application Developer (Remote Opportunity)](https://midas-tools.pages.dev/job/0qymy4pa2ou/) | VetsEZ | Charleston, SC, United States | not published |
-| [Lead Security Engineer, Cloud Infrastructure](https://midas-tools.pages.dev/job/078u9hlbpze/) | Klaviyo | Boston, MA | $175.2k – $262.8k a year |
-| [Systems Engineer](https://midas-tools.pages.dev/job/17rjcrm97gk/) | Red Arch Solutions | Annapolis Junction, MD, United States | not published |
 
 ## About the numbers
 

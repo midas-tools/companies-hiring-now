@@ -1,6 +1,6 @@
 # Management and business: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 18,833 of 29,867 open jobs at 9,575 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 18,988 of 30,699 open jobs at 9,869 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/management-and-business](https://midas-tools.pages.dev/hiring/management-and-business/)**
 
@@ -8,23 +8,33 @@ United States, updated 2026-12-28 21:13 UTC. 18,833 of 29,867 open jobs at 9,575
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| EōS Fitness | 1,030 | 1,023 | 10 days | over a year |
-| House Buyers of America | 244 | 244 | 131 days | over a year |
-| Crunch Fitness - CR Holdings | 239 | 197 | 10 days | 358 days |
-| Carvana | 253 | 142 | 4 days | over a year |
-| SpaceX | 251 | 142 | 6 days | 213 days |
-| Anduril Industries | 191 | 133 | 5 days | over a year |
-| Joy Memories | 131 | 131 | 55 days | 111 days |
-| Veeva | 107 | 103 | 25 days | over a year |
-| WealthBridge Financial Group | 107 | 94 | today | 300 days |
-| National Water Services | 76 | 71 | 7 days | 363 days |
+| EōS Fitness | 1,030 | 1,023 | 11 days | over a year |
+| House Buyers of America | 244 | 244 | 132 days | over a year |
+| Crunch Fitness - CR Holdings | 244 | 197 | today | 359 days |
+| SpaceX | 257 | 142 | today | 214 days |
+| Carvana | 251 | 138 | today | over a year |
+| Anduril Industries | 192 | 133 | today | over a year |
+| Veeva | 107 | 103 | 26 days | over a year |
+| Joy Memories | 95 | 95 | 105 days | 112 days |
+| WealthBridge Financial Group | 107 | 94 | 1 day | 301 days |
+| Abercrombie | 91 | 89 | 14 days | 239 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Buffalo Wild Wings GO ~ Restaurant General Manager](https://midas-tools.pages.dev/job/0qotpjicdry/) | High 5 Hospitality LLC | Easton, MD, United States | $55k – $65k a year |
+| [Associate Executive Director](https://midas-tools.pages.dev/job/1w3imn18xq6/) | Ciel Huntington LLC | Janesville, WI, United States | not published |
+| [Director, Total Rewards](https://midas-tools.pages.dev/job/1u9u6cka41c/) | Ethos Life | Remote US | $200k – $300k a year |
+| [Mixing Supervisor](https://midas-tools.pages.dev/job/0t19z3k1wyy/) | Izzio Artisan Bakery LLC | Thornton, CO, United States | $70k – $90k a year |
+| [Lead Small Cell Technician - Balch Springs, TX](https://midas-tools.pages.dev/job/1q7p2h94xcz/) | Future Infrastructure, LLC | Balch Springs, TX | not published |
+| [Temporary Associate](https://midas-tools.pages.dev/job/17hw0or37nw/) | Tapestry | Albertville, Minnesota, USA (Albertvill… | not published |
+| [Bar Manager](https://midas-tools.pages.dev/job/1mdvcgggl4o/) | The Met Downtown | Cheyenne, Wyoming, United States | not published |
+| [Outside Operations](https://midas-tools.pages.dev/job/04blraia0pp/) | Jonathan's Landing Golf Club | Jupiter, FL, United States | $12 – $13 an hour |
 | [Manager, Consumer Products Licensing](https://midas-tools.pages.dev/job/1oo7zxwmbcp/) | PocketWatch, Inc. | Los Angeles, CA or New York City, NY, U… | $95k – $110k a year |
 | [Temporary Senior Insights Analyst, Collaborative Journalism](https://midas-tools.pages.dev/job/1wdg7w71az2/) | NPR | Remote | $99.4k – $113.5k a year |
+| [Care Partner](https://midas-tools.pages.dev/job/066l680l6af/) | HarborChase of Boynton | Boynton Beach, FL, United States | not published |
+| [Temporary Associate](https://midas-tools.pages.dev/job/06knfkyartu/) | Tapestry | Byron Center, Michigan, USA (Tanger Out… | not published |
 | [Full- Time Team Lead](https://midas-tools.pages.dev/job/0mvgpefda8k/) | Sky Zone | Torrance, CA | not published |
 | [Property Manager](https://midas-tools.pages.dev/job/0evqkatblhx/) | United Property Associates | Norfolk, Virginia, United States | not published |
 | [Baleen Events Manager](https://midas-tools.pages.dev/job/0otf34v1oih/) | LaPlaya Beach & Golf Resort, a Noble Ho… | Naples, FL, United States | $60k – $65k a year |
@@ -33,16 +43,6 @@ United States, updated 2026-12-28 21:13 UTC. 18,833 of 29,867 open jobs at 9,575
 | [Quality Inspection Technician](https://midas-tools.pages.dev/job/1ozi5ph2w2f/) | Invinity | 2793 Loker Ave W Carlsbad, CA | $30 – $32 an hour |
 | [Part-Time Estate Sale & Online Auction Associate](https://midas-tools.pages.dev/job/0weft50clvq/) | Caring Transitions | San Francisco, CA, United States | not published |
 | [Director, IT](https://midas-tools.pages.dev/job/07ff7wb73xx/) | Shipfusion | Carol Stream, Illinois, United States | $140k – $180k a year |
-| [Team Lead](https://midas-tools.pages.dev/job/0ms5lfd9d65/) | Premier Marine | Big Lake, MN, United States | not published |
-| [Business Operations](https://midas-tools.pages.dev/job/0oly4yndjcr/) | Stripe | San Francisco, CA | $124k – $186k a year |
-| [Lead Auto Body Technician ($6,000 Bonus) - Rio Linda, CA](https://midas-tools.pages.dev/job/1y7o6qj0hem/) | Carvana | Rio Linda, California | $31 – $39 an hour |
-| [Home Care Director of Operations](https://midas-tools.pages.dev/job/1rehjtj2o8k/) | BAYADA Home Health Care | Greenville, NC 27833 | not published |
-| [Bilingual English and Spanish Store Team Leader (R14388)](https://midas-tools.pages.dev/job/1hq2k1kh69p/) | Oportun | Compton, CA | $24 – $28 an hour |
-| [2027 Business Operations Intern](https://midas-tools.pages.dev/job/0k94d8plowp/) | LA Clippers | Inglewood, CA | not published |
-| [2027 Business Operations Intern - Sustainability](https://midas-tools.pages.dev/job/0im6tnijl37/) | LA Clippers | Inglewood, CA | not published |
-| [Store Supervisor (Full-Time)](https://midas-tools.pages.dev/job/0bt3y7hh7q6/) | STUDS | 1623 West Snow Circle Tampa, FL 33606 | not published |
-| [Cultivation Associate](https://midas-tools.pages.dev/job/1onuz3llazx/) | Curaleaf | Mt. Dora, FL | not published |
-| [Product Strategy & Operations, Crypto S&O](https://midas-tools.pages.dev/job/0u2uwrzf120/) | Stripe | New York, NY | $161.6k – $238.7k a year |
 
 ## About the numbers
 

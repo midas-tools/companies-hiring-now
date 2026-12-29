@@ -1,6 +1,6 @@
 # Skilled trades: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 17,811 of 27,932 open jobs at 5,827 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 18,224 of 28,983 open jobs at 6,120 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/skilled-trades](https://midas-tools.pages.dev/hiring/skilled-trades/)**
 
@@ -8,21 +8,28 @@ United States, updated 2026-12-28 21:13 UTC. 17,811 of 27,932 open jobs at 5,827
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Isuzu Veterans Apprenticeship Program (IVAP) | 301 | 301 | 171 days | 175 days |
-| TruBlue Home Service Ally | 301 | 291 | 2 days | 349 days |
-| ARCO Companies | 253 | 227 | 9 days | 128 days |
-| CentiMark Corporation | 386 | 185 | today | 318 days |
-| SpaceX | 272 | 175 | 4 days | 290 days |
-| Michels Corporation | 186 | 158 | 5 days | over a year |
-| Sila | 143 | 137 | 17 days | over a year |
-| Bath Concepts Independent Dealers | 197 | 136 | 5 days | 306 days |
-| Loenbro | 187 | 136 | 4 days | over a year |
-| Phillips Tank and Structure - Steel Valley Fabricators | 149 | 135 | today | 322 days |
+| Isuzu Veterans Apprenticeship Program (IVAP) | 301 | 301 | 172 days | 176 days |
+| TruBlue Home Service Ally | 301 | 291 | 3 days | 350 days |
+| ARCO Companies | 252 | 225 | today | 129 days |
+| CentiMark Corporation | 384 | 180 | today | 319 days |
+| SpaceX | 267 | 167 | today | 291 days |
+| Michels Corporation | 186 | 158 | 6 days | over a year |
+| Sila | 143 | 137 | 18 days | over a year |
+| Bath Concepts Independent Dealers | 197 | 136 | 6 days | 307 days |
+| Phillips Tank and Structure - Steel Valley Fabricators | 149 | 135 | 1 day | 323 days |
+| Loenbro | 180 | 131 | today | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Experienced Tire Tech / Fleet Service](https://midas-tools.pages.dev/job/1uqqgq11soz/) | Purcell Tire & Service Centers | RENO, NV, United States | $21 – $24 an hour |
+| [Auto Tech / Experienced Mechanic](https://midas-tools.pages.dev/job/1m5by7acol7/) | Purcell Tire & Service Centers | Monroe, WA, United States | $52k – $90k a year |
+| [Weekend Sign Installer](https://midas-tools.pages.dev/job/09bu3936wj3/) | Mark Bray Enterprises - Weekend Directi… | zephyrhills, FL, United States | $70 – $300 a week |
+| [Laborer/Driver - Houston, TX](https://midas-tools.pages.dev/job/04re3tvcmop/) | Future Infrastructure, LLC | Houston, TX | not published |
+| [Laborer Tele/Cable](https://midas-tools.pages.dev/job/14wo1e68a9k/) | Future Infrastructure, LLC | Houston, TX | not published |
+| [Maintenance Team Member](https://midas-tools.pages.dev/job/0grm1u9979w/) | Ignite Adventure Park | Mesa, AZ, United States | not published |
+| [Installer - Commercial Equipment](https://midas-tools.pages.dev/job/1i3nzrumecm/) | Mullen Industrial Handling Corporation | Utica, NY, United States | not published |
 | [HVAC Brazer – 2nd Shift (Chillers)](https://midas-tools.pages.dev/job/0vv2i7vhsm2/) | Smardt | Phoenix, Arizona, United States | not published |
 | [A&P Mechanic](https://midas-tools.pages.dev/job/0g9rovvasn2/) | DST llc | Hagerstown, Maryland, United States | not published |
 | [Maintenance Technician](https://midas-tools.pages.dev/job/1ibtqvi6egt/) | Whisker | Juneau, WI, United States | not published |
@@ -35,14 +42,7 @@ United States, updated 2026-12-28 21:13 UTC. 17,811 of 27,932 open jobs at 5,827
 | [Automotive Quick Lube Technician / Oil Change Tech](https://midas-tools.pages.dev/job/1tbi86k09g2/) | Don Johnson Motors | Rice Lake, WI, United States | not published |
 | [Ford Certified Automotive Technician](https://midas-tools.pages.dev/job/00839ng0l66/) | Don Johnson's Cumberland Motors | Cumberland, WI, United States | not published |
 | [Senior Construction Project Manager](https://midas-tools.pages.dev/job/1kib9w7elxv/) | BH Properties | Phoenix, AZ, United States | not published |
-| [Experienced Automotive Technician](https://midas-tools.pages.dev/job/1bpj88eb945/) | Carvana | Winder , GA | $19 – $30 an hour |
 | [Licensed Residential Service Plumber (Journeyman or Master license Required)](https://midas-tools.pages.dev/job/1yll4rghxne/) | Valley Heating & Cooling | Decatur, AL, United States | not published |
-| [Heavy Equipment Shop Technician (Mechanic)](https://midas-tools.pages.dev/job/1911ldo04et/) | EquipmentShare | Haskell, TX (On-site) | not published |
-| [Heavy Equipment Field Technician (Mechanic)](https://midas-tools.pages.dev/job/0f04gqyk31l/) | EquipmentShare | Jacksonville, FL | not published |
-| [Waterproofing Sales Rep - Transition to Sewer Sales ($2,500 sign-on bonus)](https://midas-tools.pages.dev/job/02aav3yi6zp/) | J. Blanton Plumbing | Northbrook, IL, United States | not published |
-| [Director of Safety - Construction](https://midas-tools.pages.dev/job/1200nsx5fc5/) | Lee Construction Group, Inc. | Charlottesville, VA, United States | not published |
-| [Maintenance Technician](https://midas-tools.pages.dev/job/18ak7ecaxcz/) | Lefferts Investments | Miami Beach, FL, United States | not published |
-| [Superintendent](https://midas-tools.pages.dev/job/1as27le710a/) | Griffith Company | Los Angeles County, CA, United States | $130k – $200k a year |
 
 ## About the numbers
 

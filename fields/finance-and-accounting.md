@@ -1,6 +1,6 @@
 # Finance and accounting: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 9,225 of 15,119 open jobs at 5,483 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 9,278 of 15,504 open jobs at 5,654 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/finance-and-accounting](https://midas-tools.pages.dev/hiring/finance-and-accounting/)**
 
@@ -8,21 +8,27 @@ United States, updated 2026-12-28 21:13 UTC. 9,225 of 15,119 open jobs at 5,483 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| WealthBridge Financial Group | 189 | 156 | today | 279 days |
-| Coldwell Banker | 187 | 133 | 5 days | 119 days |
-| Metro Public Adjustment | 155 | 120 | 4 days | 249 days |
-| Novogradac & Company LLP | 153 | 103 | 5 days | 123 days |
-| GHJ | 116 | 95 | 4 days | over a year |
-| Marcus & Millichap Real Estate Investment Services, Inc. | 89 | 88 | 26 days | 151 days |
-| CCMS & Associates | 64 | 64 | 38 days | 269 days |
-| Team Nexa Insurance Solutions | 56 | 56 | 32 days | 356 days |
-| Davies Risk Services | 63 | 48 | 25 days | 343 days |
-| Cherry Bekaert Advisory LLC | 98 | 47 | 5 days | 207 days |
+| WealthBridge Financial Group | 189 | 156 | 1 day | 280 days |
+| Metro Public Adjustment | 155 | 120 | today | 250 days |
+| Coldwell Banker | 187 | 119 | today | 111 days |
+| Novogradac & Company LLP | 153 | 103 | 6 days | 124 days |
+| GHJ | 115 | 94 | 5 days | over a year |
+| Marcus & Millichap Real Estate Investment Services, Inc. | 89 | 87 | 1 day | 152 days |
+| CCMS & Associates | 64 | 64 | 39 days | 270 days |
+| Team Nexa Insurance Solutions | 56 | 56 | 33 days | 357 days |
+| Davies Risk Services | 63 | 48 | 26 days | 344 days |
+| Cherry Bekaert Advisory LLC | 98 | 47 | 6 days | 208 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Energy Billing Analyst](https://midas-tools.pages.dev/job/1afhiuc96dz/) | Budderfly | Shelton, Connecticut, United States | $30.29 – $31.25 an hour |
+| [Accounting Manager](https://midas-tools.pages.dev/job/0ti9iutatj7/) | Marina Holdings LLC | Laconia, NH, United States | not published |
+| [Finance Controller - U.S.](https://midas-tools.pages.dev/job/0vcga1j022h/) | XDS | Los Angeles, California | $150k – $180k a year |
+| [Medical Insurance Collector](https://midas-tools.pages.dev/job/15kjofy99u5/) | Clear Behavioral Health | Torrance, CA, United States | $21 – $25 an hour |
+| [Head Start Real Property and Facilities Specialist](https://midas-tools.pages.dev/job/19m4sie52oa/) | Peers & Partners Inc | Washington, District of Columbia, Unite… | not published |
+| [Bank Director & Organizer - Finance (Part Time)](https://midas-tools.pages.dev/job/1306ak5l046/) | River | Remote - Americas (North, South, Centra… | not published |
 | [Senior Director, Commercial Finance](https://midas-tools.pages.dev/job/15i8nm67aac/) | Monks | New York, United States | not published |
 | [Assistant Finance Manager/Underwriter](https://midas-tools.pages.dev/job/0eo0nwiaqoq/) | Murgado Automotive | Barrington, IL | $70k – $100k a year |
 | [Senior Contract & Billing Operations Specialist](https://midas-tools.pages.dev/job/1pxqgzqeggq/) | Solen Software Group | United States | not published |
@@ -37,12 +43,6 @@ United States, updated 2026-12-28 21:13 UTC. 9,225 of 15,119 open jobs at 5,483 
 | [Claims Representative 597774](https://midas-tools.pages.dev/job/0p3ohe2aa6n/) | Metro Public Adjustment | NJ | not published |
 | [Fractional Controller (Independent Contractor)](https://midas-tools.pages.dev/job/0pouu3sfurm/) | New Silver | West Hartford, CT, United States | not published |
 | [Sales Development Representative (SDR) Real Estate Investment Lending](https://midas-tools.pages.dev/job/1rpfi6b7v15/) | New Silver | SC, United States | not published |
-| [Business Banking Underwriter II](https://midas-tools.pages.dev/job/1wudmw6kgjb/) | NBT Bancorp | Norwich, New York | not published |
-| [VP of Finance](https://midas-tools.pages.dev/job/1e5qxvfccrf/) | Rebel | Kannapolis, North Carolina, United Stat… | $200k – $250k a year |
-| [Portfolio Manager, Equities & Derivatives](https://midas-tools.pages.dev/job/1pqhuuf0nmb/) | 900 Stewart Avenue | Garden City, NY, United States | $60k – $120k a year |
-| [Senior Claims Associate, Operations](https://midas-tools.pages.dev/job/0760dss36to/) | Vay | Las Vegas, Nevada, United States | not published |
-| [Financial Services Operations Intern](https://midas-tools.pages.dev/job/0dvorvp2t51/) | Lucid Motors | Amsterdam, NH | not published |
-| [Financial Planning & Analysis Intern](https://midas-tools.pages.dev/job/0ljcj2timw2/) | Lucid Motors | Amsterdam, NH | not published |
 
 ## About the numbers
 

@@ -1,6 +1,6 @@
 # HR and recruiting: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 3,531 of 6,033 open jobs at 3,159 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 3,542 of 6,197 open jobs at 3,244 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/hr-and-recruiting](https://midas-tools.pages.dev/hiring/hr-and-recruiting/)**
 
@@ -8,25 +8,27 @@ United States, updated 2026-12-28 21:13 UTC. 3,531 of 6,033 open jobs at 3,159 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Anduril Industries | 87 | 53 | 9 days | over a year |
-| SpaceX | 89 | 50 | 4 days | 193 days |
+| Anduril Industries | 87 | 53 | 10 days | over a year |
+| SpaceX | 87 | 49 | 5 days | 194 days |
 | House Buyers of America | 43 | 43 | over a year | over a year |
-| Dane Street, LLC | 37 | 27 | 11 days | 216 days |
-| Morgan & Morgan, P.A. | 31 | 26 | 7 days | 398 days |
-| Veterinary Emergency Group (VEG) | 33 | 19 | 4 days | 207 days |
-| Brex | 23 | 18 | 18 days | 310 days |
-| Axon | 21 | 17 | 5 days | 244 days |
-| Carvana | 22 | 16 | 12 days | 158 days |
-| KMO Burger | 16 | 14 | 11 days | 171 days |
+| Dane Street, LLC | 37 | 27 | 12 days | 217 days |
+| Morgan & Morgan, P.A. | 31 | 25 | today | 399 days |
+| Veterinary Emergency Group (VEG) | 34 | 19 | 1 day | 208 days |
+| KMO Burger | 21 | 19 | 12 days | 172 days |
+| Brex | 23 | 18 | 19 days | 311 days |
+| Axon | 21 | 17 | 6 days | 245 days |
+| Carvana | 22 | 16 | today | 159 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Vice President of Human Resources](https://midas-tools.pages.dev/job/0po154blxhf/) | Naples Botanical Garden Inc | Naples, FL, United States | not published |
 | [Talent Acquisition I Recruiter, Product & Design](https://midas-tools.pages.dev/job/0vumf4licqs/) | Rogo | New York City or San Francisco | $150k – $215k a year |
 | [Store Trainer](https://midas-tools.pages.dev/job/1gh0hwd44pn/) | Brookshire's | Tulsa,OK - 11005 E. 41st St. | not published |
 | [Senior Payroll Specialist](https://midas-tools.pages.dev/job/15xk4i9beqh/) | CLEAR - Corporate | New York, New York, United States | $89k – $110k a year |
 | [Senior Compensation Specialist](https://midas-tools.pages.dev/job/1wru66rk1nj/) | CLEAR - Corporate | New York, New York, United States | $120k – $150k a year |
+| [Part-Time Auto Body Technician - $50/hr](https://midas-tools.pages.dev/job/0b3k0cj0dde/) | Adventures by Dawn LLC | Charlotte, NC, United States | not published |
 | [HR Administrator](https://midas-tools.pages.dev/job/170k20kkztk/) | Vireo Health | Palatka, FL, United States | not published |
 | [Part-Time Recruiter](https://midas-tools.pages.dev/job/1w1quazlbfc/) | Baystate Interpreters | Gardner, MA, United States | not published |
 | [Field Sales Trainer](https://midas-tools.pages.dev/job/0w5a8n80x7v/) | Home Genius Exteriors | Denver, CO, United States | $45k – $185k a year |
@@ -41,8 +43,6 @@ United States, updated 2026-12-28 21:13 UTC. 3,531 of 6,033 open jobs at 3,159 e
 | [HR & Internal Communications Intern](https://midas-tools.pages.dev/job/0u6gc1d0ow4/) | Lucid Motors | Amsterdam, NH | not published |
 | [Head of Talent](https://midas-tools.pages.dev/job/0xeu5t17mvh/) | Diamond Foundry | Bay Area, California | $130k – $170k a year |
 | [Senior Compensation Analyst](https://midas-tools.pages.dev/job/1aiyqqu3pc3/) | Tailscale | Remote (United States) | $142k – $200k a year |
-| [Technical Recruiter](https://midas-tools.pages.dev/job/13cj96t5rtv/) | Harmonic | Palo Alto | $175k – $275k a year |
-| [Payroll Specialist](https://midas-tools.pages.dev/job/121lap444b5/) | Lifehouse Agency | San Rafael, CA, United States | not published |
 
 ## About the numbers
 

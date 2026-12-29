@@ -1,6 +1,6 @@
 # Marketing and media: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 8,434 of 13,283 open jobs at 4,927 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 8,506 of 13,493 open jobs at 4,996 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/marketing-and-media](https://midas-tools.pages.dev/hiring/marketing-and-media/)**
 
@@ -8,25 +8,26 @@ United States, updated 2026-12-28 21:13 UTC. 8,434 of 13,283 open jobs at 4,927 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Best Version Media | 591 | 540 | 6 days | 137 days |
-| NoGigiddy | 148 | 148 | 71 days | 223 days |
-| Hearst | 164 | 127 | 4 days | 63 days |
-| Beauty Barrage | 171 | 122 | 20 days | 298 days |
-| TEGNA Inc. | 142 | 109 | today | over a year |
-| House Buyers of America | 103 | 103 | 166 days | 166 days |
-| Veeva | 69 | 65 | 6 days | over a year |
-| Abercrombie | 68 | 65 | 11 days | 238 days |
-| CXG | 60 | 58 | 4 days | 303 days |
-| The New York Times | 58 | 40 | 6 days | 362 days |
+| Best Version Media | 591 | 540 | 7 days | 138 days |
+| NoGigiddy | 148 | 148 | 72 days | 224 days |
+| Abercrombie | 142 | 133 | 11 days | 239 days |
+| Hearst | 162 | 126 | 5 days | 64 days |
+| Beauty Barrage | 171 | 122 | 21 days | 299 days |
+| TEGNA Inc. | 139 | 105 | today | over a year |
+| House Buyers of America | 103 | 103 | 167 days | 167 days |
+| Veeva | 69 | 65 | 7 days | over a year |
+| CXG | 60 | 58 | 5 days | 304 days |
+| The New York Times | 58 | 40 | 7 days | 363 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Senior Manager-Enterprise Communications](https://midas-tools.pages.dev/job/19a5xfqiciy/) | Rehlko | Milwaukee, WI | $102.5k – $130.6k a year |
+| [Senior Marketing Manager](https://midas-tools.pages.dev/job/1yiwwwi0yk8/) | Keebo | US-Remote | $140k – $170k a year |
 | [Brand Specialist - McClean, VA](https://midas-tools.pages.dev/job/1vl8mah4y7y/) | Beauty Barrage | McClean, VA | $25 – $28 an hour |
 | [Brand Specialist - Mt. Pleasant, SC](https://midas-tools.pages.dev/job/0idhp067yuy/) | Beauty Barrage | Mt. Pleasant, SC | $24 – $26 an hour |
 | [Senior Insights Analyst, Content (NPR Music)](https://midas-tools.pages.dev/job/1fgibrng9z4/) | NPR | Remote | $99.4k – $113.5k a year |
-| [Event Coordinator](https://midas-tools.pages.dev/job/0x79qkpaxto/) | Champions Club Texas | Dallas, TX | $19 – $25 an hour |
 | [Head of Field & Channel Marketing](https://midas-tools.pages.dev/job/085hfd42vvi/) | Versa Networks | Santa Clara, CA, United States | $175k – $220k a year |
 | [Principal, Enterprise Growth](https://midas-tools.pages.dev/job/1mfe3p92ckw/) | Incubeta | United States | $220k – $225k a year |
 | [Senior Field Marketing Manager](https://midas-tools.pages.dev/job/11l62sw84bn/) | REMARCABLE INC | Omaha, NE Hybrid | not published |
@@ -42,7 +43,6 @@ United States, updated 2026-12-28 21:13 UTC. 8,434 of 13,283 open jobs at 4,927 
 | [License Renewal & Growth Manager](https://midas-tools.pages.dev/job/1lll0xzdzxw/) | Eficode | Boston, United States | not published |
 | [Freelance English into Mongolian - Technical Marketing](https://midas-tools.pages.dev/job/1a3d30q6kin/) | TransPerfect | Lisbon, Lisboa, Portugal | not published |
 | [Practice Growth Advisor](https://midas-tools.pages.dev/job/0bol2d3ehd0/) | HIP | Cantonment, FL, United States | not published |
-| [Head of Content & Creator Studio](https://midas-tools.pages.dev/job/0s8cbio9o9m/) | Truly Free | Williamsburg, Michigan, United States | $90k – $115k a year |
 
 ## About the numbers
 

@@ -1,6 +1,6 @@
 # Design and arts: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 2,993 of 4,285 open jobs at 2,106 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 3,026 of 4,387 open jobs at 2,140 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/design-and-arts](https://midas-tools.pages.dev/hiring/design-and-arts/)**
 
@@ -8,21 +8,22 @@ United States, updated 2026-12-28 21:13 UTC. 2,993 of 4,285 open jobs at 2,106 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| DaBella | 68 | 67 | 18 days | 363 days |
-| CannonDesign | 37 | 33 | 13 days | over a year |
-| Olsson | 32 | 26 | 9 days | 258 days |
-| Sigma Technologies | 26 | 22 | 6 days | 74 days |
-| SpaceX | 27 | 21 | today | 213 days |
-| Bath Planet | 20 | 20 | 60 days | 208 days |
-| Anduril Industries | 23 | 18 | 5 days | 332 days |
-| Benesch | 19 | 17 | 9 days | over a year |
-| SharkNinja | 16 | 15 | 19 days | 299 days |
-| Lessen | 15 | 15 | 82 days | over a year |
+| DaBella | 68 | 67 | 19 days | 364 days |
+| CannonDesign | 35 | 31 | 14 days | over a year |
+| Olsson | 32 | 26 | 10 days | 259 days |
+| Sigma Technologies | 26 | 22 | 7 days | 75 days |
+| SpaceX | 27 | 20 | today | 214 days |
+| Bath Planet | 20 | 20 | 61 days | 209 days |
+| Anduril Industries | 23 | 18 | 6 days | 333 days |
+| Benesch | 19 | 17 | 10 days | over a year |
+| Lessen | 15 | 15 | 83 days | over a year |
+| Ladgov Corporation | 17 | 14 | 7 days | 308 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Senior Product Designer, Prediction Markets](https://midas-tools.pages.dev/job/09xi3iaioyr/) | Coinbase | Remote - USA | $180.4k – $212.2k a year |
 | [Interior Designer - Entry Level](https://midas-tools.pages.dev/job/0hapicb1l8k/) | CannonDesign | Dallas, TX | not published |
 | [Voice Actor](https://midas-tools.pages.dev/job/1jjlr6q0az3/) | Blobby Media Inc. | Toronto, ON, Canada | not published |
 | [Graphic Designer](https://midas-tools.pages.dev/job/1m3qxls4vo3/) | Tito's Handmade Vodka | Austin, TX, United States | not published |
@@ -42,7 +43,6 @@ United States, updated 2026-12-28 21:13 UTC. 2,993 of 4,285 open jobs at 2,106 e
 | [Studio Design Intern](https://midas-tools.pages.dev/job/0edh7afi268/) | Tombras | Knoxville, TN | not published |
 | [Art Director Intern](https://midas-tools.pages.dev/job/0iczvhl8gib/) | Tombras | Knoxville, TN | not published |
 | [Senior/Staff Product Designer](https://midas-tools.pages.dev/job/1kocquecrbj/) | Tyba | SF Bay Area | $185k – $235k a year |
-| [Junior Digital Graphic Designer](https://midas-tools.pages.dev/job/1y5my9l9xpn/) | Maxxima | Hauppauge, NY, United States | $50k – $60k a year |
 
 ## About the numbers
 

@@ -1,6 +1,6 @@
 # Engineering: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 18,574 of 25,414 open jobs at 4,952 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 18,601 of 25,722 open jobs at 5,062 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/engineering](https://midas-tools.pages.dev/hiring/engineering/)**
 
@@ -8,21 +8,26 @@ United States, updated 2026-12-28 21:13 UTC. 18,574 of 25,414 open jobs at 4,952
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| SpaceX | 962 | 701 | 3 days | 246 days |
-| Anduril Industries | 901 | 691 | today | over a year |
-| Langan Engineering & Environmental Services | 394 | 350 | 5 days | 188 days |
-| Shield | 248 | 198 | 3 days | 151 days |
-| Davies Risk Services | 310 | 175 | 4 days | 355 days |
-| Olsson | 169 | 144 | 4 days | over a year |
-| Relativity Space | 155 | 135 | 5 days | over a year |
-| Rocket Lab Corporation | 184 | 129 | 4 days | over a year |
-| K2 Space | 127 | 111 | 3 days | over a year |
-| Holder Construction | 119 | 111 | 5 days | 286 days |
+| Anduril Industries | 899 | 686 | today | over a year |
+| SpaceX | 963 | 682 | today | 247 days |
+| Langan Engineering & Environmental Services | 392 | 346 | today | 189 days |
+| Shield | 248 | 198 | 4 days | 152 days |
+| Davies Risk Services | 310 | 175 | 5 days | 356 days |
+| Olsson | 169 | 144 | today | over a year |
+| Relativity Space | 154 | 134 | 6 days | over a year |
+| Rocket Lab Corporation | 187 | 127 | today | over a year |
+| K2 Space | 127 | 111 | 4 days | over a year |
+| Holder Construction | 119 | 111 | 6 days | 287 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Electrical Engineer, Project Power Delivery](https://midas-tools.pages.dev/job/07uemll1jtb/) | Relae | United States - Remote | $133k – $163k a year |
+| [Senior Build Engineer, Turbomachinery](https://midas-tools.pages.dev/job/1lvabi6ka9l/) | Radiant Industries | El Segundo, CA | $158k – $219.5k a year |
+| [RevOps Engineer](https://midas-tools.pages.dev/job/1me9d056jhh/) | Aleph | Americas | $76k – $210k a year |
+| [Electrical Engineer](https://midas-tools.pages.dev/job/0stmpo3dher/) | Aurelius Systems | San Francisco | $130k – $170k a year |
+| [Growth Engineer](https://midas-tools.pages.dev/job/1hkwm58d89b/) | Trajectory | San Francisco | not published |
 | [2027 Entry-level Wastewater Engineer (Tampa, FL)](https://midas-tools.pages.dev/job/1czu2tw2f43/) | Woodard & Curran | Tampa, FL | $60k – $75k a year |
 | [2027 Entry-level Industrial Water Engineer (Chesterbrook, PA)](https://midas-tools.pages.dev/job/0g2ogx83qut/) | Woodard & Curran | Chesterbrook, PA | $70k – $85k a year |
 | [Chief Engineer (Staff Engineer)](https://midas-tools.pages.dev/job/0do7qvmgwzt/) | INTERFACE.AI | San Francisco | $300k – $350k a year |
@@ -36,13 +41,8 @@ United States, updated 2026-12-28 21:13 UTC. 18,574 of 25,414 open jobs at 4,952
 | [Head of Manufacturing Engineering](https://midas-tools.pages.dev/job/1totumx1a5y/) | Foundational Industries | San Francisco Bay Area | $150k – $250k a year |
 | [Engineer- Manufacturing/Tooling](https://midas-tools.pages.dev/job/11hdto4byui/) | Shively Diversified Management Services | Toledo, OH, United States | not published |
 | [Application Engineer 4](https://midas-tools.pages.dev/job/10924oub2tm/) | Wyetech | Annapolis Junction, MD, United States | $91.22 – $123.52 an hour |
-| [Senior Equipment Engineer (Semiconductor)](https://midas-tools.pages.dev/job/0j47iw5k49u/) | Halo Industries, Inc. | Santa Clara, CA, United States | $110k – $125k a year |
+| [Senior Equipment Engineer (Semiconductor)](https://midas-tools.pages.dev/job/0j47iw5k49u/) | Halo Industries, Inc. | Santa Clara, CA, United States | $110k – $160k a year |
 | [Solutions Engineer, Ledger](https://midas-tools.pages.dev/job/1yvxtf6hi1z/) | Formance | New York | $160k – $200k a year |
-| [IT Architect (m/w/d)](https://midas-tools.pages.dev/job/107769523yp/) | Proact Deutschland GmbH | Office Nürnberg | not published |
-| [Senior QPU Design Engineer](https://midas-tools.pages.dev/job/1wf6jm5hfix/) | IonQ | Bothell, Washington, United States | $124k – $186k a year |
-| [Engineer, Power Plant Control](https://midas-tools.pages.dev/job/0ud60h393oa/) | Power Factors | Boston, MA, United States | not published |
-| [Sr. IT Engineer - Networking](https://midas-tools.pages.dev/job/1v94h6w1xkj/) | SHI | US - TX - Fort Worth Warehouse | $120k – $180k a year |
-| [Professional Land Surveyor Grapevine, TX](https://midas-tools.pages.dev/job/0kkx2gt5syn/) | Blew & Associates, P.A. | Grapevine, TX, United States | not published |
 
 ## About the numbers
 

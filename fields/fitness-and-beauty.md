@@ -1,6 +1,6 @@
 # Fitness and beauty: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 3,576 of 5,028 open jobs at 1,175 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 3,620 of 5,162 open jobs at 1,230 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/fitness-and-beauty](https://midas-tools.pages.dev/hiring/fitness-and-beauty/)**
 
@@ -8,29 +8,29 @@ United States, updated 2026-12-28 21:13 UTC. 3,576 of 5,028 open jobs at 1,175 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| EōS Fitness | 982 | 870 | 4 days | over a year |
-| Crunch Fitness - CR Holdings | 214 | 168 | 10 days | 356 days |
-| Leland | 99 | 99 | 163 days | 286 days |
-| Super Soccer Stars | 95 | 92 | 13 days | 354 days |
-| Impact Kids | 64 | 61 | 25 days | 63 days |
-| Madison Reed | 78 | 60 | 4 days | 313 days |
-| Solidcore | 71 | 60 | 5 days | over a year |
-| Weight Watchers | 62 | 56 | 12 days | over a year |
-| Resident Salon Services | 56 | 51 | 16 days | 249 days |
-| Sofive | 43 | 41 | 1 day | 229 days |
+| EōS Fitness | 982 | 870 | 5 days | over a year |
+| Crunch Fitness - CR Holdings | 214 | 168 | 11 days | 357 days |
+| Leland | 99 | 99 | 164 days | 287 days |
+| Super Soccer Stars | 95 | 92 | 14 days | 355 days |
+| Impact Kids | 64 | 61 | 26 days | 64 days |
+| Solidcore | 71 | 60 | 6 days | over a year |
+| Madison Reed | 80 | 59 | today | 314 days |
+| Weight Watchers | 62 | 56 | 13 days | over a year |
+| Resident Salon Services | 56 | 50 | today | 250 days |
+| Sofive | 43 | 41 | 2 days | 230 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Wellness Coach](https://midas-tools.pages.dev/job/1r4bd22jvi2/) | YMCA of Northwest North Carolina | Mocksville, NC, United States | not published |
 | [Math Instructional Coach](https://midas-tools.pages.dev/job/1bu41j8l8j8/) | Innovamat | Dallas, United States | $80k – $90k a year |
 | [Full-time or Part-time Cosmetology Educator](https://midas-tools.pages.dev/job/1ps6k5h5r1q/) | Ladies & Gentlemen Salon and Spa | Mentor, OH, United States | not published |
 | [Licensed Esthetician or Cosmetologist](https://midas-tools.pages.dev/job/12q4b5yanpk/) | European Wax Center | Panama City Beach, FL, United States | $20 – $35 an hour |
 | [Sports Post Coordinator III (6401)](https://midas-tools.pages.dev/job/0pn7hv1d8dp/) | itD Tech | San Jose | not published |
 | [Program Staff - Racquet Sports](https://midas-tools.pages.dev/job/0wnov5fhwu8/) | Central Lincoln County YMCA | Damariscotta, ME, United States | not published |
+| [Certified Athletic Trainer Exempt - USTA](https://midas-tools.pages.dev/job/1a0zd6s9snc/) | Team Member Services | 07 ZR AH SPORTS MED ORL AVE | $44k – $81.9k a year |
 | [Soccer Coach](https://midas-tools.pages.dev/job/1qaczfd0raq/) | Super Soccer Stars | Fuquay-Varina, NC, United States | not published |
-| [Quality First Coach](https://midas-tools.pages.dev/job/175t012hael/) | Easter Seals Blake Foundation | Casa Grande, AZ, United States | not published |
-| [Quality First Coach - Pinal County](https://midas-tools.pages.dev/job/1fkkxer69iu/) | Easter Seals Blake Foundation | Phoenix, AZ, United States | not published |
 | [Fitness & Recreation Supervisor](https://midas-tools.pages.dev/job/0cspqj28jgl/) | Kona Kai San Diego, a Noble House Resort | San Diego, CA, United States | $21 an hour |
 | [Assistant Director of Wellness Mon-Fri 11am-7pm](https://midas-tools.pages.dev/job/0ddkuumd3ey/) | The Barclay at ParkSquare | Aventura, FL, United States | $79k a year |
 | [Group Fitness Manager](https://midas-tools.pages.dev/job/0b6i036bshx/) | Crunch Fitness - CR Holdings | Plano, TX, United States | not published |

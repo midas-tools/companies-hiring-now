@@ -1,45 +1,45 @@
 # Who is hiring in the US, and whose jobs stay open
 
-For recruiters and staffing agencies: employers with the most jobs open for 30 days or more, by field of work, from their own career pages. Updated every day, last on 2026-12-28 21:13 UTC.
+For recruiters and staffing agencies: employers with the most jobs open for 30 days or more, by field of work, from their own career pages. Updated every day, last on 2026-12-29 18:20 UTC.
 
 **Any job title, any state, with a free feed of new jobs: [midas-tools.pages.dev/hiring](https://midas-tools.pages.dev/hiring/)**
 
 | Field of work | Employers hiring | Open jobs | Open 30+ days | Lists |
 |---|--:|--:|--:|---|
-| [Healthcare](fields/healthcare.md) | 5,867 | 65,414 | 37,470 | [by state](https://midas-tools.pages.dev/hiring/healthcare/) · [Excel sample](https://midas-tools.pages.dev/hiring/healthcare/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/healthcare/feed.xml) |
-| [Software and IT](fields/software-and-it.md) | 5,706 | 27,240 | 20,042 | [by state](https://midas-tools.pages.dev/hiring/software-and-it/) · [Excel sample](https://midas-tools.pages.dev/hiring/software-and-it/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/software-and-it/feed.xml) |
-| [Sales](fields/sales.md) | 7,767 | 29,607 | 19,215 | [by state](https://midas-tools.pages.dev/hiring/sales/) · [Excel sample](https://midas-tools.pages.dev/hiring/sales/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/sales/feed.xml) |
-| [Management and business](fields/management-and-business.md) | 9,575 | 29,867 | 18,833 | [by state](https://midas-tools.pages.dev/hiring/management-and-business/) · [Excel sample](https://midas-tools.pages.dev/hiring/management-and-business/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/management-and-business/feed.xml) |
-| [Engineering](fields/engineering.md) | 4,952 | 25,414 | 18,574 | [by state](https://midas-tools.pages.dev/hiring/engineering/) · [Excel sample](https://midas-tools.pages.dev/hiring/engineering/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/engineering/feed.xml) |
-| [Skilled trades](fields/skilled-trades.md) | 5,827 | 27,932 | 17,811 | [by state](https://midas-tools.pages.dev/hiring/skilled-trades/) · [Excel sample](https://midas-tools.pages.dev/hiring/skilled-trades/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/skilled-trades/feed.xml) |
-| [Food, hotels and cleaning](fields/food-hotels-and-cleaning.md) | 3,673 | 20,668 | 12,524 | [by state](https://midas-tools.pages.dev/hiring/food-hotels-and-cleaning/) · [Excel sample](https://midas-tools.pages.dev/hiring/food-hotels-and-cleaning/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/food-hotels-and-cleaning/feed.xml) |
-| [Driving and warehouse](fields/driving-and-warehouse.md) | 4,787 | 17,308 | 9,397 | [by state](https://midas-tools.pages.dev/hiring/driving-and-warehouse/) · [Excel sample](https://midas-tools.pages.dev/hiring/driving-and-warehouse/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/driving-and-warehouse/feed.xml) |
-| [Finance and accounting](fields/finance-and-accounting.md) | 5,483 | 15,119 | 9,225 | [by state](https://midas-tools.pages.dev/hiring/finance-and-accounting/) · [Excel sample](https://midas-tools.pages.dev/hiring/finance-and-accounting/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/finance-and-accounting/feed.xml) |
-| [Marketing and media](fields/marketing-and-media.md) | 4,927 | 13,283 | 8,434 | [by state](https://midas-tools.pages.dev/hiring/marketing-and-media/) · [Excel sample](https://midas-tools.pages.dev/hiring/marketing-and-media/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/marketing-and-media/feed.xml) |
-| [Education](fields/education.md) | 2,078 | 12,438 | 8,392 | [by state](https://midas-tools.pages.dev/hiring/education/) · [Excel sample](https://midas-tools.pages.dev/hiring/education/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/education/feed.xml) |
-| [Office and admin](fields/office-and-admin.md) | 5,124 | 12,913 | 7,319 | [by state](https://midas-tools.pages.dev/hiring/office-and-admin/) · [Excel sample](https://midas-tools.pages.dev/hiring/office-and-admin/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/office-and-admin/feed.xml) |
-| [Data and AI](fields/data-and-ai.md) | 3,116 | 9,661 | 7,251 | [by state](https://midas-tools.pages.dev/hiring/data-and-ai/) · [Excel sample](https://midas-tools.pages.dev/hiring/data-and-ai/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/data-and-ai/feed.xml) |
-| [Production and quality](fields/production-and-quality.md) | 3,359 | 11,337 | 6,977 | [by state](https://midas-tools.pages.dev/hiring/production-and-quality/) · [Excel sample](https://midas-tools.pages.dev/hiring/production-and-quality/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/production-and-quality/feed.xml) |
-| [Retail](fields/retail.md) | 1,526 | 10,930 | 6,430 | [by state](https://midas-tools.pages.dev/hiring/retail/) · [Excel sample](https://midas-tools.pages.dev/hiring/retail/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/retail/feed.xml) |
-| [Projects and product](fields/projects-and-product.md) | 3,960 | 8,929 | 6,101 | [by state](https://midas-tools.pages.dev/hiring/projects-and-product/) · [Excel sample](https://midas-tools.pages.dev/hiring/projects-and-product/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/projects-and-product/feed.xml) |
-| [Care and social work](fields/care-and-social-work.md) | 1,716 | 11,734 | 5,796 | [by state](https://midas-tools.pages.dev/hiring/care-and-social-work/) · [Excel sample](https://midas-tools.pages.dev/hiring/care-and-social-work/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/care-and-social-work/feed.xml) |
-| [Legal and compliance](fields/legal-and-compliance.md) | 2,269 | 6,300 | 3,967 | [by state](https://midas-tools.pages.dev/hiring/legal-and-compliance/) · [Excel sample](https://midas-tools.pages.dev/hiring/legal-and-compliance/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/legal-and-compliance/feed.xml) |
-| [Science and animals](fields/science-and-animals.md) | 1,519 | 5,549 | 3,931 | [by state](https://midas-tools.pages.dev/hiring/science-and-animals/) · [Excel sample](https://midas-tools.pages.dev/hiring/science-and-animals/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/science-and-animals/feed.xml) |
-| [Fitness and beauty](fields/fitness-and-beauty.md) | 1,175 | 5,028 | 3,576 | [by state](https://midas-tools.pages.dev/hiring/fitness-and-beauty/) · [Excel sample](https://midas-tools.pages.dev/hiring/fitness-and-beauty/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/fitness-and-beauty/feed.xml) |
-| [Customer service](fields/customer-service.md) | 2,732 | 6,089 | 3,569 | [by state](https://midas-tools.pages.dev/hiring/customer-service/) · [Excel sample](https://midas-tools.pages.dev/hiring/customer-service/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/customer-service/feed.xml) |
-| [HR and recruiting](fields/hr-and-recruiting.md) | 3,159 | 6,033 | 3,531 | [by state](https://midas-tools.pages.dev/hiring/hr-and-recruiting/) · [Excel sample](https://midas-tools.pages.dev/hiring/hr-and-recruiting/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/hr-and-recruiting/feed.xml) |
-| [Design and arts](fields/design-and-arts.md) | 2,106 | 4,285 | 2,993 | [by state](https://midas-tools.pages.dev/hiring/design-and-arts/) · [Excel sample](https://midas-tools.pages.dev/hiring/design-and-arts/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/design-and-arts/feed.xml) |
-| [Safety and security](fields/safety-and-security.md) | 1,660 | 4,578 | 2,910 | [by state](https://midas-tools.pages.dev/hiring/safety-and-security/) · [Excel sample](https://midas-tools.pages.dev/hiring/safety-and-security/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/safety-and-security/feed.xml) |
+| [Healthcare](fields/healthcare.md) | 6,225 | 68,733 | 38,547 | [by state](https://midas-tools.pages.dev/hiring/healthcare/) · [Excel sample](https://midas-tools.pages.dev/hiring/healthcare/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/healthcare/feed.xml) |
+| [Software and IT](fields/software-and-it.md) | 5,783 | 27,597 | 20,044 | [by state](https://midas-tools.pages.dev/hiring/software-and-it/) · [Excel sample](https://midas-tools.pages.dev/hiring/software-and-it/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/software-and-it/feed.xml) |
+| [Sales](fields/sales.md) | 7,952 | 30,331 | 19,328 | [by state](https://midas-tools.pages.dev/hiring/sales/) · [Excel sample](https://midas-tools.pages.dev/hiring/sales/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/sales/feed.xml) |
+| [Management and business](fields/management-and-business.md) | 9,869 | 30,699 | 18,988 | [by state](https://midas-tools.pages.dev/hiring/management-and-business/) · [Excel sample](https://midas-tools.pages.dev/hiring/management-and-business/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/management-and-business/feed.xml) |
+| [Engineering](fields/engineering.md) | 5,062 | 25,722 | 18,601 | [by state](https://midas-tools.pages.dev/hiring/engineering/) · [Excel sample](https://midas-tools.pages.dev/hiring/engineering/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/engineering/feed.xml) |
+| [Skilled trades](fields/skilled-trades.md) | 6,120 | 28,983 | 18,224 | [by state](https://midas-tools.pages.dev/hiring/skilled-trades/) · [Excel sample](https://midas-tools.pages.dev/hiring/skilled-trades/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/skilled-trades/feed.xml) |
+| [Food, hotels and cleaning](fields/food-hotels-and-cleaning.md) | 3,893 | 21,900 | 13,034 | [by state](https://midas-tools.pages.dev/hiring/food-hotels-and-cleaning/) · [Excel sample](https://midas-tools.pages.dev/hiring/food-hotels-and-cleaning/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/food-hotels-and-cleaning/feed.xml) |
+| [Driving and warehouse](fields/driving-and-warehouse.md) | 4,996 | 17,927 | 9,625 | [by state](https://midas-tools.pages.dev/hiring/driving-and-warehouse/) · [Excel sample](https://midas-tools.pages.dev/hiring/driving-and-warehouse/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/driving-and-warehouse/feed.xml) |
+| [Finance and accounting](fields/finance-and-accounting.md) | 5,654 | 15,504 | 9,278 | [by state](https://midas-tools.pages.dev/hiring/finance-and-accounting/) · [Excel sample](https://midas-tools.pages.dev/hiring/finance-and-accounting/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/finance-and-accounting/feed.xml) |
+| [Education](fields/education.md) | 2,173 | 12,921 | 8,672 | [by state](https://midas-tools.pages.dev/hiring/education/) · [Excel sample](https://midas-tools.pages.dev/hiring/education/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/education/feed.xml) |
+| [Marketing and media](fields/marketing-and-media.md) | 4,996 | 13,493 | 8,506 | [by state](https://midas-tools.pages.dev/hiring/marketing-and-media/) · [Excel sample](https://midas-tools.pages.dev/hiring/marketing-and-media/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/marketing-and-media/feed.xml) |
+| [Office and admin](fields/office-and-admin.md) | 5,332 | 13,479 | 7,450 | [by state](https://midas-tools.pages.dev/hiring/office-and-admin/) · [Excel sample](https://midas-tools.pages.dev/hiring/office-and-admin/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/office-and-admin/feed.xml) |
+| [Data and AI](fields/data-and-ai.md) | 3,140 | 9,746 | 7,224 | [by state](https://midas-tools.pages.dev/hiring/data-and-ai/) · [Excel sample](https://midas-tools.pages.dev/hiring/data-and-ai/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/data-and-ai/feed.xml) |
+| [Production and quality](fields/production-and-quality.md) | 3,515 | 11,794 | 7,136 | [by state](https://midas-tools.pages.dev/hiring/production-and-quality/) · [Excel sample](https://midas-tools.pages.dev/hiring/production-and-quality/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/production-and-quality/feed.xml) |
+| [Retail](fields/retail.md) | 1,595 | 11,692 | 6,646 | [by state](https://midas-tools.pages.dev/hiring/retail/) · [Excel sample](https://midas-tools.pages.dev/hiring/retail/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/retail/feed.xml) |
+| [Projects and product](fields/projects-and-product.md) | 4,022 | 9,102 | 6,144 | [by state](https://midas-tools.pages.dev/hiring/projects-and-product/) · [Excel sample](https://midas-tools.pages.dev/hiring/projects-and-product/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/projects-and-product/feed.xml) |
+| [Care and social work](fields/care-and-social-work.md) | 1,800 | 12,312 | 5,824 | [by state](https://midas-tools.pages.dev/hiring/care-and-social-work/) · [Excel sample](https://midas-tools.pages.dev/hiring/care-and-social-work/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/care-and-social-work/feed.xml) |
+| [Legal and compliance](fields/legal-and-compliance.md) | 2,310 | 6,421 | 3,993 | [by state](https://midas-tools.pages.dev/hiring/legal-and-compliance/) · [Excel sample](https://midas-tools.pages.dev/hiring/legal-and-compliance/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/legal-and-compliance/feed.xml) |
+| [Science and animals](fields/science-and-animals.md) | 1,560 | 5,624 | 3,934 | [by state](https://midas-tools.pages.dev/hiring/science-and-animals/) · [Excel sample](https://midas-tools.pages.dev/hiring/science-and-animals/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/science-and-animals/feed.xml) |
+| [Customer service](fields/customer-service.md) | 2,860 | 6,389 | 3,670 | [by state](https://midas-tools.pages.dev/hiring/customer-service/) · [Excel sample](https://midas-tools.pages.dev/hiring/customer-service/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/customer-service/feed.xml) |
+| [Fitness and beauty](fields/fitness-and-beauty.md) | 1,230 | 5,162 | 3,620 | [by state](https://midas-tools.pages.dev/hiring/fitness-and-beauty/) · [Excel sample](https://midas-tools.pages.dev/hiring/fitness-and-beauty/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/fitness-and-beauty/feed.xml) |
+| [HR and recruiting](fields/hr-and-recruiting.md) | 3,244 | 6,197 | 3,542 | [by state](https://midas-tools.pages.dev/hiring/hr-and-recruiting/) · [Excel sample](https://midas-tools.pages.dev/hiring/hr-and-recruiting/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/hr-and-recruiting/feed.xml) |
+| [Design and arts](fields/design-and-arts.md) | 2,140 | 4,387 | 3,026 | [by state](https://midas-tools.pages.dev/hiring/design-and-arts/) · [Excel sample](https://midas-tools.pages.dev/hiring/design-and-arts/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/design-and-arts/feed.xml) |
+| [Safety and security](fields/safety-and-security.md) | 1,717 | 4,765 | 3,003 | [by state](https://midas-tools.pages.dev/hiring/safety-and-security/) · [Excel sample](https://midas-tools.pages.dev/hiring/safety-and-security/sample.csv) · [feed](https://midas-tools.pages.dev/hiring/safety-and-security/feed.xml) |
 
 ## Healthcare
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| BAYADA Home Health Care | 2,151 | 914 | 3 days | over a year |
-| LifeStance | 1,413 | 721 | 4 days | 270 days |
-| Upstream Rehabilitation | 1,088 | 590 | 2 days | over a year |
-| Commonwealth Medical Services | 657 | 550 | 6 days | 364 days |
-| Moffitt | 488 | 360 | today | 187 days |
+| BAYADA Home Health Care | 2,151 | 923 | 4 days | over a year |
+| LifeStance | 1,412 | 712 | today | 271 days |
+| Upstream Rehabilitation | 1,088 | 590 | 3 days | over a year |
+| Commonwealth Medical Services | 660 | 549 | today | 360 days |
+| Moffitt | 510 | 376 | 1 day | 189 days |
 
 [More in healthcare](fields/healthcare.md)
 
@@ -47,11 +47,11 @@ For recruiters and staffing agencies: employers with the most jobs open for 30 d
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| SpaceX | 805 | 572 | today | 240 days |
-| Anduril Industries | 642 | 497 | 4 days | over a year |
-| Accenture Federal Services | 416 | 344 | today | over a year |
-| OpenAI | 215 | 191 | 4 days | over a year |
-| Wyetech LLC | 186 | 186 | 103 days | over a year |
+| SpaceX | 813 | 570 | today | 241 days |
+| Anduril Industries | 639 | 488 | today | over a year |
+| Accenture Federal Services | 412 | 342 | today | over a year |
+| OpenAI | 215 | 191 | 5 days | over a year |
+| Wyetech LLC | 186 | 186 | 104 days | over a year |
 
 [More in software and IT](fields/software-and-it.md)
 
@@ -59,11 +59,11 @@ For recruiters and staffing agencies: employers with the most jobs open for 30 d
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Immune Biopharma | 154 | 154 | 252 days | 254 days |
-| Home Genius Exteriors | 250 | 152 | today | 137 days |
-| Luxury Bath Technologies | 204 | 145 | today | 215 days |
-| DaBella | 273 | 141 | 7 days | 83 days |
-| Bath Concepts Independent Dealers | 264 | 134 | today | 104 days |
+| Immune Biopharma | 154 | 154 | 253 days | 255 days |
+| Home Genius Exteriors | 251 | 151 | today | 138 days |
+| Luxury Bath Technologies | 204 | 144 | today | 216 days |
+| DaBella | 273 | 141 | 8 days | 84 days |
+| Bath Concepts Independent Dealers | 268 | 134 | today | 105 days |
 
 [More in sales](fields/sales.md)
 
@@ -71,11 +71,11 @@ For recruiters and staffing agencies: employers with the most jobs open for 30 d
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| EōS Fitness | 1,030 | 1,023 | 10 days | over a year |
-| House Buyers of America | 244 | 244 | 131 days | over a year |
-| Crunch Fitness - CR Holdings | 239 | 197 | 10 days | 358 days |
-| Carvana | 253 | 142 | 4 days | over a year |
-| SpaceX | 251 | 142 | 6 days | 213 days |
+| EōS Fitness | 1,030 | 1,023 | 11 days | over a year |
+| House Buyers of America | 244 | 244 | 132 days | over a year |
+| Crunch Fitness - CR Holdings | 244 | 197 | today | 359 days |
+| SpaceX | 257 | 142 | today | 214 days |
+| Carvana | 251 | 138 | today | over a year |
 
 [More in management and business](fields/management-and-business.md)
 
@@ -83,11 +83,11 @@ For recruiters and staffing agencies: employers with the most jobs open for 30 d
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| SpaceX | 962 | 701 | 3 days | 246 days |
-| Anduril Industries | 901 | 691 | today | over a year |
-| Langan Engineering & Environmental Services | 394 | 350 | 5 days | 188 days |
-| Shield | 248 | 198 | 3 days | 151 days |
-| Davies Risk Services | 310 | 175 | 4 days | 355 days |
+| Anduril Industries | 899 | 686 | today | over a year |
+| SpaceX | 963 | 682 | today | 247 days |
+| Langan Engineering & Environmental Services | 392 | 346 | today | 189 days |
+| Shield | 248 | 198 | 4 days | 152 days |
+| Davies Risk Services | 310 | 175 | 5 days | 356 days |
 
 [More in engineering](fields/engineering.md)
 
@@ -95,11 +95,11 @@ For recruiters and staffing agencies: employers with the most jobs open for 30 d
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Isuzu Veterans Apprenticeship Program (IVAP) | 301 | 301 | 171 days | 175 days |
-| TruBlue Home Service Ally | 301 | 291 | 2 days | 349 days |
-| ARCO Companies | 253 | 227 | 9 days | 128 days |
-| CentiMark Corporation | 386 | 185 | today | 318 days |
-| SpaceX | 272 | 175 | 4 days | 290 days |
+| Isuzu Veterans Apprenticeship Program (IVAP) | 301 | 301 | 172 days | 176 days |
+| TruBlue Home Service Ally | 301 | 291 | 3 days | 350 days |
+| ARCO Companies | 252 | 225 | today | 129 days |
+| CentiMark Corporation | 384 | 180 | today | 319 days |
+| SpaceX | 267 | 167 | today | 291 days |
 
 [More in skilled trades](fields/skilled-trades.md)
 
@@ -107,11 +107,11 @@ For recruiters and staffing agencies: employers with the most jobs open for 30 d
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Top Shelf Trivia | 522 | 503 | 17 days | 352 days |
-| Peet's | 343 | 337 | 25 days | 210 days |
-| DoorDash High Volume | 232 | 222 | 10 days | over a year |
-| Nexodus Clean | 270 | 192 | 8 days | 126 days |
-| Solidcore | 191 | 186 | 16 days | over a year |
+| Top Shelf Trivia | 522 | 503 | 18 days | 353 days |
+| Peet's | 343 | 337 | 26 days | 211 days |
+| DoorDash High Volume | 231 | 221 | 11 days | over a year |
+| Nexodus Clean | 270 | 192 | 9 days | 127 days |
+| Solidcore | 191 | 186 | 17 days | over a year |
 
 [More in food, hotels and cleaning](fields/food-hotels-and-cleaning.md)
 
@@ -119,11 +119,11 @@ For recruiters and staffing agencies: employers with the most jobs open for 30 d
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Carvana | 369 | 297 | today | over a year |
-| All My Sons Moving & Storage | 233 | 231 | 26 days | 298 days |
-| LRS TRANSPORTATION SOLUTIONS | 210 | 194 | today | 341 days |
-| Professional Transportation Inc | 219 | 149 | 4 days | 189 days |
-| SpaceX | 198 | 147 | 4 days | 258 days |
+| Carvana | 367 | 292 | today | over a year |
+| All My Sons Moving & Storage | 233 | 231 | 27 days | 299 days |
+| LRS TRANSPORTATION SOLUTIONS | 211 | 194 | today | 342 days |
+| Professional Transportation Inc | 219 | 149 | 5 days | 190 days |
+| SpaceX | 198 | 147 | today | 259 days |
 
 [More in driving and warehouse](fields/driving-and-warehouse.md)
 

@@ -1,6 +1,6 @@
 # Legal and compliance: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 3,967 of 6,300 open jobs at 2,269 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 3,993 of 6,421 open jobs at 2,310 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/legal-and-compliance](https://midas-tools.pages.dev/hiring/legal-and-compliance/)**
 
@@ -8,30 +8,33 @@ United States, updated 2026-12-28 21:13 UTC. 3,967 of 6,300 open jobs at 2,269 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Vanguard-IP | 228 | 166 | 11 days | 189 days |
-| Morgan & Morgan, P.A. | 191 | 124 | today | over a year |
-| Wilson Elser - Attorneys | 106 | 100 | 5 days | over a year |
-| Barnes | 89 | 86 | 11 days | over a year |
-| Quintairos, Prieto, Wood & Boyer, P.A. | 89 | 62 | 6 days | 186 days |
-| Axiom Talent Platform | 62 | 59 | today | over a year |
-| The United Firm La Liga Defensora, APC | 64 | 57 | 4 days | over a year |
-| Robertson, Anschutz, Schneid, Crane & Partners, PLLC | 46 | 38 | today | 173 days |
-| Filevine | 33 | 33 | 254 days | over a year |
-| O'Hagan Meyer | 40 | 32 | 5 days | 307 days |
+| Vanguard-IP | 228 | 166 | 12 days | 190 days |
+| Morgan & Morgan, P.A. | 189 | 122 | today | over a year |
+| Wilson Elser - Attorneys | 105 | 98 | today | over a year |
+| Barnes | 89 | 86 | 12 days | over a year |
+| Quintairos, Prieto, Wood & Boyer, P.A. | 89 | 62 | 7 days | 187 days |
+| Axiom Talent Platform | 62 | 59 | 1 day | over a year |
+| The United Firm La Liga Defensora, APC | 63 | 55 | today | over a year |
+| Robertson, Anschutz, Schneid, Crane & Partners, PLLC | 46 | 38 | 1 day | 174 days |
+| Filevine | 33 | 33 | 255 days | over a year |
+| O'Hagan Meyer | 40 | 32 | 6 days | 308 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Compliance Services Manager](https://midas-tools.pages.dev/job/1oejblhgf67/) | Gradient Inc | Clackamas, Oregon, United States | not published |
+| [Senior Corporate Counsel](https://midas-tools.pages.dev/job/11wqnr0ils9/) | PlanetArt | Calabasas, CA, United States | $175k – $215k a year |
+| [Bank Director & Organizer - Compliance (Part Time)](https://midas-tools.pages.dev/job/1n7paagcpnh/) | River | Remote - Americas (North, South, Centra… | not published |
 | [ERISA Class Action Attorney](https://midas-tools.pages.dev/job/1nmuhsb7lz4/) | Morgan & Morgan, P.A. | Cincinnati, Ohio, United States | $170k – $500k a year |
-| [ERISA Class Action Attorney](https://midas-tools.pages.dev/job/0u1xqqhbbf2/) | Morgan & Morgan, P.A. | Atlanta, Georgia, United States | $170k – $500k a year |
+| [ERISA Class Action Attorney](https://midas-tools.pages.dev/job/0t1wwa77kvd/) | Morgan & Morgan, P.A. | Detroit, Michigan, United States | $170k – $500k a year |
 | [Director, Contracting & Legal Operations](https://midas-tools.pages.dev/job/0wx84ibb9vc/) | 24 Hour Home Care - Corporate Division | El Segundo, CA | $147.3k – $172.9k a year |
 | [IP, Technology Patent Counseling and Prosecution Associate or Agent #22669 / 22…](https://midas-tools.pages.dev/job/0xbjsag07l3/) | Vanguard-IP | San Francisco, CA, United States | not published |
 | [Litigation Operations Specialist](https://midas-tools.pages.dev/job/1x6pdfijxpw/) | Johnson Mark PC | Taylorsville, UT, United States | $20 – $25 an hour |
+| [Legal Operations & Commercial Contracts Specialist](https://midas-tools.pages.dev/job/1igj3vs401m/) | Artefact North America | 135 W 26th Street, New York, NY 10001 | $2,500 – $3,000 a month |
 | [Legal Operations & Commercial Contracts Specialist](https://midas-tools.pages.dev/job/18069xr3nr1/) | LinkedIn Job Wrapping | 135 W 26th Street, New York, NY 10001 | $2,500 – $3,000 a month |
 | [Legal Operations & Commercial Contracts Specialist](https://midas-tools.pages.dev/job/13pr87hm58k/) | Welcome to the Jungle | 135 W 26th Street, New York, NY 10001 | $2,500 – $3,000 a month |
 | [Legal Operations & Commercial Contracts Specialist](https://midas-tools.pages.dev/job/0ymnbzlhki7/) | Artefact | 135 W 26th Street, New York, NY 10001 | $2,500 – $3,000 a month |
-| [Legal Operations & Commercial Contracts Specialist](https://midas-tools.pages.dev/job/1igj3vs401m/) | Artefact North America | 135 W 26th Street, New York, NY 10001 | $2,500 – $3,000 a month |
 | [Product Liability - Of Counsel Attorney](https://midas-tools.pages.dev/job/0b72hjf4y89/) | Wilson Elser - Attorneys | San Francisco, California | $225k – $265k a year |
 | [Employment Practices Liability Insurance (EPLI) – Associate Attorney](https://midas-tools.pages.dev/job/0ozqlhu4ztn/) | Wilson Elser - Attorneys | Orange County, California | $160k – $220k a year |
 | [Attorney](https://midas-tools.pages.dev/job/1p724yhm3dw/) | ELG Estate Planning | Seattle, WA, United States | $100k – $150k a year |
@@ -40,9 +43,6 @@ United States, updated 2026-12-28 21:13 UTC. 3,967 of 6,300 open jobs at 2,269 e
 | [Senior Counsel (Remote)](https://midas-tools.pages.dev/job/0ploeha905m/) | Tyson & Mendes LLP | Southern California, CA | $160k – $190k a year |
 | [Crypto Compliance Lead, DeFi](https://midas-tools.pages.dev/job/1nwk8gc23ho/) | Robinhood | Menlo Park, CA | $123k – $165k a year |
 | [People Services Partner, Operations & Compliance](https://midas-tools.pages.dev/job/1ep18gbez60/) | Tailscale | Remote (United States) | $108k – $154k a year |
-| [Legal Assistant (PIP)](https://midas-tools.pages.dev/job/1nlnchxhcp6/) | Kubicki Draper | Miami, FL, United States | not published |
-| [Legal Administrative Specialist](https://midas-tools.pages.dev/job/1t2c57igkqp/) | KMRG, LLC | Pierre, SD, United States | not published |
-| [Legal Assistant](https://midas-tools.pages.dev/job/0761vw9gwxe/) | KMRG, LLC | Pierre, SD, United States | not published |
 
 ## About the numbers
 

@@ -1,6 +1,6 @@
 # Sales: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 19,215 of 29,607 open jobs at 7,767 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 19,328 of 30,331 open jobs at 7,952 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/sales](https://midas-tools.pages.dev/hiring/sales/)**
 
@@ -8,21 +8,30 @@ United States, updated 2026-12-28 21:13 UTC. 19,215 of 29,607 open jobs at 7,767
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Immune Biopharma | 154 | 154 | 252 days | 254 days |
-| Home Genius Exteriors | 250 | 152 | today | 137 days |
-| Luxury Bath Technologies | 204 | 145 | today | 215 days |
-| DaBella | 273 | 141 | 7 days | 83 days |
-| Bath Concepts Independent Dealers | 264 | 134 | today | 104 days |
-| Snap! Mobile, Inc. | 133 | 131 | 13 days | over a year |
-| Prism Biotech | 119 | 119 | 87 days | 88 days |
-| Renuity | 145 | 111 | 5 days | 130 days |
-| Marcus & Millichap Real Estate Investment Services, Inc. | 123 | 110 | 11 days | 150 days |
-| Charlie Health | 112 | 97 | 4 days | over a year |
+| Immune Biopharma | 154 | 154 | 253 days | 255 days |
+| Home Genius Exteriors | 251 | 151 | today | 138 days |
+| Luxury Bath Technologies | 204 | 144 | today | 216 days |
+| DaBella | 273 | 141 | 8 days | 84 days |
+| Bath Concepts Independent Dealers | 268 | 134 | today | 105 days |
+| Snap! Mobile, Inc. | 133 | 131 | 14 days | over a year |
+| Prism Biotech | 119 | 119 | 88 days | 89 days |
+| Marcus & Millichap Real Estate Investment Services, Inc. | 123 | 110 | 12 days | 151 days |
+| Renuity | 145 | 108 | today | 131 days |
+| Crown Medical, Inc. | 96 | 96 | 39 days | 335 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Founding Account Executive](https://midas-tools.pages.dev/job/13cuqm4jj6v/) | Trajectory | San Francisco | not published |
+| [Founding GTM Leader](https://midas-tools.pages.dev/job/1e3zhbf2mou/) | Trajectory | San Francisco | not published |
+| [Account Manager SMB- Business Sales](https://midas-tools.pages.dev/job/10ddeii0meq/) | Verizon | 4402 14th ST W, Bradenton, Florida | not published |
+| [Weekend & Events Sales Representative (Austin, TX - In Office)](https://midas-tools.pages.dev/job/1y9wak18qgh/) | selfpublishing.com | West Lake Hills, TX | $125k – $300k a year |
+| [27- 30h + Daily Bonuses Part Time Sales Representative Kauai Costco](https://midas-tools.pages.dev/job/136pbhgdke8/) | Direct Demo LLC | Lihue, HI, United States | $27 – $30 an hour |
+| [27- 30h + Daily Bonuses Part Time Sales Representative Kapolei Costco](https://midas-tools.pages.dev/job/0ei8xjnhfjb/) | Direct Demo LLC | Kapolei, HI, United States | $27 – $30 an hour |
+| [Enterprise Account Director](https://midas-tools.pages.dev/job/13qtpdo10hi/) | PackageX | Remote - USA | $220k – $250k a year |
+| [Core Pet Sitter / Dog Walker – Warwick Territory (AM & PM Shifts)](https://midas-tools.pages.dev/job/0uceiw55wqu/) | Furry Fellas Pet Service LLC | Warwick, RI, United States | $18 – $20 an hour |
+| [Core Pet Sitter / Dog Walker – Providence Territory (AM & PM Shifts)](https://midas-tools.pages.dev/job/0pj0jzlasdd/) | Furry Fellas Pet Service LLC | Providence, RI, United States | $18 – $20 an hour |
 | [Head of Revenue Operations](https://midas-tools.pages.dev/job/1asw31z3sjf/) | Candid Health | San Francisco | $225k – $325k a year |
 | [Conversion Rate Optimization Strategist](https://midas-tools.pages.dev/job/0nl6wsulps7/) | SHUTTLEBASE | New York City | $90k – $120k a year |
 | [Senior Product Manager, Offers & Loyalty Partnerships](https://midas-tools.pages.dev/job/1r6q3qifp24/) | Hopper | New York - Remote | $220k – $280k a year |
@@ -34,15 +43,6 @@ United States, updated 2026-12-28 21:13 UTC. 19,215 of 29,607 open jobs at 7,767
 | [Automotive Sales Consultant](https://midas-tools.pages.dev/job/1d3e5uki8n0/) | Martin Automotive Group | Huber Heights, Ohio, United States | $50k – $80k a year |
 | [Shed Sales Advisor (Cleburne, TX)](https://midas-tools.pages.dev/job/051vzanjven/) | Ulrich Lifestyle Structures | Cleburne, TX | $50k – $110k a year |
 | [Sales Manager - Bloomingdales Century City](https://midas-tools.pages.dev/job/11hfwkk16vi/) | Reiss | Century City, CA, United States | $24 – $26 an hour |
-| [Relationship Manager II](https://midas-tools.pages.dev/job/1utwqm74nkd/) | First Citizens Community Bank | Ephrata, PA, United States | not published |
-| [Senior Enterprise Sales Executive - Professional Services](https://midas-tools.pages.dev/job/02w62lp80oo/) | DataCamp | New York, United States | not published |
-| [Customer Success Manager (CSM)](https://midas-tools.pages.dev/job/09a4d1r4oyk/) | REMARCABLE INC | Omaha, NE Onsite | $75k – $95k a year |
-| [Sales Counselor](https://midas-tools.pages.dev/job/06z431c3662/) | Everstory Partners | Glen Burnie, MD, United States | $50k – $70k a year |
-| [SALES MANAGER](https://midas-tools.pages.dev/job/1s1abpv4v6s/) | Kia of Alpharetta | Alpharetta, GA, United States | not published |
-| [West Coast Development & Partnerships Associate](https://midas-tools.pages.dev/job/0vvjp71awor/) | Acumen | San Francisco | $73k – $75k a year |
-| [Sales Advisor (Part-Time)](https://midas-tools.pages.dev/job/1vq3489g14w/) | Sézane | Santa Monica, CA, United States | not published |
-| [Enterprise Account Director](https://midas-tools.pages.dev/job/0by8dyk9gqt/) | Indeed Flex | Austin, Texas, United States | $105k – $146k a year |
-| [Cold-calling Appointment Setter - Trivium](https://midas-tools.pages.dev/job/0m107ay81py/) | Trivium | Mexico | not published |
 
 ## About the numbers
 

@@ -1,6 +1,6 @@
 # Office and admin: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 7,319 of 12,913 open jobs at 5,124 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 7,450 of 13,479 open jobs at 5,332 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/office-and-admin](https://midas-tools.pages.dev/hiring/office-and-admin/)**
 
@@ -8,21 +8,24 @@ United States, updated 2026-12-28 21:13 UTC. 7,319 of 12,913 open jobs at 5,124 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Gopuff | 249 | 248 | 20 days | over a year |
-| Veterinary Emergency Group (VEG) | 200 | 146 | 4 days | over a year |
-| Lsaweb | 131 | 130 | 28 days | over a year |
-| EōS Fitness | 108 | 107 | 12 days | over a year |
-| Apartment Life | 105 | 86 | 4 days | over a year |
-| Sage Haus | 186 | 83 | today | 263 days |
-| Propio Language Services | 77 | 76 | 17 days | 132 days |
-| Ethos Veterinary Health | 112 | 73 | 4 days | 333 days |
-| Leigh and Co. | 72 | 71 | 5 days | 250 days |
-| Abercrombie | 60 | 58 | 4 days | 238 days |
+| Gopuff | 249 | 248 | 21 days | over a year |
+| Veterinary Emergency Group (VEG) | 202 | 146 | today | over a year |
+| Lsaweb | 131 | 130 | 29 days | over a year |
+| Abercrombie | 120 | 110 | 1 day | 239 days |
+| EōS Fitness | 108 | 107 | 13 days | over a year |
+| Apartment Life | 105 | 86 | 5 days | over a year |
+| Propio Language Services | 77 | 76 | 18 days | 133 days |
+| Sage Haus | 177 | 72 | today | 176 days |
+| Ethos Veterinary Health | 111 | 71 | today | 334 days |
+| Leigh and Co. | 72 | 71 | 6 days | 251 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Worship Lead & Student Coordinator](https://midas-tools.pages.dev/job/0caa3kwjpws/) | ACF Church | Anchorage, Alaska, United States | $45k – $55k a year |
+| [Funeral Assistant](https://midas-tools.pages.dev/job/0mf15fudo8t/) | Memorial Estates Inc. | Heber City, UT, United States | not published |
+| [Private Events Coordinator - Elicit Brewing Co.](https://midas-tools.pages.dev/job/09scsos5ugx/) | Elicit Brewing Company | Manchester, CT, United States | not published |
 | [Veterinary Assistant](https://midas-tools.pages.dev/job/0cnu3ep5mmv/) | Veterinary Eye Center of Massachusetts | Newton, MA | $21 – $25 an hour |
 | [Licensing Coordinator](https://midas-tools.pages.dev/job/1glwovr5t5i/) | PocketWatch, Inc. | Los Angeles, CA or New York City, NY, U… | $70k – $73k a year |
 | [Assistant Produce Manager](https://midas-tools.pages.dev/job/11w2bna6htd/) | Brookshire's | Farmersville,TX - 1705 West Audie Murph… | not published |
@@ -40,9 +43,6 @@ United States, updated 2026-12-28 21:13 UTC. 7,319 of 12,913 open jobs at 5,124 
 | [Investor Operations Associate](https://midas-tools.pages.dev/job/0vjlzb02d52/) | Point Digital Finance, Inc. | United States | $88.4k – $97.7k a year |
 | [Property Administrator III – Strategic Systems](https://midas-tools.pages.dev/job/01zgnpc4vm0/) | Voyager Technologies, Inc. | Pueblo, CO | $90k – $130k a year |
 | [Park Assistant Manager](https://midas-tools.pages.dev/job/0y92h4uldua/) | Kids Empire MN LLC | Roseville, MN, United States | $18 an hour |
-| [Assistant Operating Partner(Scottsdale)](https://midas-tools.pages.dev/job/0srj9n8edqg/) | PopStroke Holdings LLC | Scottsdale, AZ | not published |
-| [Intake Coordinator - Emerson, NJ](https://midas-tools.pages.dev/job/1m0hdxehgiu/) | Local Infusion | Emerson, NJ | $24 – $25 an hour |
-| [Service Operations Coordinator](https://midas-tools.pages.dev/job/0dgpxdrjiul/) | Holtzman Oil Corp./Holtzman Propane | Mount Jackson, VA, United States | not published |
 
 ## About the numbers
 

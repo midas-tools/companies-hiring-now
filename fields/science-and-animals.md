@@ -1,6 +1,6 @@
 # Science and animals: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 3,931 of 5,549 open jobs at 1,519 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 3,934 of 5,624 open jobs at 1,560 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/science-and-animals](https://midas-tools.pages.dev/hiring/science-and-animals/)**
 
@@ -8,21 +8,23 @@ United States, updated 2026-12-28 21:13 UTC. 3,931 of 5,549 open jobs at 1,519 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Western Veterinary Partners | 327 | 275 | 4 days | 150 days |
-| Veterinary Emergency Group (VEG) | 227 | 191 | 5 days | over a year |
-| Ethos Veterinary Health | 255 | 183 | today | 335 days |
-| Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | 140 | 131 | 17 days | 351 days |
-| Petfolk | 116 | 94 | 4 days | 361 days |
-| VetEvolve | 99 | 91 | 17 days | over a year |
-| Veterinary Practice Partners | 168 | 89 | 4 days | over a year |
-| DVM Focus | 85 | 85 | 66 days | 106 days |
-| Modern Animal | 74 | 73 | 26 days | over a year |
-| Veritas Veterinary Partners | 65 | 59 | today | over a year |
+| Western Veterinary Partners | 323 | 270 | today | 151 days |
+| Veterinary Emergency Group (VEG) | 228 | 190 | today | over a year |
+| Ethos Veterinary Health | 253 | 180 | today | 336 days |
+| Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | 140 | 131 | 18 days | 352 days |
+| Petfolk | 117 | 94 | today | 362 days |
+| VetEvolve | 99 | 91 | 18 days | over a year |
+| DVM Focus | 85 | 85 | 67 days | 107 days |
+| Veterinary Practice Partners | 167 | 84 | today | over a year |
+| Modern Animal | 74 | 73 | 27 days | over a year |
+| Veritas Veterinary Partners | 65 | 59 | 1 day | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [Traveler Cath Lab Tech Nights](https://midas-tools.pages.dev/job/18mamsikw33/) | HonorHealth | Various Locations – Phoenix, AZ | not published |
+| [Volunteer Opportunities - Pet / Animal Related / Special Skills](https://midas-tools.pages.dev/job/102t9he5iu5/) | Furry Fellas Pet Service LLC | Rhode Island, RI, United States | not published |
 | [Wildlife Service Manager](https://midas-tools.pages.dev/job/19tnqxded7m/) | Thomas Pest Services | Albany, NY, United States | $70k – $80k a year |
 | [Laboratory Manager](https://midas-tools.pages.dev/job/0zozgn9lper/) | Optima Medical | Prescott Valley, Arizona | not published |
 | [Veterinary Business Partner](https://midas-tools.pages.dev/job/12o0u6w9wrc/) | Petfolk | San Antonio, TX | not published |
@@ -41,8 +43,6 @@ United States, updated 2026-12-28 21:13 UTC. 3,931 of 5,549 open jobs at 1,519 e
 | [Lab Pack Specialist](https://midas-tools.pages.dev/job/1wvy38h7y06/) | Triumvirate Environmental | Indianapolis, IN | not published |
 | [Veterinary Technician - Primary Care](https://midas-tools.pages.dev/job/156unn4me2a/) | EVG Specialty Network | Washington, DC | not published |
 | [Environmental Specialist](https://midas-tools.pages.dev/job/0wnifypbtpj/) | Triumvirate Environmental | Melrose Park, IL | not published |
-| [Senior Scientist - High Power Microwave](https://midas-tools.pages.dev/job/0vr2xut3s4q/) | GRVTY | Albuquerque, New Mexico, United States | not published |
-| [Registered Veterinary Technician (RVT)](https://midas-tools.pages.dev/job/0sak1mv5thy/) | Western Veterinary Partners | Batavia, OH | $22 – $26 an hour |
 
 ## About the numbers
 

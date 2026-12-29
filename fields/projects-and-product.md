@@ -1,6 +1,6 @@
 # Projects and product: employers with jobs open 30 days or more
 
-United States, updated 2026-12-28 21:13 UTC. 6,101 of 8,929 open jobs at 3,960 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-29 18:20 UTC. 6,144 of 9,102 open jobs at 4,022 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/projects-and-product](https://midas-tools.pages.dev/hiring/projects-and-product/)**
 
@@ -8,16 +8,16 @@ United States, updated 2026-12-28 21:13 UTC. 6,101 of 8,929 open jobs at 3,960 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Anduril Industries | 120 | 91 | 9 days | over a year |
-| Michels Corporation | 74 | 67 | 10 days | over a year |
-| Veeva | 72 | 67 | 16 days | over a year |
-| Loenbro | 50 | 35 | 4 days | over a year |
-| Langan Engineering & Environmental Services | 41 | 34 | 10 days | 188 days |
-| Atwell, LLC | 39 | 31 | 19 days | 340 days |
-| Consigli Construction | 32 | 30 | 17 days | 355 days |
-| Primee | 32 | 28 | 12 days | over a year |
-| Stripe | 33 | 27 | 9 days | 340 days |
-| Databricks | 26 | 26 | 34 days | over a year |
+| Anduril Industries | 120 | 91 | 10 days | over a year |
+| Veeva | 72 | 67 | 17 days | over a year |
+| Michels Corporation | 72 | 65 | 11 days | over a year |
+| Langan Engineering & Environmental Services | 40 | 34 | 14 days | 189 days |
+| Loenbro | 48 | 31 | today | 272 days |
+| Atwell, LLC | 39 | 31 | 20 days | 341 days |
+| Consigli Construction | 32 | 30 | 18 days | 356 days |
+| Primee | 32 | 28 | 13 days | over a year |
+| Stripe | 33 | 27 | 10 days | 341 days |
+| Trane Technologies | 32 | 27 | today | 102 days |
 
 ## Jobs that just passed 30 days
 
