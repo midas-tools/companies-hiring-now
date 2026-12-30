@@ -1,6 +1,6 @@
 # Management and business: employers with jobs open 30 days or more
 
-United States, updated 2026-12-29 18:20 UTC. 18,988 of 30,699 open jobs at 9,869 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-30 21:09 UTC. 19,324 of 31,411 open jobs at 10,086 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/management-and-business](https://midas-tools.pages.dev/hiring/management-and-business/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-29 18:20 UTC. 18,988 of 30,699 open jobs at 9,869
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| EōS Fitness | 1,030 | 1,023 | 11 days | over a year |
-| House Buyers of America | 244 | 244 | 132 days | over a year |
-| Crunch Fitness - CR Holdings | 244 | 197 | today | 359 days |
-| SpaceX | 257 | 142 | today | 214 days |
-| Carvana | 251 | 138 | today | over a year |
-| Anduril Industries | 192 | 133 | today | over a year |
-| Veeva | 107 | 103 | 26 days | over a year |
-| Joy Memories | 95 | 95 | 105 days | 112 days |
-| WealthBridge Financial Group | 107 | 94 | 1 day | 301 days |
-| Abercrombie | 91 | 89 | 14 days | 239 days |
+| EōS Fitness | 1,030 | 1,023 | 12 days | over a year |
+| House Buyers of America | 244 | 244 | 133 days | over a year |
+| Crunch Fitness - CR Holdings | 244 | 197 | 1 day | 360 days |
+| SpaceX | 257 | 146 | 1 day | 215 days |
+| Abercrombie | 143 | 141 | 15 days | 240 days |
+| Anduril Industries | 192 | 133 | 1 day | over a year |
+| Carvana | 247 | 129 | today | over a year |
+| Veeva | 107 | 103 | 27 days | over a year |
+| Joy Memories | 95 | 95 | 106 days | 113 days |
+| WealthBridge Financial Group | 107 | 94 | 2 days | 302 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Buffalo Wild Wings GO ~ Restaurant General Manager](https://midas-tools.pages.dev/job/0qotpjicdry/) | High 5 Hospitality LLC | Easton, MD, United States | $55k – $65k a year |
-| [Associate Executive Director](https://midas-tools.pages.dev/job/1w3imn18xq6/) | Ciel Huntington LLC | Janesville, WI, United States | not published |
-| [Director, Total Rewards](https://midas-tools.pages.dev/job/1u9u6cka41c/) | Ethos Life | Remote US | $200k – $300k a year |
-| [Mixing Supervisor](https://midas-tools.pages.dev/job/0t19z3k1wyy/) | Izzio Artisan Bakery LLC | Thornton, CO, United States | $70k – $90k a year |
-| [Lead Small Cell Technician - Balch Springs, TX](https://midas-tools.pages.dev/job/1q7p2h94xcz/) | Future Infrastructure, LLC | Balch Springs, TX | not published |
-| [Temporary Associate](https://midas-tools.pages.dev/job/17hw0or37nw/) | Tapestry | Albertville, Minnesota, USA (Albertvill… | not published |
-| [Bar Manager](https://midas-tools.pages.dev/job/1mdvcgggl4o/) | The Met Downtown | Cheyenne, Wyoming, United States | not published |
-| [Outside Operations](https://midas-tools.pages.dev/job/04blraia0pp/) | Jonathan's Landing Golf Club | Jupiter, FL, United States | $12 – $13 an hour |
-| [Manager, Consumer Products Licensing](https://midas-tools.pages.dev/job/1oo7zxwmbcp/) | PocketWatch, Inc. | Los Angeles, CA or New York City, NY, U… | $95k – $110k a year |
-| [Temporary Senior Insights Analyst, Collaborative Journalism](https://midas-tools.pages.dev/job/1wdg7w71az2/) | NPR | Remote | $99.4k – $113.5k a year |
-| [Care Partner](https://midas-tools.pages.dev/job/066l680l6af/) | HarborChase of Boynton | Boynton Beach, FL, United States | not published |
-| [Temporary Associate](https://midas-tools.pages.dev/job/06knfkyartu/) | Tapestry | Byron Center, Michigan, USA (Tanger Out… | not published |
-| [Full- Time Team Lead](https://midas-tools.pages.dev/job/0mvgpefda8k/) | Sky Zone | Torrance, CA | not published |
-| [Property Manager](https://midas-tools.pages.dev/job/0evqkatblhx/) | United Property Associates | Norfolk, Virginia, United States | not published |
-| [Baleen Events Manager](https://midas-tools.pages.dev/job/0otf34v1oih/) | LaPlaya Beach & Golf Resort, a Noble Ho… | Naples, FL, United States | $60k – $65k a year |
-| [Front/Service Lead](https://midas-tools.pages.dev/job/1uqswx4joaa/) | Tokyo Joes LLC | Mesa, AZ, United States | not published |
-| [Front/Service Lead](https://midas-tools.pages.dev/job/12h1nq6hkfq/) | Tokyo Joes LLC | Lakewood, CO, United States | not published |
-| [Quality Inspection Technician](https://midas-tools.pages.dev/job/1ozi5ph2w2f/) | Invinity | 2793 Loker Ave W Carlsbad, CA | $30 – $32 an hour |
-| [Part-Time Estate Sale & Online Auction Associate](https://midas-tools.pages.dev/job/0weft50clvq/) | Caring Transitions | San Francisco, CA, United States | not published |
-| [Director, IT](https://midas-tools.pages.dev/job/07ff7wb73xx/) | Shipfusion | Carol Stream, Illinois, United States | $140k – $180k a year |
+| [Lolli & Pops Service Lead](https://midas-tools.pages.dev/job/11br9mfb7gq/) | Lolli & Pops - Hammond's Candies | Fairfax, VA | not published |
+| [Flooring Category Manager](https://midas-tools.pages.dev/job/1cnmz2zh6tl/) | Drexel Building Supply Inc | Campbellsport, WI, United States | not published |
+| [Seasonal Camp Treetown Director](https://midas-tools.pages.dev/job/1gzvoowiun3/) | Ann Arbor YMCA | Ann Arbor, MI, United States | not published |
+| [Drug Discovery Director](https://midas-tools.pages.dev/job/1vmlv28mcqc/) | Radiomedix, Inc. | Houston, TX, United States | not published |
+| [Framer (Cleburne, TX)](https://midas-tools.pages.dev/job/0sgwkv6g47a/) | Ulrich Lifestyle Structures | Cleburne, TX | $20 – $25 an hour |
+| [Director of Consulting](https://midas-tools.pages.dev/job/1k5wkrb2vyc/) | Prime Buchholz LLC | Portsmouth, NH, United States | $170k – $260k a year |
+| [General Manager](https://midas-tools.pages.dev/job/1oosip5ksl8/) | Fabio Viviani Hospitality Group | Lake Zurich, IL, United States | $90k – $100k a year |
+| [Senior Director, Company Operations](https://midas-tools.pages.dev/job/0ra3fsx0zl8/) | Elite Technology | US - Remote | $209k – $240k a year |
+| [General Manager](https://midas-tools.pages.dev/job/0qr5xy11rg2/) | 1-800-GOT-JUNK? | Chantilly, VA | $90k – $130k a year |
+| [COO (Chief Operating Officer)](https://midas-tools.pages.dev/job/04tk3325xsa/) | Move For Hunger | United States | not published |
+| [Automotive Service Manager](https://midas-tools.pages.dev/job/0z7r7ufctw4/) | AAMCO Transmissions and Total Car Care | Euless, TX, United States | not published |
+| [Plant Director](https://midas-tools.pages.dev/job/0bihym873ma/) | ePac Flexible Packaging | Louisville, CO | not published |
+| [Event Lead](https://midas-tools.pages.dev/job/1x9vz3j1arr/) | YMCA of Central Texas | Cedar Park, TX, United States | $20 – $23 an hour |
+| [Community Director](https://midas-tools.pages.dev/job/0lv4pxd6mir/) | Gallery Residential | Chester, VA, United States | not published |
+| [Real Estate Expansion Specialist](https://midas-tools.pages.dev/job/03jgcyabvzm/) | Saronic | Austin, TX | not published |
+| [Enterprise Systems Operations Manager](https://midas-tools.pages.dev/job/142jr7mlh5q/) | Bright Vision Technologies | Nampa, ID, United States | $115k – $165k a year |
+| [Production Reliability Lead](https://midas-tools.pages.dev/job/0oxhnyy1g4m/) | Bright Vision Technologies | Dallas, TX, United States | $115k – $165k a year |
+| [Utilities & Facilities Manager](https://midas-tools.pages.dev/job/1y99sf282b8/) | TCM | Prairie View, TX | not published |
+| [Commissary Supervisor](https://midas-tools.pages.dev/job/0840rq7900e/) | Challenge Unlimited Inc | Mascoutah, IL, United States | not published |
+| [Inkjet Technician](https://midas-tools.pages.dev/job/1uhq9b835l8/) | Dandy | USA - Provo UT | not published |
 
 ## About the numbers
 

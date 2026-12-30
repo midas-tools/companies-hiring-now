@@ -1,6 +1,6 @@
 # Science and animals: employers with jobs open 30 days or more
 
-United States, updated 2026-12-29 18:20 UTC. 3,934 of 5,624 open jobs at 1,560 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-30 21:09 UTC. 3,990 of 5,752 open jobs at 1,590 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/science-and-animals](https://midas-tools.pages.dev/hiring/science-and-animals/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-29 18:20 UTC. 3,934 of 5,624 open jobs at 1,560 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Western Veterinary Partners | 323 | 270 | today | 151 days |
-| Veterinary Emergency Group (VEG) | 228 | 190 | today | over a year |
-| Ethos Veterinary Health | 253 | 180 | today | 336 days |
-| Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | 140 | 131 | 18 days | 352 days |
-| Petfolk | 117 | 94 | today | 362 days |
-| VetEvolve | 99 | 91 | 18 days | over a year |
-| DVM Focus | 85 | 85 | 67 days | 107 days |
-| Veterinary Practice Partners | 167 | 84 | today | over a year |
-| Modern Animal | 74 | 73 | 27 days | over a year |
-| Veritas Veterinary Partners | 65 | 59 | 1 day | over a year |
+| Western Veterinary Partners | 325 | 267 | today | 152 days |
+| Ethos Veterinary Health | 253 | 180 | today | 337 days |
+| Veterinary Emergency Group (VEG) | 227 | 175 | today | over a year |
+| Heartstrings Pet Hospice, In-Home Euthanasia & Aftercare | 140 | 131 | 19 days | 353 days |
+| Veterinary Practice Partners | 167 | 92 | today | over a year |
+| Petfolk | 115 | 92 | 1 day | 363 days |
+| VetEvolve | 100 | 91 | today | over a year |
+| DVM Focus | 85 | 85 | 68 days | 108 days |
+| Modern Animal | 74 | 73 | 28 days | over a year |
+| Veritas Veterinary Partners | 65 | 59 | 2 days | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Traveler Cath Lab Tech Nights](https://midas-tools.pages.dev/job/18mamsikw33/) | HonorHealth | Various Locations – Phoenix, AZ | not published |
-| [Volunteer Opportunities - Pet / Animal Related / Special Skills](https://midas-tools.pages.dev/job/102t9he5iu5/) | Furry Fellas Pet Service LLC | Rhode Island, RI, United States | not published |
-| [Wildlife Service Manager](https://midas-tools.pages.dev/job/19tnqxded7m/) | Thomas Pest Services | Albany, NY, United States | $70k – $80k a year |
-| [Laboratory Manager](https://midas-tools.pages.dev/job/0zozgn9lper/) | Optima Medical | Prescott Valley, Arizona | not published |
-| [Veterinary Business Partner](https://midas-tools.pages.dev/job/12o0u6w9wrc/) | Petfolk | San Antonio, TX | not published |
-| [Veterinary Technician](https://midas-tools.pages.dev/job/1picedeb3g4/) | Western Veterinary Partners | Stuart, FL | $21 – $23 an hour |
-| [Environmental Specialist](https://midas-tools.pages.dev/job/1jn8imc0rb0/) | LG Electronics | Clarksville, TN | not published |
-| [Veterinary Technician](https://midas-tools.pages.dev/job/1onpetj3dsq/) | Petroglyph & Coronado Pet Hospitals | Albuquerque, NM, United States | not published |
-| [Laboratory Supervisor](https://midas-tools.pages.dev/job/0ru0h3l1wop/) | Izzio Artisan Bakery LLC | Thornton, CO, United States | $36 – $38 an hour |
-| [Laboratory Supervisor](https://midas-tools.pages.dev/job/09zq31qe6vs/) | Izzio Artisan Bakery LLC | Louisville, CO, United States | $36 – $38 an hour |
-| [Veterinary Anatomic Pathology Resident Rotation in Marine Mammal Medicine and P…](https://midas-tools.pages.dev/job/0eaz05pl7kc/) | The Marine Mammal Center | Sausalito, CA, United States | not published |
-| [Research Associate I, Upstream in vivo Antibody Discovery](https://midas-tools.pages.dev/job/10jv6umf662/) | Twist Bioscience | USA - Quincy, MA | $61k – $70k a year |
-| [Scientist, Chemical Biology & Screening](https://midas-tools.pages.dev/job/07tmrzbjcpv/) | Birdwood | San Carlos, CA | not published |
-| [Scientist, Protein Biochemistry & Biophysics](https://midas-tools.pages.dev/job/09udbjxj9z9/) | Birdwood | San Carlos, CA | not published |
-| [Veterinarian - Co-Owner](https://midas-tools.pages.dev/job/03h61xv2jhs/) | Veterinary Practice Partners | Fallston, MD | $120k – $150k a year |
-| [Scientist, Nucleotide Chemistry](https://midas-tools.pages.dev/job/0tooua42pbe/) | Ultima Genomics | Fremont, California, United States | $95k – $120k a year |
-| [Intake Specialist](https://midas-tools.pages.dev/job/03eo3fr54vl/) | Pacific Asian Consortium in Employment | Los Angeles, CA, United States | $19 – $22 an hour |
-| [Lab Pack Specialist](https://midas-tools.pages.dev/job/1wvy38h7y06/) | Triumvirate Environmental | Indianapolis, IN | not published |
-| [Veterinary Technician - Primary Care](https://midas-tools.pages.dev/job/156unn4me2a/) | EVG Specialty Network | Washington, DC | not published |
-| [Environmental Specialist](https://midas-tools.pages.dev/job/0wnifypbtpj/) | Triumvirate Environmental | Melrose Park, IL | not published |
+| [Licensed Veterinary Technician](https://midas-tools.pages.dev/job/08id81eg5ac/) | Veterinary Practice Partners | Orland, ME | $24 – $26 an hour |
+| [Lodge/Kennel Attendant](https://midas-tools.pages.dev/job/19i5i2vazi5/) | Mighty Pet | Menominee, MI, United States | not published |
+| [Veterinary Technician](https://midas-tools.pages.dev/job/1v5ymundqsc/) | Veterinary Practice Partners | East Meadow, NY | $19 – $25 an hour |
+| [Veterinary Practice Manager](https://midas-tools.pages.dev/job/1jz0r0ule1n/) | Associated Veterinary Partners | Mount Washington, KY, United States | not published |
+| [Animal Caretaker Manager In Training](https://midas-tools.pages.dev/job/0ufvt5jh6di/) | Prestage | Houston, MS, United States | not published |
+| [Animal Caretaker](https://midas-tools.pages.dev/job/148h6q9fo56/) | Prestage | Pheba, MS, United States | not published |
+| [Research Science Intern (PhD)](https://midas-tools.pages.dev/job/0ewk0f597uw/) | Datadog | New York, New York, USA | $110k – $135k a year |
+| [Agronomy Operations Senior](https://midas-tools.pages.dev/job/1edonk25fd4/) | Landus | Mitchellville, IA, United States | not published |
+| [Agronomy Operations Senior](https://midas-tools.pages.dev/job/09okklo5rci/) | Landus | Perry, IA, United States | not published |
+| [Veterinary Technician, Internal Medicine](https://midas-tools.pages.dev/job/090pmj2fotv/) | Ethos Veterinary Health | Estero, FL, United States | $22 – $29 an hour |
+| [Laboratory Analyst in Training](https://midas-tools.pages.dev/job/1mds3uv0s4g/) | The GEL Group, Inc. | Wilmington, NC | not published |
+| [Laboratory Analyst in Training](https://midas-tools.pages.dev/job/0es7lu62ov7/) | The GEL Group, Inc. | Charleston, SC | not published |
+| [ENVIRONMENTAL SERVICES TECHNICIAN, Part-time](https://midas-tools.pages.dev/job/0ryve85c8yz/) | Fulton County Health Center | Wauseon, OH, United States | not published |
+| [Licensed Veterinary Technician, Dentistry](https://midas-tools.pages.dev/job/1x6oym85agn/) | Schwarzman Animal Medical Center | 510 East 62nd Street, New York, NY 10065 | not published |
+| [Research Operations Manager](https://midas-tools.pages.dev/job/1pwocdxjnuf/) | Apollo Research | London & San Francisco | $141k – $234k a year |
+| [Research Associate (Protein Science)](https://midas-tools.pages.dev/job/1qw2qmgc08e/) | Neion Bio | New York, NY, United States | $90k – $120k a year |
+| [R&D Specialist](https://midas-tools.pages.dev/job/0f2ledql1k0/) | Coroplast Tape Corporation | Rock Hill, SC, United States | not published |
+| [Specimen Collector II - 1966](https://midas-tools.pages.dev/job/1mcgs4a5ldm/) | Millennium Health | Anchorage, Alaska, United States | $22 – $25 an hour |
+| [Specimen Collector II- 1754](https://midas-tools.pages.dev/job/0we6kv3fzgq/) | Millennium Health | Rochester, Minnesota, United States | $19 – $22 an hour |
+| [Environmental Services Aide II](https://midas-tools.pages.dev/job/07xop0g07rn/) | TMH The Miriam Hospital | The Miriam Hospital | not published |
 
 ## About the numbers
 

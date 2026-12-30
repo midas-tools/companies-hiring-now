@@ -1,6 +1,6 @@
 # Sales: employers with jobs open 30 days or more
 
-United States, updated 2026-12-29 18:20 UTC. 19,328 of 30,331 open jobs at 7,952 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-30 21:09 UTC. 19,635 of 31,124 open jobs at 8,062 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/sales](https://midas-tools.pages.dev/hiring/sales/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-29 18:20 UTC. 19,328 of 30,331 open jobs at 7,952
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Immune Biopharma | 154 | 154 | 253 days | 255 days |
-| Home Genius Exteriors | 251 | 151 | today | 138 days |
-| Luxury Bath Technologies | 204 | 144 | today | 216 days |
-| DaBella | 273 | 141 | 8 days | 84 days |
-| Bath Concepts Independent Dealers | 268 | 134 | today | 105 days |
-| Snap! Mobile, Inc. | 133 | 131 | 14 days | over a year |
-| Prism Biotech | 119 | 119 | 88 days | 89 days |
-| Marcus & Millichap Real Estate Investment Services, Inc. | 123 | 110 | 12 days | 151 days |
-| Renuity | 145 | 108 | today | 131 days |
-| Crown Medical, Inc. | 96 | 96 | 39 days | 335 days |
+| DaBella | 273 | 197 | 9 days | 85 days |
+| Home Genius Exteriors | 252 | 157 | today | 139 days |
+| Immune Biopharma | 154 | 154 | 254 days | 256 days |
+| Luxury Bath Technologies | 209 | 140 | today | 217 days |
+| Snap! Mobile, Inc. | 135 | 133 | 15 days | over a year |
+| Bath Concepts Independent Dealers | 260 | 121 | today | 95 days |
+| Prism Biotech | 119 | 119 | 89 days | 90 days |
+| Renuity | 146 | 111 | 1 day | 132 days |
+| Marcus & Millichap Real Estate Investment Services, Inc. | 123 | 110 | 13 days | 152 days |
+| Crown Medical, Inc. | 96 | 96 | 40 days | 336 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Founding Account Executive](https://midas-tools.pages.dev/job/13cuqm4jj6v/) | Trajectory | San Francisco | not published |
-| [Founding GTM Leader](https://midas-tools.pages.dev/job/1e3zhbf2mou/) | Trajectory | San Francisco | not published |
-| [Account Manager SMB- Business Sales](https://midas-tools.pages.dev/job/10ddeii0meq/) | Verizon | 4402 14th ST W, Bradenton, Florida | not published |
-| [Weekend & Events Sales Representative (Austin, TX - In Office)](https://midas-tools.pages.dev/job/1y9wak18qgh/) | selfpublishing.com | West Lake Hills, TX | $125k – $300k a year |
-| [27- 30h + Daily Bonuses Part Time Sales Representative Kauai Costco](https://midas-tools.pages.dev/job/136pbhgdke8/) | Direct Demo LLC | Lihue, HI, United States | $27 – $30 an hour |
-| [27- 30h + Daily Bonuses Part Time Sales Representative Kapolei Costco](https://midas-tools.pages.dev/job/0ei8xjnhfjb/) | Direct Demo LLC | Kapolei, HI, United States | $27 – $30 an hour |
-| [Enterprise Account Director](https://midas-tools.pages.dev/job/13qtpdo10hi/) | PackageX | Remote - USA | $220k – $250k a year |
-| [Core Pet Sitter / Dog Walker – Warwick Territory (AM & PM Shifts)](https://midas-tools.pages.dev/job/0uceiw55wqu/) | Furry Fellas Pet Service LLC | Warwick, RI, United States | $18 – $20 an hour |
-| [Core Pet Sitter / Dog Walker – Providence Territory (AM & PM Shifts)](https://midas-tools.pages.dev/job/0pj0jzlasdd/) | Furry Fellas Pet Service LLC | Providence, RI, United States | $18 – $20 an hour |
-| [Head of Revenue Operations](https://midas-tools.pages.dev/job/1asw31z3sjf/) | Candid Health | San Francisco | $225k – $325k a year |
-| [Conversion Rate Optimization Strategist](https://midas-tools.pages.dev/job/0nl6wsulps7/) | SHUTTLEBASE | New York City | $90k – $120k a year |
-| [Senior Product Manager, Offers & Loyalty Partnerships](https://midas-tools.pages.dev/job/1r6q3qifp24/) | Hopper | New York - Remote | $220k – $280k a year |
-| [Automotive Sales - Honda](https://midas-tools.pages.dev/job/1l61lmj6m0e/) | Ciocca Management Company Inc | Hanover, PA, United States | not published |
-| [Outside Sales Rep – Commercial/OTR Tires](https://midas-tools.pages.dev/job/1gq21k5a0dk/) | Purcell Tire & Service Centers | Billings, MT, United States | $75k – $90k a year |
-| [Technical Customer Success Manager](https://midas-tools.pages.dev/job/0unr56v7sv9/) | Artemis | New York City | not published |
-| [Senior Director, Revenue Strategy & Operations, Americas](https://midas-tools.pages.dev/job/1sar8nf2hfz/) | Airwallex | US - New York | $180k – $270k a year |
-| [Automotive Sales Consultant](https://midas-tools.pages.dev/job/1fbz5kmep3b/) | Martin Automotive Group | Centerville, OH, United States | $60k – $90k a year |
-| [Automotive Sales Consultant](https://midas-tools.pages.dev/job/1d3e5uki8n0/) | Martin Automotive Group | Huber Heights, Ohio, United States | $50k – $80k a year |
-| [Shed Sales Advisor (Cleburne, TX)](https://midas-tools.pages.dev/job/051vzanjven/) | Ulrich Lifestyle Structures | Cleburne, TX | $50k – $110k a year |
-| [Sales Manager - Bloomingdales Century City](https://midas-tools.pages.dev/job/11hfwkk16vi/) | Reiss | Century City, CA, United States | $24 – $26 an hour |
+| [Customer Rental Sales Agent](https://midas-tools.pages.dev/job/1fh7txfjiy2/) | Budget Car and Truck Rental of Kansas C… | Olathe, KS, United States | $15 – $20 an hour |
+| [Field Canvasser - Urgently Hiring](https://midas-tools.pages.dev/job/0yo2ddh76x8/) | Renuity | Town 'N' Country, FL | $60k – $80k a year |
+| [Field Canvasser - Urgently Hiring](https://midas-tools.pages.dev/job/0f0aa9elaeo/) | Renuity | Orlando, FL | $60k – $80k a year |
+| [Account Executive](https://midas-tools.pages.dev/job/1h48m1g1shm/) | Weigel Broadcasting Co | South Bend, IN, United States | not published |
+| [Inside Sales Account Executive (Eastern or Central Time Zone)](https://midas-tools.pages.dev/job/084dsl0chil/) | Follett Software, LLC | Remote - USA | not published |
+| [Sales Manager in Training](https://midas-tools.pages.dev/job/0hpz8infa4c/) | Home Genius Exteriors | Nashville, TN, United States | $90k – $225k a year |
+| [Sales Manager in Training](https://midas-tools.pages.dev/job/1ifn6bd584i/) | Home Genius Exteriors | Hendersonville, TN, United States | $90k – $225k a year |
+| [IT Account Manager](https://midas-tools.pages.dev/job/0w1biv0j91x/) | SecurenetMD | Lewes, DE, United States | not published |
+| [Business Development Representative](https://midas-tools.pages.dev/job/1cuizn37k8k/) | AGAT Laboratories | Tempe, AZ, United States | not published |
+| [Outside Sales Representative](https://midas-tools.pages.dev/job/1jx08n408nl/) | Capital Business Systems | Scottsbluff, NE, United States | not published |
+| [Outside Sales Representative](https://midas-tools.pages.dev/job/1c1rnw02eij/) | Capital Business Systems | Laramie, WY, United States | not published |
+| [Enterprise Account Executive](https://midas-tools.pages.dev/job/0hfkr9x8vy2/) | OneTrust | Denver, Colorado | $112.5k – $168.8k a year |
+| [Sales Counselor](https://midas-tools.pages.dev/job/08vxo4qhf4c/) | Everstory Partners | Memphis, TN, United States | $60k – $80k a year |
+| [Sales Manager Wind Energy - USA](https://midas-tools.pages.dev/job/1ddorcuiwsc/) | Global Wind Service | Carrollton, Texas, United States | not published |
+| [Founding Sales Development Representative (SDR)](https://midas-tools.pages.dev/job/07t2bqdl846/) | Plasma Industries | Seattle | not published |
+| [BDC Automotive Sales Representative](https://midas-tools.pages.dev/job/1mnu59amctc/) | Honda West | Elyria, OH, United States | not published |
+| [Relationship Manager](https://midas-tools.pages.dev/job/18pfk4v013r/) | Agile Defense | Washington, D.C. | $80k – $90k a year |
+| [Entry-Level Business Development Associate (Remote)](https://midas-tools.pages.dev/job/10voks24mh1/) | Fisher Agencies | GA, United States | not published |
+| [Account Executive, Strategic Enterprise](https://midas-tools.pages.dev/job/0t6qrhweise/) | Daloopa, Inc. | Hybrid (New York, NY, US) | not published |
+| [Channel Account Manager (East Region)](https://midas-tools.pages.dev/job/1xfzlbydmlf/) | ArmorCode Inc. | Remote | not published |
 
 ## About the numbers
 

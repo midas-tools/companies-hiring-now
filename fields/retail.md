@@ -1,6 +1,6 @@
 # Retail: employers with jobs open 30 days or more
 
-United States, updated 2026-12-29 18:20 UTC. 6,646 of 11,692 open jobs at 1,595 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-30 21:09 UTC. 7,088 of 12,392 open jobs at 1,624 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/retail](https://midas-tools.pages.dev/hiring/retail/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-29 18:20 UTC. 6,646 of 11,692 open jobs at 1,595 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Gopuff | 395 | 389 | 5 days | over a year |
-| Rebel Convenience Stores | 409 | 344 | 1 day | 259 days |
-| Weis | 275 | 171 | 1 day | 328 days |
-| Brookshire's | 264 | 168 | 1 day | 101 days |
-| PHG Retail Services | 273 | 165 | 13 days | 284 days |
-| Blufox Mobile | 162 | 159 | 8 days | 307 days |
-| gorjana | 165 | 157 | 13 days | over a year |
-| Evereve Incorporated | 155 | 139 | 7 days | 342 days |
-| Blue Link Wireless an Authorized Retailer of AT&T | 116 | 115 | 27 days | 125 days |
-| Cscgeneration 2 | 118 | 110 | 5 days | over a year |
+| Gopuff | 395 | 389 | 6 days | over a year |
+| Rebel Convenience Stores | 404 | 343 | today | 260 days |
+| Brookshire's | 421 | 328 | 1 day | 226 days |
+| Tapestry | 243 | 192 | 1 day | 276 days |
+| Weis | 275 | 174 | 2 days | 329 days |
+| PHG Retail Services | 273 | 165 | 14 days | 285 days |
+| Blufox Mobile | 162 | 159 | 9 days | 308 days |
+| gorjana | 165 | 156 | today | over a year |
+| Evereve Incorporated | 155 | 140 | 8 days | 343 days |
+| Blue Link Wireless an Authorized Retailer of AT&T | 117 | 116 | 28 days | 126 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Full-Time Assistant Store Manager](https://midas-tools.pages.dev/job/1tqrqjolvda/) | 89th & Madison | Orlando, FL, United States | not published |
-| [Grocery Manager](https://midas-tools.pages.dev/job/1ctbmcxkrqd/) | Brookshire's | Tulsa,OK - 1885 South Yale | not published |
-| [Office cashier](https://midas-tools.pages.dev/job/06ys5rcfung/) | Brookshire's | Arcadia,LA - 1335 North Hazel | not published |
-| [Store Manager](https://midas-tools.pages.dev/job/0rxea567264/) | Piedmont Lube Centers LLC | Atlanta, Georgia, United States | $52k – $70k a year |
-| [Assistant Store Manager](https://midas-tools.pages.dev/job/0860sbbf99j/) | Piedmont Lube Centers LLC | Atlanta, Georgia, United States | $16 – $18 an hour |
-| [Experienced Hair Stylist](https://midas-tools.pages.dev/job/0mhg4q31zvu/) | Gene Juarez Salons & Spas | Spokane, WA, United States | not published |
-| [New Talent Hairstylist](https://midas-tools.pages.dev/job/1jchhw3clg5/) | Gene Juarez Salons & Spas | Tacoma, WA, United States | not published |
-| [Retail Lead Automotive](https://midas-tools.pages.dev/job/0uueqboaw3a/) | U-Pull-&-Pay LLC | Aurora, CO, United States | $23 – $25 an hour |
-| [Retail Sales Supervisor](https://midas-tools.pages.dev/job/17wzk6lgyk3/) | Dg Premium Brands LLC | Scottsdale, AZ, United States | not published |
-| [Retail Stylist](https://midas-tools.pages.dev/job/1bb85rd5sgw/) | Dg Premium Brands LLC | Scottsdale, AZ, United States | not published |
-| [Night Stocker](https://midas-tools.pages.dev/job/1ro4vfechan/) | Lamain Industries LLC | Fort Carson, CO, United States | not published |
-| [Golf Retail Sales Associate](https://midas-tools.pages.dev/job/0e855mwe17q/) | Arcis | The Woodlands Country Club, Trails Cour… | not published |
-| [Store Manager](https://midas-tools.pages.dev/job/16yq91i52jm/) | MACKAGE | Short Hills, NJ, United States | not published |
-| [Seasonal Beauty Advisor - Part Time - Scottsdale Fashion Square](https://midas-tools.pages.dev/job/19at90fjiyu/) | L'Occitane En Provence | Scottsdale, AZ, United States | not published |
-| [Cashier - Concord - Full Time](https://midas-tools.pages.dev/job/0wdbibzewx8/) | Goodwill Industries of the Southern Pie… | Concord, NC, United States | not published |
-| [Assistant Manager- Store Leadership Team](https://midas-tools.pages.dev/job/1dun8qa5dbo/) | Stracap Enterprises Corporation | Evansville, IN, United States | not published |
-| [Retail Sales Associate - Part Time](https://midas-tools.pages.dev/job/0u9sikgd1nu/) | Curaleaf | 8605 US-19 Highway Unit 2 Port Richey,… | not published |
-| [Cashier - Bonita Springs](https://midas-tools.pages.dev/job/1xvn3pk9s2q/) | Rebel Convenience Stores | Bonita Springs, FL, United States | not published |
-| [Stock Associate](https://midas-tools.pages.dev/job/1pmzxxbkuyu/) | Comfrt | Bloomington, Minnesota | $16 – $18 an hour |
-| [Store Operations Manager (Retail)](https://midas-tools.pages.dev/job/0uz4d0a1uig/) | Comfrt | Bloomington, Minnesota | $55k – $65k a year |
+| [Store Manager](https://midas-tools.pages.dev/job/0j5ugfa8gli/) | Store Space Self Storage | 6470 Wyoming Ave, Dearborn, Michigan | $15 – $17 an hour |
+| [Youth Pet Retail Associate](https://midas-tools.pages.dev/job/0q748kehadb/) | Mighty Pet | Menominee, MI, United States | not published |
+| [Pet Insurance Sales Associate - Fishers, IN](https://midas-tools.pages.dev/job/0ke0px5f5xf/) | Fetch | Fishers, ID | $45k – $90k a year |
+| [Retail Merchandiser - Oneonta, NY](https://midas-tools.pages.dev/job/0oxbi2eks08/) | L&R Distributors | Oneonta, NY, United States | not published |
+| [Assistant Store Manager](https://midas-tools.pages.dev/job/08qkxai6hix/) | Store Space Self Storage | 31 Pope Park Hwy, Hartford, Connecticut… | $17 – $21 an hour |
+| [Jr. Sales Associate, Key Accounts (HYBRID)](https://midas-tools.pages.dev/job/0vz79dx0z2j/) | InBody | Cerritos, CA, United States | $21.63 – $31.25 an hour |
+| [AT&T Retail Sales Associate - Hourly + Commission](https://midas-tools.pages.dev/job/1mbohoa49ab/) | DSI | Denver, CO, United States | not published |
+| [Retail Sales Associate - Part Time](https://midas-tools.pages.dev/job/14d0x0gajr8/) | Curaleaf | 255 Horsham Rd Horsham, PA | not published |
+| [Toys"R"Us Key Holder](https://midas-tools.pages.dev/job/0dso88t7j2f/) | Go! Retail Group | San Marcos, TX, United States | $13.5 an hour |
+| [Toys"R"Us Sales Associate](https://midas-tools.pages.dev/job/08dnxr81ohv/) | Go! Retail Group | San Marcos, TX, United States | $13 an hour |
+| [Automotive Service Cashier](https://midas-tools.pages.dev/job/1dt6ibvewoh/) | Honda West | Elyria, OH, United States | $16 – $18 an hour |
+| [Audio Visual - AV Technician (MA)](https://midas-tools.pages.dev/job/0y0hvjbaip4/) | Superior Communication Services | Framingham, MA, United States | $25 – $30 an hour |
+| [Retail Merchandiser - Portland, ME](https://midas-tools.pages.dev/job/1pyt8alg3qp/) | L&R Distributors | Portland, ME, United States | not published |
+| [Retail Store Manager](https://midas-tools.pages.dev/job/1nqz9ew2ycr/) | Black Rain Ordnance Inc | Neosho, MO, United States | not published |
+| [Assistant Store Manager- Upper Eastside](https://midas-tools.pages.dev/job/12txafyjptg/) | Ana Luisa | NYC, NY, United States | $65k – $70k a year |
+| [Store Manager - Nashville](https://midas-tools.pages.dev/job/1560xwz0ljr/) | Rag & Bone | Nashville, TN, United States | not published |
+| [Hair Stylist-Nouveau Day Spa- Kennewick, WA](https://midas-tools.pages.dev/job/0mhujcy9mng/) | Advanced MedAesthetic Partners, Inc. | Kennewick, WA | not published |
+| [Retail Sales Clerk](https://midas-tools.pages.dev/job/02ozo1k7dhq/) | Citizen Potawatomi Nation | Shawnee, OK, United States | $12 – $14 an hour |
+| [Cashier](https://midas-tools.pages.dev/job/0bo0cyy4vy1/) | Ace Hardware | Moraga, CA, United States | $17.4 – $17.9 an hour |
+| [Stylist Part Time-Mountain View Village-Riverton, UT](https://midas-tools.pages.dev/job/0h7md5neoi5/) | Evereve Incorporated | Riverton, UT, United States | $17.66 an hour |
 
 ## About the numbers
 

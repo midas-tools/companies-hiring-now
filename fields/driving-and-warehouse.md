@@ -1,6 +1,6 @@
 # Driving and warehouse: employers with jobs open 30 days or more
 
-United States, updated 2026-12-29 18:20 UTC. 9,625 of 17,927 open jobs at 4,996 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-30 21:09 UTC. 9,693 of 18,265 open jobs at 5,137 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/driving-and-warehouse](https://midas-tools.pages.dev/hiring/driving-and-warehouse/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-29 18:20 UTC. 9,625 of 17,927 open jobs at 4,996 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Carvana | 367 | 292 | today | over a year |
-| All My Sons Moving & Storage | 233 | 231 | 27 days | 299 days |
-| LRS TRANSPORTATION SOLUTIONS | 211 | 194 | today | 342 days |
-| Professional Transportation Inc | 219 | 149 | 5 days | 190 days |
-| SpaceX | 198 | 147 | today | 259 days |
-| Zifty | 128 | 127 | 2 days | 189 days |
-| ASB Freight Co. | 150 | 116 | 11 days | 125 days |
-| Truck with Jed Logistics | 140 | 115 | 5 days | 326 days |
-| Copart | 159 | 98 | 1 day | 315 days |
-| Carter Lumber | 145 | 88 | today | 131 days |
+| Carvana | 368 | 290 | today | over a year |
+| All My Sons Moving & Storage | 233 | 231 | 28 days | 300 days |
+| LRS TRANSPORTATION SOLUTIONS | 211 | 194 | 1 day | 343 days |
+| Professional Transportation Inc | 219 | 150 | 6 days | 191 days |
+| SpaceX | 198 | 147 | 1 day | 260 days |
+| Zifty | 128 | 127 | 3 days | 190 days |
+| Truck with Jed Logistics | 151 | 114 | today | 327 days |
+| ASB Freight Co. | 150 | 108 | today | 119 days |
+| Copart | 159 | 100 | 2 days | 316 days |
+| Anduril Industries | 123 | 85 | 7 days | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Non-CDL Driver - Specialty Beverage Distributor - Columbus, OH](https://midas-tools.pages.dev/job/1bpwydbfv36/) | Cavalier Distributing Company | Columbus, OH, United States | $22.5 – $23.5 an hour |
-| [Assistant Buyer, Integrated Media Investment](https://midas-tools.pages.dev/job/1f96o8157ts/) | Crossmedia Inc | New York, New York | $47k – $50k a year |
-| [RN: CDL-A Regional Hazmat Driver – HOURLY + Overtime](https://midas-tools.pages.dev/job/0c726rhcfsa/) | Small Potato Trucking | Laredo, TX, United States | $1,650 – $1,700 a week |
-| [CR: CDL-A Team Driving Jobs – Safe & On-Time Bonus](https://midas-tools.pages.dev/job/0xem4rn0d21/) | Small Potato Trucking | Corona, CA, United States | $2,100 – $2,300 a week |
-| [Warehouseman/Non CDL Driver](https://midas-tools.pages.dev/job/16wokzijd0l/) | Bell Supply Company | Milan, PA, United States | not published |
-| [Senior Client Marketing Delivery Manager](https://midas-tools.pages.dev/job/1egtgarkvfa/) | Red Carrot | Washington, DC, United States | not published |
-| [Local Fuel Tanker Driver – CDL (Class A)](https://midas-tools.pages.dev/job/154ulmcldlx/) | MJ Tank Lines | Bloomington, CA, United States | $29 – $41 an hour |
-| [Local Fuel Tanker Driver – CDL (Class A)](https://midas-tools.pages.dev/job/0swp4uh021y/) | MJ Tank Lines | Santa Clarita, CA, United States | $29 – $41 an hour |
-| [Inventory Specialist](https://midas-tools.pages.dev/job/1y7jzl625yo/) | Brookshire's | Tulsa,OK - 11005 E. 41st St. | not published |
-| [Warehouse Customer Success Position](https://midas-tools.pages.dev/job/0kzw7yx7avz/) | Nellis Auction | North Las Vegas, NV, United States | $18 an hour |
-| [Material Handler](https://midas-tools.pages.dev/job/0a5fod96rvf/) | Invinity | 2793 Loker Ave W Carlsbad, CA | $28 – $30 an hour |
-| [Licensed Customs Broker](https://midas-tools.pages.dev/job/040dach0g0h/) | Charger Logistics Inc | United States | not published |
-| [Senior Import Operations Specialist](https://midas-tools.pages.dev/job/19tdhar3n38/) | Argents Air Express Ltd | Ladson, SC, United States | $60.3k – $64.5k a year |
-| [Purchasing Agent](https://midas-tools.pages.dev/job/1ik5nbji2j8/) | DISA Tech | Casper, WY, United States | $60k – $75k a year |
-| [Part-Time Motor Coach Driver (CDL Required)](https://midas-tools.pages.dev/job/15emzhe7egf/) | Adventures by Dawn LLC | Richmond, VA, United States | not published |
-| [CDL Motor Coach Driver — Full-Time Line Run Routes](https://midas-tools.pages.dev/job/1snpc8r967q/) | Adventures by Dawn LLC | Richmond, VA, United States | not published |
-| [Truck Driver/CDL-A / Dedicated](https://midas-tools.pages.dev/job/0tkgoetisr6/) | Truck with Jed Logistics | Waco, TX, United States | not published |
-| [Supply Chain Program Manager](https://midas-tools.pages.dev/job/1g3fet2l0o2/) | Halo Industries, Inc. | Santa Clara, CA, United States | $140k – $160k a year |
-| [Technical Program Manager, Model Delivery](https://midas-tools.pages.dev/job/0ph9qhykyma/) | Cohere | Toronto | $155k – $250k a year |
-| [E-Bike Delivery Courier (Eaze)](https://midas-tools.pages.dev/job/1417bq715rz/) | Vireo Health | New York City, NY, United States | not published |
+| [Macey's Freight Clerk](https://midas-tools.pages.dev/job/0afvqriak2r/) | Ridley’s Family Markets | Highland, UT, United States | not published |
+| [Fighter Pilot SME](https://midas-tools.pages.dev/job/0qkgimq93n7/) | Aviation Training Consulting, LLC | Scott AFB, IL, United States | not published |
+| [Non-CDL Delivery Driver](https://midas-tools.pages.dev/job/1xv27794cjb/) | Feeser's Food Distributors | Harrisburg, PA, United States | not published |
+| [Driver (Non-CDL) - Home Every Night, No Weekends](https://midas-tools.pages.dev/job/0l6m67kbd22/) | Famous Supply | Columbus, OH, United States | not published |
+| [Driver](https://midas-tools.pages.dev/job/01w04emljzb/) | Mobius Renewables | Roseboro, NC | not published |
+| [Promotional Products Sourcing Coordinator](https://midas-tools.pages.dev/job/0z1oq8u3nfd/) | IMPACT SOLUTIONS | Lansing, MI, United States | $40k – $50k a year |
+| [Last Mile Driver (Austin)](https://midas-tools.pages.dev/job/0nyqklwdl72/) | Base Power | Austin, TX | not published |
+| [Part Time Parts Shipping/Receiving Associate](https://midas-tools.pages.dev/job/1hy7ufg49d9/) | Thomas Cars Of Johnstown LLC | Johnstown, PA, United States | not published |
+| [Warehouse & Delivery Technician](https://midas-tools.pages.dev/job/1hzqy8n6p24/) | Respire Homecare Services | Charlotte, NC | $20 – $23 an hour |
+| [Haul Truck Driver](https://midas-tools.pages.dev/job/02qr9ri8w2r/) | ASCO Equipment | Amarillo, TX, United States | not published |
+| [Driver](https://midas-tools.pages.dev/job/1jm7c46jrxq/) | Professional Transportation Inc | South Boston, VA, United States | $13.07 – $14.07 an hour |
+| [Driver](https://midas-tools.pages.dev/job/00p8pcq334i/) | Unique USA Inc | Fort Mill, SC, United States | $20 an hour |
+| [Part Time Nightly Trash Porter - $1,000 Per Month \*TRUCK/TRAILER REQUIRED!\*](https://midas-tools.pages.dev/job/0fot8gw7fk4/) | Impact Trash Solutions | Greenville, SC, United States | not published |
+| [Part Time Nightly Trash Porter - $800 per month! \*TRUCK/TRAILER REQUIRED!\* Univ…](https://midas-tools.pages.dev/job/0y7hj7ed3uf/) | Impact Trash Solutions | Charlotte, NC, United States | not published |
+| [Class A CDL Driver](https://midas-tools.pages.dev/job/166pgk2c302/) | Select Genetics | Goldsboro, NC, United States | not published |
+| [Bus Driver (Full-Time)](https://midas-tools.pages.dev/job/07mek756q0k/) | The Seed School Of Maryland Inc | Baltimore, MD, United States | not published |
+| [Driver (Non-CDL)/ Warehouse](https://midas-tools.pages.dev/job/0491t1wb0zx/) | Famous Supply | Garner, NC, United States | not published |
+| [Truck Driver CDL A - Home Daily](https://midas-tools.pages.dev/job/1ft7130dpwz/) | Carter Lumber | Cordele, GA, United States | not published |
+| [Truck Driver CDL A - Home Daily](https://midas-tools.pages.dev/job/1gyjpdn32vp/) | Carter Lumber | Powder Springs, GA, United States | not published |
+| [Commercial Truck & Equipment Sales Consultant](https://midas-tools.pages.dev/job/0qzx3ak51sm/) | Lynch Family of Dealerships | Sheridan, CO, United States | not published |
 
 ## About the numbers
 

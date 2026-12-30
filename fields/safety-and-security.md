@@ -1,6 +1,6 @@
 # Safety and security: employers with jobs open 30 days or more
 
-United States, updated 2026-12-29 18:20 UTC. 3,003 of 4,765 open jobs at 1,717 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-30 21:09 UTC. 3,065 of 4,865 open jobs at 1,757 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/safety-and-security](https://midas-tools.pages.dev/hiring/safety-and-security/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-29 18:20 UTC. 3,003 of 4,765 open jobs at 1,717 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Veterinary Emergency Group (VEG) | 559 | 430 | today | over a year |
-| Marksman Security LLC | 140 | 83 | today | over a year |
-| Ethos Veterinary Health | 93 | 65 | today | 321 days |
-| SpaceX | 66 | 47 | today | 210 days |
-| Evergreen Fire and Security | 40 | 40 | 96 days | 110 days |
-| Accora | 46 | 38 | 5 days | 55 days |
-| Command Investigations, LLC | 63 | 31 | 5 days | 299 days |
-| Gavin de Becker & Associates | 32 | 27 | 25 days | 188 days |
-| Sentry Force Security | 30 | 24 | today | 126 days |
-| Prosync | 28 | 24 | 13 days | 241 days |
+| Veterinary Emergency Group (VEG) | 564 | 427 | today | over a year |
+| Marksman Security LLC | 137 | 81 | 6 days | over a year |
+| Ethos Veterinary Health | 94 | 65 | today | 322 days |
+| SpaceX | 66 | 47 | 1 day | 211 days |
+| Evergreen Fire and Security | 40 | 40 | 97 days | 111 days |
+| Accora | 46 | 38 | 6 days | 56 days |
+| Command Investigations, LLC | 63 | 31 | 6 days | 300 days |
+| Gavin de Becker & Associates | 32 | 27 | 26 days | 189 days |
+| Lakefield Veterinary Group | 35 | 24 | 11 days | over a year |
+| Sentry Force Security | 31 | 24 | today | 127 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
+| [EHS Class Aide](https://midas-tools.pages.dev/job/0bxmwwwiq1a/) | SCMCAA | Doniphan, MO, United States | not published |
+| [Overnight Security Guard - Flamingo](https://midas-tools.pages.dev/job/0zfked5kezh/) | Mint Cannabis | Las Vegas, NV, United States | not published |
+| [Facilities, Security & Workplace Operations Manager](https://midas-tools.pages.dev/job/04neg8o5grc/) | IDMe | Mountain View, California, United States | $103.4k – $155k a year |
+| [Counterintelligence Officer](https://midas-tools.pages.dev/job/0hu3ueg49zu/) | Bespoke Technologies | McLean, VA | not published |
+| [Airport Police Officer](https://midas-tools.pages.dev/job/1pdbob97w13/) | Tulsa Airports Improvement Trust | Tulsa, OK, United States | not published |
+| [Clinical Safety Medical Director](https://midas-tools.pages.dev/job/0h0hah5gdez/) | Disc Medicine | Massachusetts - Hybrid | $279k – $341k a year |
+| [Explosives Safety Consultant](https://midas-tools.pages.dev/job/0cooszqbyu6/) | Jensen Hughes | Blacksburg, Virginia, United States | $95k – $160k a year |
+| [Endpoint Security Deployment Lead](https://midas-tools.pages.dev/job/0adw7ijajxd/) | Fuse Engineering LLC | Laurel, MD, United States | not published |
+| [PATROL OFFICER I](https://midas-tools.pages.dev/job/1vz99br1cvz/) | City of Greer | Greer, SC, United States | not published |
+| [Geospatial Intelligence Imagery Analyst (TS/SCI)](https://midas-tools.pages.dev/job/0o7kvwhdqpg/) | Xcellent Technology Solutions | Springfield, VA, United States | $90k – $100k a year |
+| [Advanced Practice Provider Emergency Medicine](https://midas-tools.pages.dev/job/06ct8eqecvo/) | SCL Health Medical Group - Butte LLC | St James Hospital | $66.19 – $84.57 an hour |
+| [Radiation Safety Officer](https://midas-tools.pages.dev/job/1urs3co620s/) | Intermountain Medical Center | Intermountain Health Intermountain Medi… | $92.32 – $142.48 an hour |
+| [Associate Director Emergency Department](https://midas-tools.pages.dev/job/13s980mhk2v/) | Banner Health | Banner Payson Med Ctr (807 S Ponderosa… | not published |
+| [Peer Review and Patient Safety Specialist](https://midas-tools.pages.dev/job/084mm46aivf/) | AH\_001 Arnot Ogden Medical Center | Arnot Ogden Medical Center | $77.5k – $104.6k a year |
+| [Fraud Investigator](https://midas-tools.pages.dev/job/01do763ggt7/) | Son | Statewide, NE | not published |
+| [Demolition Technician](https://midas-tools.pages.dev/job/0miiplz6wrd/) | Paul Davis | Manassas, Virginia, United States | not published |
+| [Criminal Intelligence Analyst Level II (All-Source)](https://midas-tools.pages.dev/job/0xvz915gt7a/) | Pherson | Springfield, Virginia, United States | $70k – $80k a year |
+| [Senior IT Geek](https://midas-tools.pages.dev/job/0ja4jdj58jh/) | Gusto, Inc. | Atlanta, GA - Remote | $39 – $46 an hour |
 | [Emergency Credentialed Veterinary Technician- Seattle, WA](https://midas-tools.pages.dev/job/0m1btcrjydc/) | Veterinary Emergency Group (VEG) | Seattle, Washington, United States | not published |
 | [Security Officer](https://midas-tools.pages.dev/job/1ot7eiz5g5f/) | School of Visual Arts | New York, NY, United States | not published |
-| [Security Systems Technician (Access Control & Video)](https://midas-tools.pages.dev/job/1fwa8f97eeh/) | Superior Communication Services | Framingham, MA, United States | $30 – $45 an hour |
-| [Safety Manager](https://midas-tools.pages.dev/job/0zltqmhh932/) | Span Construction & Engineering, Inc. | Madera, CA, United States | $100k – $125k a year |
-| [Unarmed Security Officer](https://midas-tools.pages.dev/job/05o99o90kqe/) | Nation Security | Lake Wales, FL, United States | not published |
-| [Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)](https://midas-tools.pages.dev/job/18p7gmfa1c4/) | TRM Labs | United States | $99.1k – $168.3k a year |
-| [Security Lead](https://midas-tools.pages.dev/job/1x9ketia9wq/) | Check Technologies | New York City, NY | $240k – $264k a year |
-| [Security Specialist II](https://midas-tools.pages.dev/job/1u1cjonggrt/) | Prosync | Naval Support Activity Crane, IN, Unite… | not published |
-| [Security Specialist II](https://midas-tools.pages.dev/job/0clrbczb40b/) | Prosync | Naval Support Activity Crane, IN, Unite… | not published |
-| [Security Officer](https://midas-tools.pages.dev/job/03ix6nneq2f/) | Spectrum Comm Inc | Indian Springs, NV, United States | not published |
-| [Surveillance Investigator II - Experienced](https://midas-tools.pages.dev/job/1rq0n1efv81/) | Command Investigations, LLC | Charlotte, NC, United States | $25 – $30 an hour |
-| [Security Guard - Paradise](https://midas-tools.pages.dev/job/1j43etkcbbh/) | Mint Cannabis | Las Vegas, NV, United States | not published |
-| [Solution Consultant - Data Security IAM (m/f/d)](https://midas-tools.pages.dev/job/11890bp8vaz/) | Swissbit Germany AG | DE-Remote-NRW | not published |
-| [Security Guard (Bilingual)](https://midas-tools.pages.dev/job/0fb69p15ipo/) | Mission Neighborhood Health Center | San Francisco, CA, United States | $22.83 – $24.53 an hour |
-| [Industry Lead, Law Enforcement & National Security](https://midas-tools.pages.dev/job/1j409f537kw/) | Appian Corporation | McLean, Virginia | $150k – $300k a year |
-| [RTL Lead - Functional Safety](https://midas-tools.pages.dev/job/1ioy4gucjpm/) | Velaura | Santa Clara, CA | $200k – $300k a year |
-| [Plant EHS Manager](https://midas-tools.pages.dev/job/13qsz488fkv/) | Oldcastle BuildingEnvelope | Midway, TN | not published |
-| [Armed Security Guard](https://midas-tools.pages.dev/job/0ailwzxbxhq/) | Sentry Force Security | Christianburg, VA, United States | not published |
-| [Safety Manager](https://midas-tools.pages.dev/job/1843ik3djb6/) | Aristeo Construction | Livonia, MI, United States | not published |
-| [Head of Global Security Assurance](https://midas-tools.pages.dev/job/1dr02cleugj/) | Notion | San Francisco, California | $250k – $300k a year |
 
 ## About the numbers
 

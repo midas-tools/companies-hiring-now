@@ -1,6 +1,6 @@
 # Data and AI: employers with jobs open 30 days or more
 
-United States, updated 2026-12-29 18:20 UTC. 7,224 of 9,746 open jobs at 3,140 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-30 21:09 UTC. 7,238 of 9,813 open jobs at 3,167 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/data-and-ai](https://midas-tools.pages.dev/hiring/data-and-ai/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-29 18:20 UTC. 7,224 of 9,746 open jobs at 3,140 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| OpenAI | 122 | 85 | 5 days | over a year |
-| SpaceX | 101 | 71 | 6 days | 214 days |
-| Anthropic | 82 | 67 | 3 days | over a year |
-| Innodata Inc. | 74 | 66 | 13 days | 228 days |
-| Accenture Federal Services | 63 | 58 | today | over a year |
-| Waymo | 67 | 57 | today | over a year |
-| Tiger Analytics Inc. | 60 | 54 | 14 days | 348 days |
-| Veeva | 42 | 38 | 6 days | over a year |
-| Zoox | 42 | 35 | 19 days | over a year |
-| Anduril Industries | 55 | 34 | 6 days | over a year |
+| OpenAI | 122 | 85 | 6 days | over a year |
+| SpaceX | 101 | 73 | 7 days | 215 days |
+| Anthropic | 82 | 67 | 4 days | over a year |
+| Innodata Inc. | 74 | 66 | 14 days | 229 days |
+| Accenture Federal Services | 65 | 59 | today | over a year |
+| Waymo | 65 | 55 | 1 day | over a year |
+| Tiger Analytics Inc. | 60 | 54 | 15 days | 349 days |
+| Veeva | 42 | 38 | 7 days | over a year |
+| Zoox | 42 | 35 | 20 days | over a year |
+| Anduril Industries | 55 | 34 | 7 days | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Head of Machine Learning](https://midas-tools.pages.dev/job/1ltwxuzdjcg/) | Playlab | Remote | $220k – $260k a year |
-| [GTM Analytics Engineering Lead](https://midas-tools.pages.dev/job/1f1dt8268ez/) | Candid Health | San Francisco | $160k – $200k a year |
-| [Founding Harness Engineer - AI Agents (US only)](https://midas-tools.pages.dev/job/0d9xc3ucn5q/) | Bolder Apps | United States | not published |
-| [Founding Harness Engineer (AI Agents)](https://midas-tools.pages.dev/job/10t98dp4wtu/) | Bolder Apps | Argentina | not published |
-| [Principal Software Engineer (Cloud and AI Platforms)](https://midas-tools.pages.dev/job/1rztmtme9zp/) | BlueFlag LLP | Austin, TX, United States | not published |
-| [Applied AI Engineer, Business Automation](https://midas-tools.pages.dev/job/1phubryeu6d/) | INTERFACE.AI | San Francisco | $215k – $245k a year |
-| [Seed Production Research Scientist (Parent Line Characterization)](https://midas-tools.pages.dev/job/0txnovdbgc0/) | Ohalo | Watsonville, CA | $90k – $115k a year |
-| [Seed Production Research Scientist (Production Instruction & Pollen Management)](https://midas-tools.pages.dev/job/01hhotkk658/) | Ohalo | Watsonville, CA | $90k – $115k a year |
-| [Data Engineer](https://midas-tools.pages.dev/job/104j1bqi0l7/) | neurohire.ai | Canada | not published |
-| [Machine Learning Engineer Manager](https://midas-tools.pages.dev/job/1xpcrbne1da/) | Nubank | Virginia | $216k – $324k a year |
-| [Data Engineer (Natural Gas)](https://midas-tools.pages.dev/job/0mvhi7q98e5/) | Kpler | United States | not published |
-| [Cleared Systems Engineer – AI Requirements](https://midas-tools.pages.dev/job/0ul18aw1rfu/) | Bestgate Engineering | Annapolis Junction, MD, United States | $170k – $225k a year |
-| [Research Scientist, Viral and Molecular Tools](https://midas-tools.pages.dev/job/17uff31g904/) | Astera | Alameda | $100k – $185k a year |
-| [Red Team Senior AI Engineer](https://midas-tools.pages.dev/job/0l1wwgv1dgs/) | All Cares | Tempe, AZ, United States | not published |
-| [Lead Product Manager, Merchant Platform & AI](https://midas-tools.pages.dev/job/0jygnr9lqfw/) | ShipMonk | Pittston, Pennsylvania, United States | not published |
-| [AI Strategist](https://midas-tools.pages.dev/job/1wvgso87iaf/) | Artefact North America | 135 W 26th Street, New York, NY 10001 | $125k – $135k a year |
-| [AI Strategist](https://midas-tools.pages.dev/job/0etelrqilyi/) | LinkedIn Job Wrapping | 135 W 26th Street, New York, NY 10001 | $125k – $135k a year |
-| [AI Strategist](https://midas-tools.pages.dev/job/182wklc4mrx/) | Artefact North America | 135 W 26th Street, New York, NY 10001 | $140k – $160k a year |
-| [AI Strategist](https://midas-tools.pages.dev/job/02ia3692t7h/) | LinkedIn Job Wrapping | 135 W 26th Street, New York, NY 10001 | $140k – $160k a year |
-| [Data Scientist](https://midas-tools.pages.dev/job/0z40y04hmk5/) | SoFi | Cottonwood Heights, Utah, Jacksonville… | not published |
+| [Principal Enterprise Analytics Engineer](https://midas-tools.pages.dev/job/1j2eyfn97na/) | Impiricus | Atlanta, GA, New York, NY, or Remote, U… | $170k – $225k a year |
+| [Staff AI Engineer, Enterprise Agentic Systems](https://midas-tools.pages.dev/job/1kk8xgp34lq/) | Rubrik | Palo Alto, CA | $218.3k – $327.5k a year |
+| [Compliance Experts: AI Training Tasks](https://midas-tools.pages.dev/job/04a6c2uisaw/) | Terac | United States | not published |
+| [LLM Researcher](https://midas-tools.pages.dev/job/1ne6wzv9wgh/) | Jane Street | New York, New York, United States | not published |
+| [AWS Partner AI Architect (1325)](https://midas-tools.pages.dev/job/043rb2h0mzi/) | Axtria, Inc. | Berkeley Heights, NJ, United States | $157.6k – $205.4k a year |
+| [Databricks Partner AI Architect (1324)](https://midas-tools.pages.dev/job/13zqke6b274/) | Axtria, Inc. | Berkeley Heights, NJ, United States | $157.6k – $205.4k a year |
+| [Senior Data Engineer](https://midas-tools.pages.dev/job/1kjgqn0dltu/) | FanDuel | Atlanta, Georgia, United States | $149k – $186k a year |
+| [Staff ML Engineer, Edge Inference](https://midas-tools.pages.dev/job/11rt41didrz/) | Shield | San Mateo, CA, US | $240k – $360k a year |
+| [Senior Manager, AI Infrastructure Asset Management](https://midas-tools.pages.dev/job/1op7yk94rfv/) | Nscale | San Francisco | $170k – $220k a year |
+| [2027 IMC PhD Fellowship](https://midas-tools.pages.dev/job/1uwo85w3t8m/) | IMC | Amsterdam, Netherlands | not published |
+| [Quantitative Researcher (Market Making)](https://midas-tools.pages.dev/job/1yvvgdscjeo/) | Quadcode | Georgia | not published |
+| [GTM Data Analytics Engineer](https://midas-tools.pages.dev/job/1vw1v0hfxa3/) | Together AI | San Francisco | $120k – $150k a year |
+| [Senior Associate, Data Scientist - Applied AI](https://midas-tools.pages.dev/job/0sgley99rob/) | Capital One | McLean, VA | $135.6k – $168.9k a year |
+| [Senior Data Analyst - Global Payment Network](https://midas-tools.pages.dev/job/16zh8q358wg/) | Capital One | Houston, TX | $101.1k – $115.4k a year |
+| [Data & Analytics Platform Lead](https://midas-tools.pages.dev/job/1ekwdq7hj07/) | Brookshire's | Tyler,TX - 1600 WSW Loop 323 | not published |
+| [Applied Scientist II - Agentic Experiences](https://midas-tools.pages.dev/job/1w9vikyd9u2/) | Expedia | Washington - Seattle Campus | $119k – $180.5k a year |
+| [Applied Scientist III - Vrbo Pricing](https://midas-tools.pages.dev/job/1c6n5ke4d9y/) | Expedia | Austin Domain 11 - HomeAway | $146k – $204.5k a year |
+| [Defense AI Operations Manager](https://midas-tools.pages.dev/job/11v0yvvhu14/) | Dataminr | New York, NY | $83.2k – $122.5k a year |
+| [Program / Data Analyst](https://midas-tools.pages.dev/job/0lhrruebhkc/) | Parra Consulting Group, Inc. . | Fort Belvoir, Virginia, United States | not published |
+| [AI Automation Intern](https://midas-tools.pages.dev/job/0zhf7a2dro9/) | BCM One | Blue Bell, Pennsylvania, United States | not published |
 
 ## About the numbers
 

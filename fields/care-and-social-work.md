@@ -1,6 +1,6 @@
 # Care and social work: employers with jobs open 30 days or more
 
-United States, updated 2026-12-29 18:20 UTC. 5,824 of 12,312 open jobs at 1,800 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-30 21:09 UTC. 5,909 of 12,528 open jobs at 1,845 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/care-and-social-work](https://midas-tools.pages.dev/hiring/care-and-social-work/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-29 18:20 UTC. 5,824 of 12,312 open jobs at 1,800 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Alpaca Health | 369 | 299 | today | 195 days |
-| Centria Autism | 895 | 196 | today | over a year |
-| BrightBridge ABA | 139 | 137 | 14 days | 353 days |
-| Acorn Health | 120 | 116 | today | over a year |
-| Healthy Kids Programs | 192 | 114 | 5 days | 52 days |
-| Caring Senior Service | 172 | 107 | today | 299 days |
-| ICBD | 158 | 101 | today | 329 days |
-| BAYADA Home Health Care | 220 | 92 | 4 days | over a year |
-| 365 Health Services | 99 | 87 | 5 days | 145 days |
-| Lighthouse Autism Center | 160 | 71 | 1 day | 364 days |
+| Alpaca Health | 362 | 294 | today | 196 days |
+| Healthy Kids Programs | 296 | 218 | 6 days | 54 days |
+| Centria Autism | 898 | 189 | today | over a year |
+| BrightBridge ABA | 139 | 137 | 15 days | 354 days |
+| Acorn Health | 118 | 114 | today | over a year |
+| Caring Senior Service | 172 | 105 | today | 300 days |
+| ICBD | 158 | 100 | today | 330 days |
+| 365 Health Services | 99 | 87 | 6 days | 146 days |
+| Helping Hands Family | 74 | 69 | 7 days | over a year |
+| Cheer Home Care | 73 | 67 | 14 days | 299 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [CASE MANAGER PRN](https://midas-tools.pages.dev/job/0b7gtu6j58p/) | Moffitt | Magnolia Hospital | not published |
-| [Social Worker - Geriatric Care](https://midas-tools.pages.dev/job/1gxb457bhxo/) | Erickson | Springfield, VA | $68.9k – $89.1k a year |
-| [Registered Behavior Technician (RBT) – Streator](https://midas-tools.pages.dev/job/0y39u0ti0y0/) | Step Forward ABA | Streator, Illinois | $20 – $28 an hour |
-| [Registered Behavior Technician (RBT) – Woodridge](https://midas-tools.pages.dev/job/0kvkjrnhzrd/) | Step Forward ABA | Woodridge, Illinois | $20 – $28 an hour |
-| [Case Manager - Manhattan (Tues-Sat, 10am-6pm)](https://midas-tools.pages.dev/job/04n3dwg2rgr/) | ADAPT Community Network | New York, NY, United States | $28.34 – $29.43 an hour |
-| [Direct Support Professional (DSP)](https://midas-tools.pages.dev/job/1s37ttf2fue/) | BAYADA Home Health Care | Wilmington, DE 19805 | $17.5 – $18 an hour |
-| [Cleared RF Software Engineer – DSP Algorithms](https://midas-tools.pages.dev/job/1d27gcr4dof/) | Bestgate Engineering | Hanover, MD, United States | $165k – $200k a year |
-| [BCBA - Board Certified Behavior Analyst - Drexel Hill, PA](https://midas-tools.pages.dev/job/0ia2x0odq02/) | Helping Hands Family | 1072 Pontiac Rd, Drexel Hill, PA 19026 | $85k – $100k a year |
-| [Board Certified Behavior Analyst (BCBA) - Hummelstown PA](https://midas-tools.pages.dev/job/0djfw9t7lb6/) | Helping Hands Family | 8205 Presidents Drive, Hummelstown, PA… | $80k – $95k a year |
-| [Recovery Case Manager](https://midas-tools.pages.dev/job/0p4f84j7tk6/) | Victory Programs Inc | Boston, MA, United States | $26 an hour |
-| [Caregiver / Personal Care Assistant](https://midas-tools.pages.dev/job/0m4yejjbqjx/) | CareMaxx | Pittsburgh, PA, United States | not published |
-| [Caregiver, Home Care - Licking, MO](https://midas-tools.pages.dev/job/1fri98n3elg/) | AbriCare, Inc. | Licking, Missouri | not published |
-| [Direct Care Worker (DCW) - No Experience? We'll Train You!](https://midas-tools.pages.dev/job/1tlsxyrhrcv/) | BAYADA Home Health Care | Bethlehem, PA 18015 | not published |
-| [Detox Case Manager - 2nd Shift](https://midas-tools.pages.dev/job/0t0l7mmazpl/) | Haymarket Center | Chicago, IL, United States | $17.05 – $19.45 an hour |
-| [Registered Behavior Technician](https://midas-tools.pages.dev/job/14arkqv8yyq/) | All About ABA, LLC | Waterford, NJ, United States | $20 – $25 an hour |
-| [NY Litigation Case Manager](https://midas-tools.pages.dev/job/0owenzi9y5r/) | CEO Lawyer | Remote (United States) | $55k – $70k a year |
-| [Housing Placement Case Manager (Housing Search and Stabilization)](https://midas-tools.pages.dev/job/1umvcy5j57j/) | Pine Street Inn Inc | Boston, MA, United States | $24.24 – $27 an hour |
-| [24-Hour Caregiver](https://midas-tools.pages.dev/job/14s7vmx5bm8/) | Caring Senior Service | Oak Island, NC, United States | not published |
-| [Case Manager \[FT\]](https://midas-tools.pages.dev/job/0awaekmm5hj/) | Community Resources for Justice | Boston, MA | $20 – $27 an hour |
-| [ABA Registered Behavior Technician - Coats, NC](https://midas-tools.pages.dev/job/09ttaypkl9j/) | Lighthouse CH | Coats, NC, United States | not published |
+| [Dietary Aide](https://midas-tools.pages.dev/job/0vt6qa0gg0b/) | Christian Care | Muskegon, MI, United States | not published |
+| [CLE, Direct Support Professional (Northshore)](https://midas-tools.pages.dev/job/1fh2daib965/) | Arc of Greater New Orleans | Mandeville, LA | not published |
+| [Caregiver - Weekend only](https://midas-tools.pages.dev/job/0e8w3t6b4vi/) | Independent Home Health | Ridgway, PA, United States | not published |
+| [Caregiver](https://midas-tools.pages.dev/job/05abdfsfahp/) | Independent Home Health | Clearfield, PA, United States | not published |
+| [Foster Parent Recruitment & Licensing Specialist](https://midas-tools.pages.dev/job/1quw7np89du/) | Thompson Child & Family Focus | Nashville, TN, United States | not published |
+| [Personal Care Assistant - Private Duty - League City](https://midas-tools.pages.dev/job/12q22ai6ss2/) | VitalCaring Group | Webster, Texas, United States | $12 – $17 an hour |
+| [Childcare Teacher](https://midas-tools.pages.dev/job/0bl0kq51ilu/) | Sunshine House | Greeley, CO, United States | not published |
+| [Part Time Youth Care Provider](https://midas-tools.pages.dev/job/1j1xthw7jpu/) | Children's Home Society of South Dakota | Sioux Falls, SD, United States | $20 – $22 an hour |
+| [Live-in HHA - SPANISH SPEAKING](https://midas-tools.pages.dev/job/1199yjtgbeu/) | Elite Home Health Care | Brooklyn, NY, United States | not published |
+| [DSP Wanted !! Damariscotta Area - 24 hours/week - $22 /Hour](https://midas-tools.pages.dev/job/1yqry3z4z94/) | Family First Developmental Disability S… | Damariscotta, ME, United States | $22 – $25 an hour |
+| [Registered Behavior Technician (RBT) – In-Home Services - 12 PM - 6 PM](https://midas-tools.pages.dev/job/1ralvrvf8d5/) | Unlocking The Spectrum Texas LLC | Richmond, TX, United States | not published |
+| [Direct Support Professional – Residential](https://midas-tools.pages.dev/job/1wuw9kx62n3/) | Achieve Ny | Madison, NY, United States | $22 – $23 an hour |
+| [Direct Support Professional – Residential](https://midas-tools.pages.dev/job/0nwcqk2jdgj/) | Achieve Ny | Oneida, NY, United States | $22 – $23 an hour |
+| [Direct Support Professional (DSP)](https://midas-tools.pages.dev/job/1l1ow9982h9/) | Benchmark Human Services | Acworth, GA, United States | $16 – $18 an hour |
+| [Weekday Part Time Senior Caregiver & Companion- Great Falls, VA](https://midas-tools.pages.dev/job/00hb2nmh7ll/) | Wellthy Care Network | United States | $22 – $27 an hour |
+| [Afternoon Childcare Assistant](https://midas-tools.pages.dev/job/1v3c0bj1qe5/) | Salem Montessori School Inc | Salem, VA, United States | $15 – $17 an hour |
+| [Child & Youth Care Specialist](https://midas-tools.pages.dev/job/0bdnr38j1s9/) | The Maryland School for the Blind | Nottingham, MD, United States | $21.12 – $25.21 an hour |
+| [Direct Support Professional](https://midas-tools.pages.dev/job/0r7li188plz/) | Employment Opportunities | Queens, NY, United States | not published |
+| [Residential Specialist II (Transitional Supervised Apartment Program/Respite Pr…](https://midas-tools.pages.dev/job/0qkv8nlk24i/) | Mental Health Connecticut Inc | Torrington, CT, United States | not published |
+| [2nd Shift Direct Care](https://midas-tools.pages.dev/job/0djtkrx0lyc/) | Mental Health Association - Western MA | West Springfield, MA, United States | $19 – $21 an hour |
 
 ## About the numbers
 

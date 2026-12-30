@@ -1,6 +1,6 @@
 # Production and quality: employers with jobs open 30 days or more
 
-United States, updated 2026-12-29 18:20 UTC. 7,136 of 11,794 open jobs at 3,515 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-30 21:09 UTC. 7,282 of 12,064 open jobs at 3,628 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/production-and-quality](https://midas-tools.pages.dev/hiring/production-and-quality/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-29 18:20 UTC. 7,136 of 11,794 open jobs at 3,515 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| ThirdChannel | 355 | 321 | 12 days | 42 days |
-| SpaceX | 178 | 127 | today | 216 days |
-| Beacon Inspection | 119 | 117 | 22 days | 67 days |
-| Associated Services Inspections | 126 | 109 | today | 291 days |
-| National Assemblers | 111 | 85 | today | 84 days |
-| Anduril Industries | 110 | 74 | 6 days | over a year |
-| Home Chef | 70 | 63 | 13 days | over a year |
-| Karman Space & Defense | 69 | 50 | 11 days | 50 days |
-| Innovation At Work Inc | 41 | 41 | 43 days | 242 days |
-| MasterBrand | 44 | 39 | 14 days | 204 days |
+| ThirdChannel | 355 | 321 | 13 days | 43 days |
+| SpaceX | 178 | 127 | 1 day | 217 days |
+| Beacon Inspection | 119 | 117 | 23 days | 68 days |
+| Associated Services Inspections | 126 | 109 | 1 day | 292 days |
+| National Assemblers | 111 | 85 | 1 day | 85 days |
+| Anduril Industries | 110 | 74 | 7 days | over a year |
+| Home Chef | 69 | 62 | today | over a year |
+| Karman Space & Defense | 65 | 49 | 12 days | 51 days |
+| Seek Now | 134 | 41 | 6 days | 35 days |
+| Innovation At Work Inc | 41 | 41 | 44 days | 243 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Operator - Houston, TX](https://midas-tools.pages.dev/job/1oeu060dno3/) | Future Infrastructure, LLC | Houston, TX | not published |
-| [B2B Quality Assurance Supervisor](https://midas-tools.pages.dev/job/1d553vdjm0e/) | Lovehoney Group | Atlanta, GA | not published |
-| [Assembler](https://midas-tools.pages.dev/job/0v3vjsd67v4/) | Invinity | 2793 Loker Ave W Carlsbad, CA | $28 – $30 an hour |
-| [Assembly Team Lead](https://midas-tools.pages.dev/job/15nr21gjg4a/) | Invinity | 2793 Loker Ave W Carlsbad, CA | $70k – $80k a year |
-| [AM Packaging Technician](https://midas-tools.pages.dev/job/1wd8mnzakon/) | Vireo Health | Tampa, FL, United States | not published |
-| [2nd Shift Production Team Leader](https://midas-tools.pages.dev/job/0pmsv9obqix/) | Standex Engraving | Fraser, MI, United States | not published |
-| [Packaging Operator](https://midas-tools.pages.dev/job/1bednfr2s30/) | Citizen Cider LLC | Burlington, VT, United States | not published |
-| [2nd Shift Production Supervisor](https://midas-tools.pages.dev/job/01pr1hv7krf/) | Standex Engraving | Fraser, MI, United States | not published |
-| [Charter Bus Operator- Full-Time Up To $30/HR - 19-A Certified](https://midas-tools.pages.dev/job/1p9ztxj8qgq/) | Adventures by Dawn LLC | Ronkonkoma, NY, United States | not published |
-| [Disaster Site Inspector / Damage Assessment](https://midas-tools.pages.dev/job/0ubxaoj6bjt/) | CDR Companies | Cocoa, FL, United States | not published |
-| [Production Assembler](https://midas-tools.pages.dev/job/1ufzh05a77z/) | TEMO Sunrooms | Clinton Township, MI, United States | not published |
-| [Residential Energy Home Inspector - Brandon, FL](https://midas-tools.pages.dev/job/1hq2zz03szm/) | Path Light Pro | Brandon, FL, United States | $42k – $45k a year |
-| [Residential Energy Home Inspector - Lakeland, FL](https://midas-tools.pages.dev/job/0nma0xaebdf/) | Path Light Pro | Lakeland, FL, United States | $42k – $45k a year |
-| [Planner / Master Planner](https://midas-tools.pages.dev/job/1uslczcd7cq/) | Foundational Industries | San Francisco Bay Area | $38 – $52 an hour |
-| [Crude Hauler - Owner Operator](https://midas-tools.pages.dev/job/1tmerw67ra9/) | Prairie Field Services | Roosevelt, UT, United States | not published |
-| [EWP Saw Operator Needed in the Great State of South Carolina](https://midas-tools.pages.dev/job/0wvn8q39kvo/) | Contract Lumber | Clinton, SC, United States | $18 – $20 an hour |
-| [Project Maia Data Collection Operator](https://midas-tools.pages.dev/job/1himm9ibjl6/) | Weloglobal | Santa Clara, CA | $35 – $43.75 an hour |
-| [Van Operator - NEMT Driver](https://midas-tools.pages.dev/job/0i9dglc0eru/) | A-MED Ambulance Service | New Orleans, LA, United States | $30k – $60k a year |
-| [Product Development and Packaging Coordinator](https://midas-tools.pages.dev/job/0ca4oi7f7kn/) | Anastasia Beverly Hills | Los Angeles, CA, United States | $28 – $32 an hour |
-| [Production Supervisor, 3rd Shift, M-F 9 pm-6 am](https://midas-tools.pages.dev/job/0dgeffh307x/) | Cole's Quality Foods, Inc. | North Liberty, IA, United States | $75k – $85k a year |
+| [Field Inspector 1099 Contractor](https://midas-tools.pages.dev/job/197isfb64s9/) | Seek Now | Saginaw, MI, United States | not published |
+| [Field Inspector 1099 Contractor](https://midas-tools.pages.dev/job/122i5a17f71/) | Seek Now | Delmarva Peninsula, DE, United States | not published |
+| [Mixing Room Operator](https://midas-tools.pages.dev/job/0l9ga3jezv2/) | Matrix Adhesives | Somerset, PA | $16 – $17.6 an hour |
+| [Quality Control Inspector](https://midas-tools.pages.dev/job/1huxyr114vn/) | Bergen Cable Technology, Inc. | Fairfield, NJ, United States | $22 – $26 an hour |
+| [Housekeeping Inspector - Hotel Legends](https://midas-tools.pages.dev/job/0nq6pkw2n0z/) | Hotel Legends - Watermark Biloxi | Biloxi, MS, United States | not published |
+| [Plant Operator](https://midas-tools.pages.dev/job/15gr4hm2roo/) | Daniels Health | Shakopee, MN | $22 an hour |
+| [Packaging Supervisor](https://midas-tools.pages.dev/job/1e38l1835ej/) | Cresco Labs | Uxbridge, MA | $60k – $62k a year |
+| [Advanced Machine Operator - Pouching Machine - 2nd shift - Middleton, WI](https://midas-tools.pages.dev/job/1d1n3urjvjn/) | ePac Flexible Packaging | Middleton, WI | not published |
+| [PRODUCTION ASSOCIATE](https://midas-tools.pages.dev/job/0o9ru3peplp/) | King Plastic Corporation | North Port, FL, United States | $17 an hour |
+| [Web Press Operator](https://midas-tools.pages.dev/job/0bmv8hekqie/) | Midstates Inc | Aberdeen, SD, United States | not published |
+| [Printing Press Operator](https://midas-tools.pages.dev/job/15li1aa93vb/) | Midstates Inc | Aberdeen, SD, United States | not published |
+| [3860 Capping Machine Operator Goldsboro (Day Shift)](https://midas-tools.pages.dev/job/1kpi252l4p8/) | Mt. Olive Pickle Company, INC. | Goldsboro, NC, United States | not published |
+| [Snow Plow Truck Operator - Seasonal](https://midas-tools.pages.dev/job/0z4fz7fd67b/) | North Atlantic Snow Services, LLC | Manchester, NH, United States | $24 – $30 an hour |
+| [Residential Energy Home Inspector - Panama City Beach, FL](https://midas-tools.pages.dev/job/0u7mdxym267/) | Path Light Pro | Panama City Beach, FL, United States | $45k – $48k a year |
+| [CNC Operator - 1st Shift](https://midas-tools.pages.dev/job/1h0lk6xdybs/) | Twin City Die Castings Company | Watertown, SD, United States | $17.25 – $20.5 an hour |
+| [Weld Mill Operator TRE- 2nd Shift](https://midas-tools.pages.dev/job/1kv7pdhf0a3/) | Plymouth Tube Company - Trent | East Troy, WI, United States | $25 – $31 an hour |
+| [Manufacturing Subject Matter Expert (SME)](https://midas-tools.pages.dev/job/15ogw14dj37/) | Spectrum Comm Inc | McLean, VA, United States | $60k – $80k a year |
+| [Owner Operator, 26' Box Truck Routes (Albany, NY)](https://midas-tools.pages.dev/job/108n2c0hcm8/) | Dropoff, Inc. | Albany, NY, United States | not published |
+| [Finishing Operator TRE - 1st Shift](https://midas-tools.pages.dev/job/0ehtbqsc2sq/) | Plymouth Tube Company - Trent | East Troy, WI, United States | $20.5 – $25 an hour |
+| [Packaging Agent - 2nd Shift](https://midas-tools.pages.dev/job/074ff5xhs92/) | Cresco Labs | Brookville, PA | not published |
 
 ## About the numbers
 

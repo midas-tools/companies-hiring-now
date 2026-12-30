@@ -1,6 +1,6 @@
 # Skilled trades: employers with jobs open 30 days or more
 
-United States, updated 2026-12-29 18:20 UTC. 18,224 of 28,983 open jobs at 6,120 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-30 21:09 UTC. 18,661 of 29,949 open jobs at 6,348 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/skilled-trades](https://midas-tools.pages.dev/hiring/skilled-trades/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-29 18:20 UTC. 18,224 of 28,983 open jobs at 6,120
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Isuzu Veterans Apprenticeship Program (IVAP) | 301 | 301 | 172 days | 176 days |
-| TruBlue Home Service Ally | 301 | 291 | 3 days | 350 days |
-| ARCO Companies | 252 | 225 | today | 129 days |
-| CentiMark Corporation | 384 | 180 | today | 319 days |
-| SpaceX | 267 | 167 | today | 291 days |
-| Michels Corporation | 186 | 158 | 6 days | over a year |
-| Sila | 143 | 137 | 18 days | over a year |
-| Bath Concepts Independent Dealers | 197 | 136 | 6 days | 307 days |
-| Phillips Tank and Structure - Steel Valley Fabricators | 149 | 135 | 1 day | 323 days |
-| Loenbro | 180 | 131 | today | over a year |
+| Isuzu Veterans Apprenticeship Program (IVAP) | 301 | 301 | 173 days | 177 days |
+| TruBlue Home Service Ally | 300 | 290 | 4 days | 351 days |
+| ARCO Companies | 252 | 225 | 1 day | 130 days |
+| CentiMark Corporation | 384 | 180 | 1 day | 320 days |
+| SpaceX | 267 | 169 | 1 day | 292 days |
+| Michels Corporation | 187 | 158 | today | over a year |
+| Trane Technologies | 205 | 154 | 1 day | 187 days |
+| Sila | 143 | 137 | 19 days | over a year |
+| Phillips Tank and Structure - Steel Valley Fabricators | 149 | 135 | 2 days | 324 days |
+| Loenbro | 186 | 131 | today | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Experienced Tire Tech / Fleet Service](https://midas-tools.pages.dev/job/1uqqgq11soz/) | Purcell Tire & Service Centers | RENO, NV, United States | $21 – $24 an hour |
-| [Auto Tech / Experienced Mechanic](https://midas-tools.pages.dev/job/1m5by7acol7/) | Purcell Tire & Service Centers | Monroe, WA, United States | $52k – $90k a year |
-| [Weekend Sign Installer](https://midas-tools.pages.dev/job/09bu3936wj3/) | Mark Bray Enterprises - Weekend Directi… | zephyrhills, FL, United States | $70 – $300 a week |
-| [Laborer/Driver - Houston, TX](https://midas-tools.pages.dev/job/04re3tvcmop/) | Future Infrastructure, LLC | Houston, TX | not published |
-| [Laborer Tele/Cable](https://midas-tools.pages.dev/job/14wo1e68a9k/) | Future Infrastructure, LLC | Houston, TX | not published |
-| [Maintenance Team Member](https://midas-tools.pages.dev/job/0grm1u9979w/) | Ignite Adventure Park | Mesa, AZ, United States | not published |
-| [Installer - Commercial Equipment](https://midas-tools.pages.dev/job/1i3nzrumecm/) | Mullen Industrial Handling Corporation | Utica, NY, United States | not published |
-| [HVAC Brazer – 2nd Shift (Chillers)](https://midas-tools.pages.dev/job/0vv2i7vhsm2/) | Smardt | Phoenix, Arizona, United States | not published |
-| [A&P Mechanic](https://midas-tools.pages.dev/job/0g9rovvasn2/) | DST llc | Hagerstown, Maryland, United States | not published |
-| [Maintenance Technician](https://midas-tools.pages.dev/job/1ibtqvi6egt/) | Whisker | Juneau, WI, United States | not published |
-| [Automotive Service Technician / Mechanic New Honda Dealership](https://midas-tools.pages.dev/job/0rp6sp258xi/) | CMA's Lexington Park Honda | California, MD, United States | $80k – $120k a year |
-| [2nd Shift Production Maintenance Technician](https://midas-tools.pages.dev/job/07omdxt9zua/) | Standex Engraving | Fraser, MI, United States | not published |
-| [Lube Technician](https://midas-tools.pages.dev/job/1iwjovkcjmw/) | Martin Automotive Group | Beavercreek, OH, United States | $20 – $25 an hour |
-| [Lead Auto Painter ($6,000 Bonus) - Rio Linda, CA](https://midas-tools.pages.dev/job/1ujhcms5j29/) | Carvana | Rio Linda, CA | $31 – $39 an hour |
-| [Cemetery Groundskeeper](https://midas-tools.pages.dev/job/0ynv2r4kv22/) | Everstory Partners | Muskegon, MI, United States | $18 – $20 an hour |
-| [Master HVAC Technician](https://midas-tools.pages.dev/job/1t70nzbkd9c/) | Vireo Health | Denver, CO, United States | $80k – $85k a year |
-| [Automotive Quick Lube Technician / Oil Change Tech](https://midas-tools.pages.dev/job/1tbi86k09g2/) | Don Johnson Motors | Rice Lake, WI, United States | not published |
-| [Ford Certified Automotive Technician](https://midas-tools.pages.dev/job/00839ng0l66/) | Don Johnson's Cumberland Motors | Cumberland, WI, United States | not published |
-| [Senior Construction Project Manager](https://midas-tools.pages.dev/job/1kib9w7elxv/) | BH Properties | Phoenix, AZ, United States | not published |
-| [Licensed Residential Service Plumber (Journeyman or Master license Required)](https://midas-tools.pages.dev/job/1yll4rghxne/) | Valley Heating & Cooling | Decatur, AL, United States | not published |
+| [Lead Express Service Technician](https://midas-tools.pages.dev/job/1epwh8udb5l/) | Carvana | Dallas, Texas | not published |
+| [Experienced Automotive Technician](https://midas-tools.pages.dev/job/1m12kcs9mnv/) | Carvana | Dallas, TX | not published |
+| [Snow Heavy Equipment Operator - Seasonal](https://midas-tools.pages.dev/job/1ies9qjefxf/) | North Atlantic Snow Services, LLC | Manchester, NH, United States | $24 – $30 an hour |
+| [Manufacturing Maintenance Technician](https://midas-tools.pages.dev/job/0gdx1hmav44/) | Advanced Technology Services | United States- Olean, New York | not published |
+| [Welder](https://midas-tools.pages.dev/job/1k4uhivihsd/) | General Kinematics Corporation | Crystal Lake, IL, United States | $20 – $26 an hour |
+| [Maintenance technician 1](https://midas-tools.pages.dev/job/0oi68kfa13t/) | Advanced Technology Services | United States- Bluffton, Indiana | not published |
+| [Construction Management Intern – Summer 2027](https://midas-tools.pages.dev/job/1e6gjyy3b5m/) | Horizon Construction Group | Madison, WI, United States | not published |
+| [Construction Field Intern – Summer 2027](https://midas-tools.pages.dev/job/0gwzer9gmlv/) | Horizon Construction Group | Waukesha, WI, United States | not published |
+| [Power Generator Technician](https://midas-tools.pages.dev/job/1cdtk2xc632/) | GenServe | Plainview, NY, United States | not published |
+| [Maintenance Technician III](https://midas-tools.pages.dev/job/17gxefy6c3w/) | Hawthorne Residential Partners | Ascent Apartment Homes - 99 Ascension D… | not published |
+| [Maintenance Technician I](https://midas-tools.pages.dev/job/1dyvbzug7vi/) | Hawthorne Residential Partners | Ascent Apartment Homes - 99 Ascension D… | not published |
+| [Construction Assistant Project Manager](https://midas-tools.pages.dev/job/0gasx2q93f4/) | Roers Companies | Tampa, FL, United States | $75.4k – $92.1k a year |
+| [Low Voltage Technician](https://midas-tools.pages.dev/job/0eg4l7t3hft/) | EquipmentShare | Midland, TX (Advanced Solutions) | not published |
+| [Low Voltage Technician](https://midas-tools.pages.dev/job/0hpwuws5dva/) | EquipmentShare | O'Fallon, IL (Advanced Solutions) | not published |
+| [Automotive Technician](https://midas-tools.pages.dev/job/14g0rip2x06/) | AAMCO Transmissions and Total Car Care | Euless, TX, United States | not published |
+| [Service Technician (Alpine)](https://midas-tools.pages.dev/job/1ak3yg63duh/) | Prinoth LLC. | Grand Junction, CO, United States | $30 – $38 an hour |
+| [Technician, Maintenance](https://midas-tools.pages.dev/job/1ou6ew5fmmp/) | Fixx Energy | Smyrna, TN, United States | $30 – $43.33 an hour |
+| [Maintenance Technician](https://midas-tools.pages.dev/job/1frwnqi48w4/) | Griffis Residential | Austin, Texas, United States | not published |
+| [Service Operations Manager - Roofing & Exteriors](https://midas-tools.pages.dev/job/1qj45dkb6zr/) | D2B Groups | Warwick, PA, United States | not published |
+| [HVAC Service Technician](https://midas-tools.pages.dev/job/0i6tpsw88vm/) | Streamline Services Inc | Durham, NC, United States | $90k – $115k a year |
 
 ## About the numbers
 

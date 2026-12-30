@@ -1,6 +1,6 @@
 # Software and IT: employers with jobs open 30 days or more
 
-United States, updated 2026-12-29 18:20 UTC. 20,044 of 27,597 open jobs at 5,783 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-30 21:09 UTC. 20,151 of 27,832 open jobs at 5,836 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/software-and-it](https://midas-tools.pages.dev/hiring/software-and-it/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-29 18:20 UTC. 20,044 of 27,597 open jobs at 5,783
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| SpaceX | 813 | 570 | today | 241 days |
-| Anduril Industries | 639 | 488 | today | over a year |
-| Accenture Federal Services | 412 | 342 | today | over a year |
-| OpenAI | 215 | 191 | 5 days | over a year |
-| Wyetech LLC | 186 | 186 | 104 days | over a year |
-| Wyetech | 207 | 151 | today | 89 days |
-| Anthropic | 170 | 140 | 2 days | over a year |
-| Databricks | 148 | 138 | 6 days | over a year |
-| Palantir | 139 | 138 | 12 days | over a year |
-| Shield | 156 | 107 | today | 126 days |
+| SpaceX | 813 | 578 | 1 day | 242 days |
+| Anduril Industries | 639 | 489 | 1 day | over a year |
+| Accenture Federal Services | 412 | 343 | today | over a year |
+| OpenAI | 215 | 191 | 6 days | over a year |
+| Wyetech LLC | 186 | 186 | 105 days | over a year |
+| Wyetech | 207 | 151 | 1 day | 90 days |
+| Anthropic | 170 | 140 | 3 days | over a year |
+| Databricks | 148 | 138 | 7 days | over a year |
+| Palantir | 139 | 138 | 13 days | over a year |
+| Shield | 155 | 107 | 1 day | 127 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Site Reliability Engineer Technical Lead](https://midas-tools.pages.dev/job/0cruuez3dhk/) | Bright Vision Technologies | Plano, TX, United States | $100k – $150k a year |
-| [Front End Manager](https://midas-tools.pages.dev/job/03qmax584el/) | Brookshire's | Camden,AR - 1345 Hwy. 4 Spur Southwest | not published |
-| [Senior SharePoint Developer](https://midas-tools.pages.dev/job/1pgh4wve2ie/) | ServBeyond Solutions | Rockville, Maryland, United States | $90 – $95 an hour |
-| [Senior Systems Engineer, Vehicle Security](https://midas-tools.pages.dev/job/16c588vgefk/) | Waymo | Mountain View, CA, USA | $196k – $242k a year |
-| [Senior Software Engineer](https://midas-tools.pages.dev/job/0lcdvg6658j/) | Walrusfi | Remote (US) | $190k – $280k a year |
-| [Senior Infrastructure Engineer](https://midas-tools.pages.dev/job/1yns8fli329/) | Walrusfi | Remote (US) | $190k – $280k a year |
-| [Senior Software Engineer](https://midas-tools.pages.dev/job/0saekskjmqs/) | INTERFACE.AI | San Francisco | $215k – $260k a year |
-| [Staff Software Engineer](https://midas-tools.pages.dev/job/00gw0aaa7pu/) | INTERFACE.AI | San Francisco | $250k – $330k a year |
-| [Sr. Client Platform Engineer](https://midas-tools.pages.dev/job/0zqcybwg1vb/) | Zipline | South San Francisco, California, USA | not published |
-| [Front End Lead](https://midas-tools.pages.dev/job/0zf0rde0n9z/) | Brookshire's | Weatherford,TX - 601 West Palo Pinto | not published |
-| [Senior Security Operations Analyst III](https://midas-tools.pages.dev/job/1bhb2yykpne/) | CLEAR - Corporate | New York, New York, United States | $145k – $170k a year |
-| [Senior SRE](https://midas-tools.pages.dev/job/1qlmy1zcqy9/) | Accenture Federal Services | San Antonio, TX | $126.5k – $163.1k a year |
-| [Game Developers: 30-Minute Interview on Platform Selection](https://midas-tools.pages.dev/job/1vitjzy98m5/) | Terac | United States | not published |
-| [Game Developers: Paid Interview on Cross-Platform Porting Workflows](https://midas-tools.pages.dev/job/0zjz70ncvhz/) | Terac | United States | not published |
-| [Cleared Full Stack Software Engineer – Java and Vue](https://midas-tools.pages.dev/job/1avz6hr918w/) | Bestgate Engineering | Annapolis Junction, MD, United States | not published |
-| [Cleared Oracle Database Administrator](https://midas-tools.pages.dev/job/0hp32rbiiad/) | Bestgate Engineering | Annapolis Junction, MD, United States | $140k – $185k a year |
-| [Senior Flight Software Engineer (TS Cleared)](https://midas-tools.pages.dev/job/05p3f4i8t6w/) | Apex Technology Inc | Los Angeles | $205k – $300k a year |
-| [Senior Software Engineer, Embedded (TS Cleared)](https://midas-tools.pages.dev/job/00n2p3k41p6/) | Apex Technology Inc | Los Angeles | $205k – $300k a year |
-| [Cybersecurity Analyst](https://midas-tools.pages.dev/job/1skwnmeg1br/) | TENEX | Kansas City, MO SOC | not published |
-| [Splunk SWE3 (DA) Software Engineer](https://midas-tools.pages.dev/job/0nq5ug150hh/) | Wyetech | Annapolis Junction, MD, United States | $95.15 – $128.85 an hour |
+| [Jr. Systems Engineer - Hybrid](https://midas-tools.pages.dev/job/1gu22lkamn4/) | Atlas Technica | Stamford, CT, United States | $55k – $75k a year |
+| [Microsoft Power Platform Developer](https://midas-tools.pages.dev/job/0ad0v64fzmt/) | Pyrovio | United States | not published |
+| [Site Reliability Engineer, Observability (Starlink)](https://midas-tools.pages.dev/job/07awzgibfou/) | SpaceX | Hawthorne, CA | $135k – $195k a year |
+| [Site Reliability Engineer, Observability (Starlink)](https://midas-tools.pages.dev/job/1ryjdwv3d2g/) | SpaceX | Bastrop, TX | not published |
+| [Sr. Qlik Developer (QLIKSENSE, QLIK NPrinting, ETL)](https://midas-tools.pages.dev/job/0rhykkqca96/) | MicroHealth, LLC | Vienna, VA, United States | $120k – $140k a year |
+| [Systems Engineer II](https://midas-tools.pages.dev/job/0psjdv20hgk/) | Courser | United States | not published |
+| [Engineering Manager, Platform](https://midas-tools.pages.dev/job/1l0jrmb4vg3/) | Motive | Hybrid - Seattle | $218k – $270k a year |
+| [Staff Security Engineer, Infrastructure, Detection & Response (Red Team)](https://midas-tools.pages.dev/job/0lbimy2itzz/) | FalconX | New York City, NY | $218k – $269k a year |
+| [Staff Systems Engineer (Network), Secure Comms](https://midas-tools.pages.dev/job/0nv6mhn8f0q/) | Anduril Industries | Santa Ana, California, United States | $167k – $222k a year |
+| [IT Support Specialist](https://midas-tools.pages.dev/job/1hz8k6jl9gk/) | McMillan Pazdan Smith LLC | Charlotte, NC, United States | not published |
+| [Systems Administrator](https://midas-tools.pages.dev/job/1p69x2gbq0b/) | McMillan Pazdan Smith LLC | Atlanta, GA, United States | not published |
+| [Senior Backend Engineer, Attack Engineering](https://midas-tools.pages.dev/job/0t918gwkts3/) | Horizon3.ai | Remote, US | $206.3k – $242.7k a year |
+| [Director, Solution Architecture](https://midas-tools.pages.dev/job/1us5xvybj31/) | Sanity | Remote in the United States | not published |
+| [IT Service Management Engineer](https://midas-tools.pages.dev/job/01un0neev7a/) | Bright Vision Technologies | Plano, TX, United States | $115k – $165k a year |
+| [Sr. Software Engineer, Cloud Platform](https://midas-tools.pages.dev/job/1aq9u7xhbws/) | ASCENDING | La Crosse, WI, United States | not published |
+| [Dynatrace Platform Engineer](https://midas-tools.pages.dev/job/1sznkh4g0uu/) | Bright Vision Technologies | Cincinnati, OH, United States | $115k – $165k a year |
+| [Database Administrator](https://midas-tools.pages.dev/job/1tllirg75gn/) | Kenneth Copeland Ministries | Newark, TX, United States | not published |
+| [Software Engineer, Numerical Computing](https://midas-tools.pages.dev/job/1udiz7yjrc7/) | CHAOS Industries | Washington, District of Columbia, Unite… | $150k – $210k a year |
+| [ServiceNow Developer](https://midas-tools.pages.dev/job/1qc1x9yaqpz/) | Accenture Federal Services | Suitland, MD | $103.2k – $196.4k a year |
+| [CMM PROGRAMMER OPERATOR](https://midas-tools.pages.dev/job/0s6of0gc3eh/) | ADDMAN Engineering LLC | Statesville, NC, United States | not published |
 
 ## About the numbers
 
