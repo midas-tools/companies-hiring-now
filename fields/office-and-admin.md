@@ -1,6 +1,6 @@
 # Office and admin: employers with jobs open 30 days or more
 
-United States, updated 2026-12-30 21:09 UTC. 7,728 of 13,963 open jobs at 5,500 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-31 18:16 UTC. 7,957 of 14,160 open jobs at 5,489 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/office-and-admin](https://midas-tools.pages.dev/hiring/office-and-admin/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-30 21:09 UTC. 7,728 of 13,963 open jobs at 5,500 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Gopuff | 249 | 248 | 22 days | over a year |
-| Abercrombie | 186 | 172 | 1 day | 240 days |
-| Veterinary Emergency Group (VEG) | 201 | 142 | today | over a year |
-| Lsaweb | 130 | 130 | 30 days | over a year |
-| EōS Fitness | 108 | 107 | 14 days | over a year |
-| Apartment Life | 105 | 87 | 6 days | over a year |
-| Propio Language Services | 77 | 76 | 19 days | 134 days |
-| Brookshire's | 90 | 75 | 1 day | 218 days |
-| Ethos Veterinary Health | 110 | 73 | 1 day | 335 days |
-| Leigh and Co. | 72 | 71 | 7 days | 252 days |
+| Gopuff | 249 | 248 | 23 days | over a year |
+| Abercrombie | 240 | 225 | 1 day | 241 days |
+| Veterinary Emergency Group (VEG) | 201 | 146 | today | over a year |
+| Lsaweb | 130 | 130 | 31 days | over a year |
+| EōS Fitness | 108 | 107 | 15 days | over a year |
+| Brookshire's | 107 | 92 | today | 334 days |
+| Apartment Life | 105 | 90 | 7 days | over a year |
+| Propio Language Services | 76 | 76 | 42 days | 135 days |
+| Ethos Veterinary Health | 110 | 72 | today | 336 days |
+| Sage Haus | 176 | 71 | today | 178 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Assistant Cultivation Manager](https://midas-tools.pages.dev/job/0utmty34u2r/) | Holistic Industries | Beaver, WV | not published |
-| [General Affairs Coordinator](https://midas-tools.pages.dev/job/1y1y8sil09w/) | LG Electronics | Virginia | not published |
-| [Veterinary Assistant](https://midas-tools.pages.dev/job/1ex0iyhjihe/) | Veterinary Practice Partners | Annapolis, MD | $18 – $23 an hour |
-| [Veterinary Receptionist](https://midas-tools.pages.dev/job/15rt91tlr4k/) | Veterinary Practice Partners | Orland, ME | $15.5 – $20 an hour |
-| [Administrative Assistant PRN](https://midas-tools.pages.dev/job/0dpnhpciil8/) | Child Guidance Center | Jacksonville, FL, United States | not published |
-| [Care Coordinator / Direct Service Professional](https://midas-tools.pages.dev/job/19qh44bcu5q/) | Quality Care LLC | Cottage Grove, Washington County, Unite… | not published |
-| [Care Coordinator / Direct Service Professional](https://midas-tools.pages.dev/job/0fp9isp7bi6/) | Quality Care LLC | Lexington, MN, United States | not published |
-| [Executive Administrative Assistant](https://midas-tools.pages.dev/job/18kajaom81q/) | Shore Lodge Whitetail LLC | McCall, ID, United States | not published |
-| [Habilitation Assistant - Manhattan (Mon-Fri, 9am-4:30pm)](https://midas-tools.pages.dev/job/1852bgil029/) | ADAPT Community Network | New York, NY, United States | not published |
-| [Executive Admin](https://midas-tools.pages.dev/job/0xpw5u3j6nv/) | Venesco, LLC | Atlanta, GA, United States | not published |
-| [International Audio/Video Remote Mandarin/Cantonese Interpreter](https://midas-tools.pages.dev/job/1b0ecm9gz5r/) | Lsaweb | International | not published |
-| [Interpreter - Burmese](https://midas-tools.pages.dev/job/18pbhkx6k02/) | Healthnet Inc | Indianapolis, IN, United States | not published |
-| [Assistant Residence Manager](https://midas-tools.pages.dev/job/0nco9fdkhth/) | Achieve Ny | Cortland, NY, United States | not published |
-| [Operations Assistant - Part-Time or Full-Time - Lexington, KY](https://midas-tools.pages.dev/job/0ms960ociwp/) | Commonwealth Medical Services | Lexington, KY, United States | $15 – $20 an hour |
-| [Events and Ministry Coordinator (Onsite)](https://midas-tools.pages.dev/job/09zsihmkzz8/) | Apartment Life | Dallas, Texas, United States | not published |
-| [Account Coordinator I](https://midas-tools.pages.dev/job/1xk4ghyagrz/) | Venture Connect | Grand Rapids, MI, United States | not published |
-| [Veterinary Assistant, Surgery](https://midas-tools.pages.dev/job/1cxcozfb3em/) | Ethos Veterinary Health | Parker, CO, United States | $18 – $22 an hour |
-| [Fellowship Coordinator (Indigenous Youth Fellowship and FPIC Support)](https://midas-tools.pages.dev/job/0rkmq8nf5t4/) | Panthera Corporation | Washington, D.C., DC | $24 – $26.58 an hour |
-| [Operations Admin - NGB](https://midas-tools.pages.dev/job/0rnemh8g2pb/) | Venesco, LLC | Washington, DC, United States | not published |
-| [Veterinary Receptionist](https://midas-tools.pages.dev/job/01p4ei0gww3/) | Ethos Veterinary Health | Latham, NY, United States | $22 – $28 an hour |
+| [Part Time Front Office Assistant](https://midas-tools.pages.dev/job/0q28y6mg2wg/) | HighFive Dental Holdco LLC | Florence, AL, United States | not published |
+| [Life Enrichment Coordinator](https://midas-tools.pages.dev/job/04e3sx8m8j5/) | Cedarhurst of Springfield | Springfield, IL, United States | $17 an hour |
+| [NY – Household Manager & Family Assistant (New York)](https://midas-tools.pages.dev/job/0md15mnk5cu/) | Sage Haus | NY, United States | $35 – $50 an hour |
+| [NYC – Household Manager & Family Assistant (NYC, NY)](https://midas-tools.pages.dev/job/0whwwwt1i8k/) | Sage Haus | New York City, NY, United States | $35 – $45 an hour |
+| [Student Affairs Coordinator](https://midas-tools.pages.dev/job/05sfij1fc9q/) | South College | Asheville, NC, United States | not published |
+| [Scheduling Coordinator](https://midas-tools.pages.dev/job/1hb8tzoeti7/) | Magnolia Health Systems | Columbus, IN, United States | not published |
+| [Veterinary Assistant-Clinic Services (Part-Time)](https://midas-tools.pages.dev/job/039nfzkbrcr/) | Animal Friends | Pittsburgh, PA, United States | not published |
+| [Events and Ministry Coordinator (Offsite, Part-Time)](https://midas-tools.pages.dev/job/1vrvugs7ia5/) | Apartment Life | Pittsburgh, Pennsylvania, United States | $22 – $25 an hour |
+| [Events and Ministry Coordinator (Offsite, Part-Time)](https://midas-tools.pages.dev/job/1yor0nc0ubt/) | Apartment Life | Pittsburgh, Pennsylvania, United States | $22 – $25 an hour |
+| [Activity Assistant](https://midas-tools.pages.dev/job/1i5io5u1zp9/) | Magnolia Health Systems | Columbus, IN, United States | not published |
+| [Administrative Practice Assistant](https://midas-tools.pages.dev/job/0n308fnf92k/) | Segal McCambridge | Los Angeles, CA, United States | $60k – $90k a year |
+| [Office Manager - Commercial Painting](https://midas-tools.pages.dev/job/0j47g25j700/) | National Coatings Inc | Bozeman, MT, United States | not published |
+| [Industrial Office Administrator](https://midas-tools.pages.dev/job/1444c8uf6xh/) | Enerstaff | Houston, TX, United States | not published |
+| [Student Ministries & Campus Relations Coordinator](https://midas-tools.pages.dev/job/17lvaewfaqt/) | New Life Church of Woodbury | Woodbury, MN, United States | not published |
+| [Biorepository Technician III](https://midas-tools.pages.dev/job/03xk0dm8ryd/) | Precision Medicine Group | Frederick, MD, USA | not published |
+| [Biorepository Technician III](https://midas-tools.pages.dev/job/1q1v1uo1ps9/) | Precision for Medicine | Frederick, MD, USA | not published |
+| [Facilities Coordinator](https://midas-tools.pages.dev/job/09t7suhep8z/) | Kean Miller | Houston, TX, United States | not published |
+| [Care Coordinator, LSW (SNBC)](https://midas-tools.pages.dev/job/067x9ht7k3w/) | Bluestone Physician Services | Columbia Heights, Minnesota, United Sta… | $65k – $75k a year |
+| [Emergency Veterinary Assistant (Relief) - Virginia Beach, VA](https://midas-tools.pages.dev/job/1go585bddrm/) | Veterinary Emergency Group (VEG) | Virginia Beach, Virginia, United States | $17 – $40 an hour |
+| [Emergency Veterinary Assistant - Annapolis, MD](https://midas-tools.pages.dev/job/14cs1jpae32/) | Veterinary Emergency Group (VEG) | Annapolis, Maryland, United States | $18.5 – $44 an hour |
 
 ## About the numbers
 

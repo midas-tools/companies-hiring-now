@@ -1,6 +1,6 @@
 # Design and arts: employers with jobs open 30 days or more
 
-United States, updated 2026-12-30 21:09 UTC. 3,063 of 4,440 open jobs at 2,156 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-31 18:16 UTC. 3,156 of 4,470 open jobs at 2,156 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/design-and-arts](https://midas-tools.pages.dev/hiring/design-and-arts/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-30 21:09 UTC. 3,063 of 4,440 open jobs at 2,156 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| DaBella | 68 | 67 | 20 days | 365 days |
-| CannonDesign | 35 | 31 | 15 days | over a year |
-| Olsson | 33 | 26 | today | 260 days |
-| Sigma Technologies | 26 | 22 | 8 days | 76 days |
-| SpaceX | 27 | 21 | 1 day | 215 days |
-| Bath Planet | 20 | 20 | 62 days | 210 days |
-| Anduril Industries | 23 | 18 | 7 days | 334 days |
-| Benesch | 19 | 17 | 11 days | over a year |
-| Lessen | 15 | 15 | 84 days | over a year |
-| Ladgov Corporation | 17 | 14 | 8 days | 309 days |
+| DaBella | 68 | 67 | 21 days | 366 days |
+| CannonDesign | 35 | 31 | 16 days | over a year |
+| Capital One | 34 | 26 | 9 days | 196 days |
+| Olsson | 33 | 26 | 1 day | 261 days |
+| Sigma Technologies | 25 | 22 | 28 days | 77 days |
+| SpaceX | 27 | 21 | 2 days | 216 days |
+| Arch Ford | 24 | 20 | 13 days | 30 days |
+| Abercrombie | 20 | 19 | 23 days | 239 days |
+| Anduril Industries | 23 | 18 | 8 days | 335 days |
+| Benesch | 19 | 17 | 12 days | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Senior Scientist, Computational Protein Design](https://midas-tools.pages.dev/job/114a5mx43a4/) | Flagship Pioneering, Inc. | Cambridge, MA USA | $146k – $209k a year |
-| [Creative Strategy Analyst](https://midas-tools.pages.dev/job/05ql1ke4vhm/) | Smadex SLU | Austin, TX, United States | not published |
-| [Sr. Motion Designer](https://midas-tools.pages.dev/job/0g9o1jce7f2/) | SpaceX | New York City, NY | $172k – $250k a year |
-| [Proposal Manager - Study Design](https://midas-tools.pages.dev/job/00mji5jb973/) | RDI | Van Nuys, CA, United States | not published |
-| [Instructional Designer](https://midas-tools.pages.dev/job/0md3ayife3h/) | Seattle University | First Hill | not published |
-| [Dresser](https://midas-tools.pages.dev/job/0gdpsabblw6/) | Saugatuck Center for the Arts | Saugatuck, Michigan, United States | not published |
-| [Deck Crew](https://midas-tools.pages.dev/job/0gq06iklgt9/) | Saugatuck Center for the Arts | Saugatuck, Michigan, United States | not published |
-| [Senior Art Director](https://midas-tools.pages.dev/job/121dyo43vbo/) | SCIRIS | Holmdel, New Jersey, United States | $80k – $117k a year |
-| [Jr. Art Director](https://midas-tools.pages.dev/job/0f0g8mr38sl/) | SCIRIS | Holmdel, New Jersey, United States | $58k – $85k a year |
-| [Technical Designer (Intimate Apparel)](https://midas-tools.pages.dev/job/18gjf007y4b/) | Dana-Co | Miami, Florida, United States | $55k – $60k a year |
-| [Design Manager](https://midas-tools.pages.dev/job/0ct8cavde7c/) | Trident Construction | NORTH CHARLESTON, South Carolina, Unite… | not published |
-| [Project Manager, Data Center Design](https://midas-tools.pages.dev/job/07gbamj5fzd/) | DLR Group | Atlanta, Georgia, United States | $135k – $175k a year |
-| [Senior Design & Transformation Consultant](https://midas-tools.pages.dev/job/17ejgjwcgcf/) | Innovative Healthcare Informatics, LLC | Atlanta, GA, United States | not published |
-| [Senior Design and Transformation Consultant](https://midas-tools.pages.dev/job/04a12sp6hht/) | Innovative Healthcare Informatics, LLC | Atlanta, GA, United States | not published |
-| [Interior Designer](https://midas-tools.pages.dev/job/1pd93kq3it9/) | DLR Group | New York, New York, United States | $80k – $100k a year |
-| [Luxury Interior Designer](https://midas-tools.pages.dev/job/1p6utx86im8/) | Jenkins Design Build | Bee Cave, TX, United States | not published |
-| [Senior Product Designer, Prediction Markets](https://midas-tools.pages.dev/job/09xi3iaioyr/) | Coinbase | Remote - USA | $180.4k – $212.2k a year |
-| [Interior Designer - Entry Level](https://midas-tools.pages.dev/job/0hapicb1l8k/) | CannonDesign | Dallas, TX | not published |
-| [Voice Actor](https://midas-tools.pages.dev/job/1jjlr6q0az3/) | Blobby Media Inc. | Toronto, ON, Canada | not published |
-| [Graphic Designer](https://midas-tools.pages.dev/job/1m3qxls4vo3/) | Tito's Handmade Vodka | Austin, TX, United States | not published |
+| [Summer 2027 Design and Production Internship, Los Angeles - Onsite](https://midas-tools.pages.dev/job/04zxafif7q7/) | Sony Music Entertainment Internship Pro… | United States, California, Los Angeles | not published |
+| [Summer 2027 Design and Production Internship, New York - Onsite](https://midas-tools.pages.dev/job/1mtt6uxhx6w/) | Sony Music Entertainment Internship Pro… | United States, New York, New York | not published |
+| [Summer 2027 Design and Production Internship, Los Angeles - Onsite](https://midas-tools.pages.dev/job/1r10v4e6f15/) | Sony Music | United States, California, Los Angeles | not published |
+| [Summer 2027 Design and Production Internship, New York - Onsite](https://midas-tools.pages.dev/job/005dkfj9qs1/) | Sony Music | United States, New York, New York | not published |
+| [Staff Product Designer - Core](https://midas-tools.pages.dev/job/1bvmqb0kel1/) | Fanatics Betting & Gaming | New York, NY, United States | $147k – $194k a year |
+| [Instructional Designer](https://midas-tools.pages.dev/job/03ak588kw14/) | Sand Cherry Associates | United States | $75k – $110k a year |
+| [Paid Interior Design Student Intern](https://midas-tools.pages.dev/job/04fpi2g4n78/) | SMRT Architects & Engineers | Schenectady, NY, United States | $20 an hour |
+| [Paid Interior Design Student Intern](https://midas-tools.pages.dev/job/10mp7yjm7sh/) | SMRT Architects & Engineers | Portland, ME, United States | $20 an hour |
+| [Staff Product Designer (UI/UX)](https://midas-tools.pages.dev/job/18jw04ybrry/) | Black Airplane | United States | $108.1k – $131.5k a year |
+| [Senior Interior Project Designer](https://midas-tools.pages.dev/job/1bsy1i21gee/) | The Gettys Group | Chicago, IL, United States | not published |
+| [MEP Design Intern-2612220JCI02](https://midas-tools.pages.dev/job/1tznqroggql/) | Ardmore Roderick | Chicago, IL, United States | not published |
+| [Creative Operations - Summer 2027 Student Associate](https://midas-tools.pages.dev/job/0shahh0bjs0/) | MSG Entertainment Holdings, LLC | New York City, NY | $22.5 an hour |
+| [CX Product Designer](https://midas-tools.pages.dev/job/1y6090tck5a/) | Red Ventures | Charlotte, NC | not published |
+| [UI/UX Designer](https://midas-tools.pages.dev/job/19nnjg7d5r6/) | Knight Federal Solutions Inc | Washington, DC, United States | not published |
+| [Senior Product Designer](https://midas-tools.pages.dev/job/1jbdl3xgb33/) | SOFTSWISS | T'bilisi, Georgia | not published |
+| [Learning Management System (LMS) & Systems Design Specialist:](https://midas-tools.pages.dev/job/1kia89kdc0c/) | InfiniSource Consulting Solutions | Montgomery, AL, United States | not published |
+| [Commercial Furniture Dealer Designer](https://midas-tools.pages.dev/job/1a1de3phxzz/) | Henricksen | Chicago, IL, United States | $65k – $85k a year |
+| [Junior Creative Strategist](https://midas-tools.pages.dev/job/0bdo0rcda3b/) | BugMD | Santa Ana, CA, United States | $24 – $27 an hour |
+| [Architectural Designer II](https://midas-tools.pages.dev/job/1xnxh1odpkw/) | Hutker Architects Inc | Vineyard Haven, MA | $75k – $98k a year |
+| [Manager, Designer Advocates - Figma Weave (New York, United States)](https://midas-tools.pages.dev/job/1j2uusa0uur/) | Figma | New York, NY | $185k – $317k a year |
 
 ## About the numbers
 

@@ -1,6 +1,6 @@
 # Care and social work: employers with jobs open 30 days or more
 
-United States, updated 2026-12-30 21:09 UTC. 5,909 of 12,528 open jobs at 1,845 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-31 18:16 UTC. 6,026 of 12,625 open jobs at 1,844 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/care-and-social-work](https://midas-tools.pages.dev/hiring/care-and-social-work/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-30 21:09 UTC. 5,909 of 12,528 open jobs at 1,845 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Alpaca Health | 362 | 294 | today | 196 days |
-| Healthy Kids Programs | 296 | 218 | 6 days | 54 days |
-| Centria Autism | 898 | 189 | today | over a year |
-| BrightBridge ABA | 139 | 137 | 15 days | 354 days |
-| Acorn Health | 118 | 114 | today | over a year |
-| Caring Senior Service | 172 | 105 | today | 300 days |
-| ICBD | 158 | 100 | today | 330 days |
-| 365 Health Services | 99 | 87 | 6 days | 146 days |
-| Helping Hands Family | 74 | 69 | 7 days | over a year |
-| Cheer Home Care | 73 | 67 | 14 days | 299 days |
+| Healthy Kids Programs | 417 | 355 | 7 days | 55 days |
+| Alpaca Health | 363 | 296 | today | 197 days |
+| Centria Autism | 898 | 184 | today | over a year |
+| BrightBridge ABA | 139 | 137 | 16 days | 355 days |
+| Acorn Health | 120 | 116 | 1 day | over a year |
+| Caring Senior Service | 173 | 107 | today | 301 days |
+| ICBD | 155 | 101 | 1 day | 331 days |
+| 365 Health Services | 99 | 84 | today | 147 days |
+| Helping Hands Family | 74 | 69 | 8 days | over a year |
+| Caring for Others | 60 | 60 | 54 days | 95 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Dietary Aide](https://midas-tools.pages.dev/job/0vt6qa0gg0b/) | Christian Care | Muskegon, MI, United States | not published |
-| [CLE, Direct Support Professional (Northshore)](https://midas-tools.pages.dev/job/1fh2daib965/) | Arc of Greater New Orleans | Mandeville, LA | not published |
-| [Caregiver - Weekend only](https://midas-tools.pages.dev/job/0e8w3t6b4vi/) | Independent Home Health | Ridgway, PA, United States | not published |
-| [Caregiver](https://midas-tools.pages.dev/job/05abdfsfahp/) | Independent Home Health | Clearfield, PA, United States | not published |
-| [Foster Parent Recruitment & Licensing Specialist](https://midas-tools.pages.dev/job/1quw7np89du/) | Thompson Child & Family Focus | Nashville, TN, United States | not published |
-| [Personal Care Assistant - Private Duty - League City](https://midas-tools.pages.dev/job/12q22ai6ss2/) | VitalCaring Group | Webster, Texas, United States | $12 – $17 an hour |
-| [Childcare Teacher](https://midas-tools.pages.dev/job/0bl0kq51ilu/) | Sunshine House | Greeley, CO, United States | not published |
-| [Part Time Youth Care Provider](https://midas-tools.pages.dev/job/1j1xthw7jpu/) | Children's Home Society of South Dakota | Sioux Falls, SD, United States | $20 – $22 an hour |
-| [Live-in HHA - SPANISH SPEAKING](https://midas-tools.pages.dev/job/1199yjtgbeu/) | Elite Home Health Care | Brooklyn, NY, United States | not published |
-| [DSP Wanted !! Damariscotta Area - 24 hours/week - $22 /Hour](https://midas-tools.pages.dev/job/1yqry3z4z94/) | Family First Developmental Disability S… | Damariscotta, ME, United States | $22 – $25 an hour |
-| [Registered Behavior Technician (RBT) – In-Home Services - 12 PM - 6 PM](https://midas-tools.pages.dev/job/1ralvrvf8d5/) | Unlocking The Spectrum Texas LLC | Richmond, TX, United States | not published |
-| [Direct Support Professional – Residential](https://midas-tools.pages.dev/job/1wuw9kx62n3/) | Achieve Ny | Madison, NY, United States | $22 – $23 an hour |
-| [Direct Support Professional – Residential](https://midas-tools.pages.dev/job/0nwcqk2jdgj/) | Achieve Ny | Oneida, NY, United States | $22 – $23 an hour |
-| [Direct Support Professional (DSP)](https://midas-tools.pages.dev/job/1l1ow9982h9/) | Benchmark Human Services | Acworth, GA, United States | $16 – $18 an hour |
-| [Weekday Part Time Senior Caregiver & Companion- Great Falls, VA](https://midas-tools.pages.dev/job/00hb2nmh7ll/) | Wellthy Care Network | United States | $22 – $27 an hour |
-| [Afternoon Childcare Assistant](https://midas-tools.pages.dev/job/1v3c0bj1qe5/) | Salem Montessori School Inc | Salem, VA, United States | $15 – $17 an hour |
-| [Child & Youth Care Specialist](https://midas-tools.pages.dev/job/0bdnr38j1s9/) | The Maryland School for the Blind | Nottingham, MD, United States | $21.12 – $25.21 an hour |
-| [Direct Support Professional](https://midas-tools.pages.dev/job/0r7li188plz/) | Employment Opportunities | Queens, NY, United States | not published |
-| [Residential Specialist II (Transitional Supervised Apartment Program/Respite Pr…](https://midas-tools.pages.dev/job/0qkv8nlk24i/) | Mental Health Connecticut Inc | Torrington, CT, United States | not published |
-| [2nd Shift Direct Care](https://midas-tools.pages.dev/job/0djtkrx0lyc/) | Mental Health Association - Western MA | West Springfield, MA, United States | $19 – $21 an hour |
+| [Targeted Case Manager (TCM) Forensic Assertive Community Treatment (FACT)](https://midas-tools.pages.dev/job/0kp5984338m/) | Wellspring | Louisville, KY, United States | $45k – $50k a year |
+| [Direct Support Professional (DSP) - Wabash Day Services](https://midas-tools.pages.dev/job/1j24e8xhiz9/) | Carey Services Inc | Wabash, IN, United States | not published |
+| [Childcare Teacher Assistant](https://midas-tools.pages.dev/job/16ouqmo3yap/) | Boothbay Region YMCA | Boothbay Harbor, ME, United States | not published |
+| [Personal Care Assistant (PCA)](https://midas-tools.pages.dev/job/0ok2iyn26l7/) | Eminence Home Care | Concord, NH, United States | $19 – $22 an hour |
+| [Registered Behavioral Technician](https://midas-tools.pages.dev/job/16rn51xil12/) | Tangram, Inc. | Indianapolis, IN, United States | $18 – $24 an hour |
+| [Direct Support Professional](https://midas-tools.pages.dev/job/09ha1r74vlg/) | Tangram, Inc. | Lafayette, IN, United States | $15 – $16.5 an hour |
+| [School-Age Childcare Lead - After School](https://midas-tools.pages.dev/job/04yy1ty0jd7/) | Healthy Kids Programs | Vine Grove, KY, United States | $17 – $18 an hour |
+| [School-Age Childcare Lead - After School](https://midas-tools.pages.dev/job/0hxdva792d8/) | Healthy Kids Programs | Radcliff, KY, United States | $17 – $18 an hour |
+| [Case Manager](https://midas-tools.pages.dev/job/1vdo94ji7wb/) | Signature Health Inc | Maple Hts., OH, United States | not published |
+| [Certified Peer Specialist - Warmline](https://midas-tools.pages.dev/job/1gzr88fj1tp/) | Mental Health America of South Central… | Wichita, KS, United States | not published |
+| [Certified Peer Specialist (CPS)](https://midas-tools.pages.dev/job/159k8pndevz/) | Mental Health America of South Central… | Wichita, KS, United States | not published |
+| [Behavior Technician - BT - Full-Time ($500 Sign-on Bonus)](https://midas-tools.pages.dev/job/0tmiu8oft5h/) | ICBD | Fitchburg, MA, United States | $22.6 – $31 an hour |
+| [Caregiver](https://midas-tools.pages.dev/job/1u7zxog0md8/) | A First Name Basis | Iuka, MS, United States | $11 an hour |
+| [Caregiver Partime Dayshift](https://midas-tools.pages.dev/job/02uxfzzlepa/) | Frontline Resource Management Inc | Lafayette, CO, United States | not published |
+| [Port Royal Caregiver - Weekly Pay](https://midas-tools.pages.dev/job/16fho0sa6q9/) | Independent Home Health | Port Royal, PA, United States | not published |
+| [Case Manager](https://midas-tools.pages.dev/job/1xxuer63e8p/) | Signature Health Inc | Lakewood, OH, United States | not published |
+| [Caregiver FULL TIME](https://midas-tools.pages.dev/job/1995uje2k5k/) | Caring Senior Service | Gainesville, VA, United States | not published |
+| [ISO Support Service Worker/Caregiver](https://midas-tools.pages.dev/job/0xnqymkb8sb/) | Passavant Memorial Homes | Beaver County, PA, United States | $18 – $22.5 an hour |
+| [Full Time Live-In Caregiver (Special Needs Experience Preferred) – North Dallas…](https://midas-tools.pages.dev/job/0igjmmo35dy/) | Wellthy Care Network | United States | $200 – $250 a day |
+| [ISO Support Service Worker/Caregiver](https://midas-tools.pages.dev/job/1uqp1l6akjt/) | Passavant Memorial Homes | Westmoreland County, PA, United States | $18 – $22.5 an hour |
 
 ## About the numbers
 

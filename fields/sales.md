@@ -1,6 +1,6 @@
 # Sales: employers with jobs open 30 days or more
 
-United States, updated 2026-12-30 21:09 UTC. 19,635 of 31,124 open jobs at 8,062 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-31 18:16 UTC. 19,849 of 31,182 open jobs at 8,049 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/sales](https://midas-tools.pages.dev/hiring/sales/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-30 21:09 UTC. 19,635 of 31,124 open jobs at 8,062
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| DaBella | 273 | 197 | 9 days | 85 days |
-| Home Genius Exteriors | 252 | 157 | today | 139 days |
-| Immune Biopharma | 154 | 154 | 254 days | 256 days |
-| Luxury Bath Technologies | 209 | 140 | today | 217 days |
-| Snap! Mobile, Inc. | 135 | 133 | 15 days | over a year |
-| Bath Concepts Independent Dealers | 260 | 121 | today | 95 days |
-| Prism Biotech | 119 | 119 | 89 days | 90 days |
-| Renuity | 146 | 111 | 1 day | 132 days |
-| Marcus & Millichap Real Estate Investment Services, Inc. | 123 | 110 | 13 days | 152 days |
-| Crown Medical, Inc. | 96 | 96 | 40 days | 336 days |
+| DaBella | 276 | 195 | 1 day | 86 days |
+| Home Genius Exteriors | 252 | 157 | today | 140 days |
+| Immune Biopharma | 154 | 154 | 255 days | 257 days |
+| Luxury Bath Technologies | 209 | 140 | 1 day | 218 days |
+| Snap! Mobile, Inc. | 135 | 133 | 16 days | over a year |
+| Bath Concepts Independent Dealers | 265 | 122 | today | 96 days |
+| Prism Biotech | 119 | 119 | 90 days | 91 days |
+| Renuity | 145 | 112 | 2 days | 133 days |
+| Marcus & Millichap Real Estate Investment Services, Inc. | 123 | 110 | 14 days | 153 days |
+| Tapestry | 115 | 98 | 1 day | 277 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Customer Rental Sales Agent](https://midas-tools.pages.dev/job/1fh7txfjiy2/) | Budget Car and Truck Rental of Kansas C… | Olathe, KS, United States | $15 – $20 an hour |
-| [Field Canvasser - Urgently Hiring](https://midas-tools.pages.dev/job/0yo2ddh76x8/) | Renuity | Town 'N' Country, FL | $60k – $80k a year |
-| [Field Canvasser - Urgently Hiring](https://midas-tools.pages.dev/job/0f0aa9elaeo/) | Renuity | Orlando, FL | $60k – $80k a year |
-| [Account Executive](https://midas-tools.pages.dev/job/1h48m1g1shm/) | Weigel Broadcasting Co | South Bend, IN, United States | not published |
-| [Inside Sales Account Executive (Eastern or Central Time Zone)](https://midas-tools.pages.dev/job/084dsl0chil/) | Follett Software, LLC | Remote - USA | not published |
-| [Sales Manager in Training](https://midas-tools.pages.dev/job/0hpz8infa4c/) | Home Genius Exteriors | Nashville, TN, United States | $90k – $225k a year |
-| [Sales Manager in Training](https://midas-tools.pages.dev/job/1ifn6bd584i/) | Home Genius Exteriors | Hendersonville, TN, United States | $90k – $225k a year |
-| [IT Account Manager](https://midas-tools.pages.dev/job/0w1biv0j91x/) | SecurenetMD | Lewes, DE, United States | not published |
-| [Business Development Representative](https://midas-tools.pages.dev/job/1cuizn37k8k/) | AGAT Laboratories | Tempe, AZ, United States | not published |
-| [Outside Sales Representative](https://midas-tools.pages.dev/job/1jx08n408nl/) | Capital Business Systems | Scottsbluff, NE, United States | not published |
-| [Outside Sales Representative](https://midas-tools.pages.dev/job/1c1rnw02eij/) | Capital Business Systems | Laramie, WY, United States | not published |
-| [Enterprise Account Executive](https://midas-tools.pages.dev/job/0hfkr9x8vy2/) | OneTrust | Denver, Colorado | $112.5k – $168.8k a year |
-| [Sales Counselor](https://midas-tools.pages.dev/job/08vxo4qhf4c/) | Everstory Partners | Memphis, TN, United States | $60k – $80k a year |
-| [Sales Manager Wind Energy - USA](https://midas-tools.pages.dev/job/1ddorcuiwsc/) | Global Wind Service | Carrollton, Texas, United States | not published |
-| [Founding Sales Development Representative (SDR)](https://midas-tools.pages.dev/job/07t2bqdl846/) | Plasma Industries | Seattle | not published |
-| [BDC Automotive Sales Representative](https://midas-tools.pages.dev/job/1mnu59amctc/) | Honda West | Elyria, OH, United States | not published |
-| [Relationship Manager](https://midas-tools.pages.dev/job/18pfk4v013r/) | Agile Defense | Washington, D.C. | $80k – $90k a year |
-| [Entry-Level Business Development Associate (Remote)](https://midas-tools.pages.dev/job/10voks24mh1/) | Fisher Agencies | GA, United States | not published |
-| [Account Executive, Strategic Enterprise](https://midas-tools.pages.dev/job/0t6qrhweise/) | Daloopa, Inc. | Hybrid (New York, NY, US) | not published |
-| [Channel Account Manager (East Region)](https://midas-tools.pages.dev/job/1xfzlbydmlf/) | ArmorCode Inc. | Remote | not published |
+| [In-Home Sales Representative](https://midas-tools.pages.dev/job/0dore8ccmpd/) | Bath Concepts Independent Dealers | Evansville, IN, United States | $80k – $100k a year |
+| [VP, US Public Sector & Strategic Partnerships (Remote)](https://midas-tools.pages.dev/job/0aublvpjky3/) | Crystal Intelligence | New York, United States | not published |
+| [Senior Customer Success Manager](https://midas-tools.pages.dev/job/02panvw8y53/) | PublicInput | United States | not published |
+| [Enterprise Business Development Representative](https://midas-tools.pages.dev/job/0rtts31a8kt/) | Auror | Auror Denver Office | $70k – $80k a year |
+| [Account Executive II](https://midas-tools.pages.dev/job/0xcebxa8x5r/) | Flexport | San Francisco, California, United States | $67k – $162.8k a year |
+| [Entry Level Sales Specialist - Springfield, PA](https://midas-tools.pages.dev/job/0ztrxrc42gn/) | Renuity | Springfield, PA | $50k – $60k a year |
+| [Sales Operations Lead](https://midas-tools.pages.dev/job/05xg1qpd0oa/) | OnLogic | South Burlington, VT, United States | $95k – $110k a year |
+| [Vice President of Sales, Americas](https://midas-tools.pages.dev/job/1tisgg09m4b/) | OnLogic | South Burlington, VT, United States | $215k – $400k a year |
+| [Sales Center Manager](https://midas-tools.pages.dev/job/1l1xdo02gam/) | Baker Distributing | Boynton Beach, FL, United States | not published |
+| [Commissioning Specialist](https://midas-tools.pages.dev/job/03j69lchi84/) | Hays Electrical Services | Cedar Rapids, IA, United States | not published |
+| [Vice President, Enterprise Sales](https://midas-tools.pages.dev/job/1j9dt06f0pa/) | Hippocratic AI | Menlo Park, CA | not published |
+| [New Home Sales Consultant](https://midas-tools.pages.dev/job/075bmnfdq7c/) | LGI Homes | Montevallo, AL, United States | $155.3k – $460.9k a year |
+| [BDR Manager - Relocation to NYC available](https://midas-tools.pages.dev/job/1gzipki5kdq/) | DailyPay | NYC Headquarters | $100k – $140k a year |
+| [Outside Fuel Sales Representative - West Memphis, AR](https://midas-tools.pages.dev/job/1y2e9p96mtd/) | Great Lakes Petroleum | west Memphis, AR, United States | not published |
+| [Counter Sales - Electric Motor Sales](https://midas-tools.pages.dev/job/1q3ek1v823e/) | Dreisilker Electric Motors Inc | Carrollton, TX, United States | $18 – $24 an hour |
+| [Account Manager - Boston, MA](https://midas-tools.pages.dev/job/06fvfnfmdv4/) | Genesee Scientific Corporation | Boston, MA, United States | not published |
+| [Community Sales Manager](https://midas-tools.pages.dev/job/1q2bu15koyl/) | Century Communities, Inc. | Buckeye, AZ | not published |
+| [Revenue Operations Specialist](https://midas-tools.pages.dev/job/0m00y5xepry/) | Wireless Logic | United States | not published |
+| [Director, GTM Strategy and Operations](https://midas-tools.pages.dev/job/1x34npi0geo/) | Bolt Insight | Wilmington, United States | not published |
+| [Account Executive - Home Health](https://midas-tools.pages.dev/job/05awy6y59rz/) | Fira Health | Fort Worth | $60k – $100k a year |
 
 ## About the numbers
 

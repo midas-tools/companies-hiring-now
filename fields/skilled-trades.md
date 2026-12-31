@@ -1,6 +1,6 @@
 # Skilled trades: employers with jobs open 30 days or more
 
-United States, updated 2026-12-30 21:09 UTC. 18,661 of 29,949 open jobs at 6,348 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-31 18:16 UTC. 18,981 of 30,089 open jobs at 6,367 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/skilled-trades](https://midas-tools.pages.dev/hiring/skilled-trades/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-30 21:09 UTC. 18,661 of 29,949 open jobs at 6,348
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Isuzu Veterans Apprenticeship Program (IVAP) | 301 | 301 | 173 days | 177 days |
-| TruBlue Home Service Ally | 300 | 290 | 4 days | 351 days |
-| ARCO Companies | 252 | 225 | 1 day | 130 days |
-| CentiMark Corporation | 384 | 180 | 1 day | 320 days |
-| SpaceX | 267 | 169 | 1 day | 292 days |
-| Michels Corporation | 187 | 158 | today | over a year |
-| Trane Technologies | 205 | 154 | 1 day | 187 days |
-| Sila | 143 | 137 | 19 days | over a year |
-| Phillips Tank and Structure - Steel Valley Fabricators | 149 | 135 | 2 days | 324 days |
-| Loenbro | 186 | 131 | today | over a year |
+| Isuzu Veterans Apprenticeship Program (IVAP) | 301 | 301 | 174 days | 178 days |
+| TruBlue Home Service Ally | 299 | 289 | 5 days | 352 days |
+| ARCO Companies | 253 | 233 | 2 days | 131 days |
+| CentiMark Corporation | 384 | 186 | 2 days | 321 days |
+| SpaceX | 267 | 184 | 2 days | 293 days |
+| Trane Technologies | 213 | 163 | 1 day | 283 days |
+| Michels Corporation | 188 | 155 | today | over a year |
+| Sila | 142 | 136 | 20 days | over a year |
+| Loenbro | 187 | 135 | today | over a year |
+| Phillips Tank and Structure - Steel Valley Fabricators | 149 | 135 | 3 days | 325 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Lead Express Service Technician](https://midas-tools.pages.dev/job/1epwh8udb5l/) | Carvana | Dallas, Texas | not published |
-| [Experienced Automotive Technician](https://midas-tools.pages.dev/job/1m12kcs9mnv/) | Carvana | Dallas, TX | not published |
-| [Snow Heavy Equipment Operator - Seasonal](https://midas-tools.pages.dev/job/1ies9qjefxf/) | North Atlantic Snow Services, LLC | Manchester, NH, United States | $24 – $30 an hour |
-| [Manufacturing Maintenance Technician](https://midas-tools.pages.dev/job/0gdx1hmav44/) | Advanced Technology Services | United States- Olean, New York | not published |
-| [Welder](https://midas-tools.pages.dev/job/1k4uhivihsd/) | General Kinematics Corporation | Crystal Lake, IL, United States | $20 – $26 an hour |
-| [Maintenance technician 1](https://midas-tools.pages.dev/job/0oi68kfa13t/) | Advanced Technology Services | United States- Bluffton, Indiana | not published |
-| [Construction Management Intern – Summer 2027](https://midas-tools.pages.dev/job/1e6gjyy3b5m/) | Horizon Construction Group | Madison, WI, United States | not published |
-| [Construction Field Intern – Summer 2027](https://midas-tools.pages.dev/job/0gwzer9gmlv/) | Horizon Construction Group | Waukesha, WI, United States | not published |
-| [Power Generator Technician](https://midas-tools.pages.dev/job/1cdtk2xc632/) | GenServe | Plainview, NY, United States | not published |
-| [Maintenance Technician III](https://midas-tools.pages.dev/job/17gxefy6c3w/) | Hawthorne Residential Partners | Ascent Apartment Homes - 99 Ascension D… | not published |
-| [Maintenance Technician I](https://midas-tools.pages.dev/job/1dyvbzug7vi/) | Hawthorne Residential Partners | Ascent Apartment Homes - 99 Ascension D… | not published |
-| [Construction Assistant Project Manager](https://midas-tools.pages.dev/job/0gasx2q93f4/) | Roers Companies | Tampa, FL, United States | $75.4k – $92.1k a year |
-| [Low Voltage Technician](https://midas-tools.pages.dev/job/0eg4l7t3hft/) | EquipmentShare | Midland, TX (Advanced Solutions) | not published |
-| [Low Voltage Technician](https://midas-tools.pages.dev/job/0hpwuws5dva/) | EquipmentShare | O'Fallon, IL (Advanced Solutions) | not published |
-| [Automotive Technician](https://midas-tools.pages.dev/job/14g0rip2x06/) | AAMCO Transmissions and Total Car Care | Euless, TX, United States | not published |
-| [Service Technician (Alpine)](https://midas-tools.pages.dev/job/1ak3yg63duh/) | Prinoth LLC. | Grand Junction, CO, United States | $30 – $38 an hour |
-| [Technician, Maintenance](https://midas-tools.pages.dev/job/1ou6ew5fmmp/) | Fixx Energy | Smyrna, TN, United States | $30 – $43.33 an hour |
-| [Maintenance Technician](https://midas-tools.pages.dev/job/1frwnqi48w4/) | Griffis Residential | Austin, Texas, United States | not published |
-| [Service Operations Manager - Roofing & Exteriors](https://midas-tools.pages.dev/job/1qj45dkb6zr/) | D2B Groups | Warwick, PA, United States | not published |
-| [HVAC Service Technician](https://midas-tools.pages.dev/job/0i6tpsw88vm/) | Streamline Services Inc | Durham, NC, United States | $90k – $115k a year |
+| [1st Shift Maintenance Technician](https://midas-tools.pages.dev/job/1btjkv32kzy/) | Stevens Industries Inc | Effingham, IL, United States | $28 – $32 an hour |
+| [Maintenance Technician](https://midas-tools.pages.dev/job/0csiu61aisa/) | Property Management, Inc. | Lancaster, PA, United States | not published |
+| [Traveling Welder/Pipefitter - Vancouver, Washington - Per Diem](https://midas-tools.pages.dev/job/0kigvsoi878/) | JRT Mechanical | Vancouver, WA, United States | $30 – $45 an hour |
+| [Carpenter](https://midas-tools.pages.dev/job/0w674396khx/) | Norfolk Kitchen and Bath MA | Braintree, MA, United States | $24 – $35 an hour |
+| [Senior Construction Specialist](https://midas-tools.pages.dev/job/0b77c2bgw5v/) | Roofstock | Atlanta, Georgia, United States | $75k – $90k a year |
+| [Experienced Millwright](https://midas-tools.pages.dev/job/1gyuyixgarh/) | GSM Industrial, Inc | Annville, PA, United States | $27 – $42 an hour |
+| [Solar Field Service Technician](https://midas-tools.pages.dev/job/0m1u6sv4960/) | Freedom Solar Power | Austin, TX | not published |
+| [Low Voltage Installation Technician](https://midas-tools.pages.dev/job/1ar730aaiui/) | Amplify People | Santa Clarita, CA, United States | $40 – $55 an hour |
+| [Maintenance Technician](https://midas-tools.pages.dev/job/1gkfchpeyjm/) | Tailwind Group, Inc. | Columbus, OH, United States | $20.97 – $24.47 an hour |
+| [Construction Field Coordinator](https://midas-tools.pages.dev/job/1i0vt037eyf/) | KEITH | Fort Lauderdale, FL, United States | not published |
+| [Maintenance Technician](https://midas-tools.pages.dev/job/1s9c5n39wiu/) | Weaver Popcorn Manufacturing LLC | Van Buren, IN, United States | $34 an hour |
+| [Construction Senior Project Manager](https://midas-tools.pages.dev/job/1b0iswq74hm/) | Roers Companies | Columbus, OH, United States | $145.5k – $180.7k a year |
+| [Commercial Carpenter/Installer](https://midas-tools.pages.dev/job/04nkpil9ko8/) | APTURA Group | Indianapolis, IN, United States | not published |
+| [Service Technician - Integrated Security Systems](https://midas-tools.pages.dev/job/0c9ku8n3kzt/) | DH Pace | Austin TX | not published |
+| [MULTI-SITE MAINTENANCE SUPERVISOR](https://midas-tools.pages.dev/job/0hkaxy70rxi/) | Property Management, Inc. | Mercersburg, PA, United States | not published |
+| [Electrical Foreman - Get Volts](https://midas-tools.pages.dev/job/1hxrohg44jh/) | Get Volts LLC | Albuquerque, NM, United States | not published |
+| [Telecom Equipment Fiber-Optic Cable Installer and/or splicer](https://midas-tools.pages.dev/job/0tu1p2pcmtv/) | Clearwaters.IT | Joint Base Pearl Harbor-Hickam, HI, Uni… | $75k – $95k a year |
+| [Building Maintenance Technician](https://midas-tools.pages.dev/job/1anjvibk41r/) | Study Hotels | Philadelphia, PA, United States | not published |
+| [Solar Technician](https://midas-tools.pages.dev/job/114e7be1uil/) | Spark Power | El Campo, TX, United States | not published |
+| [Maintenance Technician - Night Shift](https://midas-tools.pages.dev/job/1il5gww6j91/) | U.S. Waffle Company | Liberty, SC, United States | not published |
 
 ## About the numbers
 

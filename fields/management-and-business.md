@@ -1,6 +1,6 @@
 # Management and business: employers with jobs open 30 days or more
 
-United States, updated 2026-12-30 21:09 UTC. 19,324 of 31,411 open jobs at 10,086 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-31 18:16 UTC. 19,885 of 31,645 open jobs at 10,093 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/management-and-business](https://midas-tools.pages.dev/hiring/management-and-business/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-30 21:09 UTC. 19,324 of 31,411 open jobs at 10,08
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| EōS Fitness | 1,030 | 1,023 | 12 days | over a year |
-| House Buyers of America | 244 | 244 | 133 days | over a year |
-| Crunch Fitness - CR Holdings | 244 | 197 | 1 day | 360 days |
-| SpaceX | 257 | 146 | 1 day | 215 days |
-| Abercrombie | 143 | 141 | 15 days | 240 days |
-| Anduril Industries | 192 | 133 | 1 day | over a year |
-| Carvana | 247 | 129 | today | over a year |
-| Veeva | 107 | 103 | 27 days | over a year |
-| Joy Memories | 95 | 95 | 106 days | 113 days |
-| WealthBridge Financial Group | 107 | 94 | 2 days | 302 days |
+| EōS Fitness | 1,030 | 1,023 | 13 days | over a year |
+| House Buyers of America | 244 | 244 | 134 days | over a year |
+| Crunch Fitness - CR Holdings | 244 | 199 | 2 days | 361 days |
+| SpaceX | 257 | 180 | 2 days | 216 days |
+| Abercrombie | 183 | 179 | 1 day | 241 days |
+| Anduril Industries | 192 | 138 | 2 days | over a year |
+| Carvana | 243 | 125 | today | over a year |
+| Tapestry | 146 | 108 | 1 day | 277 days |
+| Veeva | 107 | 103 | 28 days | over a year |
+| WealthBridge Financial Group | 107 | 94 | 3 days | 303 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Lolli & Pops Service Lead](https://midas-tools.pages.dev/job/11br9mfb7gq/) | Lolli & Pops - Hammond's Candies | Fairfax, VA | not published |
-| [Flooring Category Manager](https://midas-tools.pages.dev/job/1cnmz2zh6tl/) | Drexel Building Supply Inc | Campbellsport, WI, United States | not published |
-| [Seasonal Camp Treetown Director](https://midas-tools.pages.dev/job/1gzvoowiun3/) | Ann Arbor YMCA | Ann Arbor, MI, United States | not published |
-| [Drug Discovery Director](https://midas-tools.pages.dev/job/1vmlv28mcqc/) | Radiomedix, Inc. | Houston, TX, United States | not published |
-| [Framer (Cleburne, TX)](https://midas-tools.pages.dev/job/0sgwkv6g47a/) | Ulrich Lifestyle Structures | Cleburne, TX | $20 – $25 an hour |
-| [Director of Consulting](https://midas-tools.pages.dev/job/1k5wkrb2vyc/) | Prime Buchholz LLC | Portsmouth, NH, United States | $170k – $260k a year |
-| [General Manager](https://midas-tools.pages.dev/job/1oosip5ksl8/) | Fabio Viviani Hospitality Group | Lake Zurich, IL, United States | $90k – $100k a year |
-| [Senior Director, Company Operations](https://midas-tools.pages.dev/job/0ra3fsx0zl8/) | Elite Technology | US - Remote | $209k – $240k a year |
-| [General Manager](https://midas-tools.pages.dev/job/0qr5xy11rg2/) | 1-800-GOT-JUNK? | Chantilly, VA | $90k – $130k a year |
-| [COO (Chief Operating Officer)](https://midas-tools.pages.dev/job/04tk3325xsa/) | Move For Hunger | United States | not published |
-| [Automotive Service Manager](https://midas-tools.pages.dev/job/0z7r7ufctw4/) | AAMCO Transmissions and Total Car Care | Euless, TX, United States | not published |
-| [Plant Director](https://midas-tools.pages.dev/job/0bihym873ma/) | ePac Flexible Packaging | Louisville, CO | not published |
-| [Event Lead](https://midas-tools.pages.dev/job/1x9vz3j1arr/) | YMCA of Central Texas | Cedar Park, TX, United States | $20 – $23 an hour |
-| [Community Director](https://midas-tools.pages.dev/job/0lv4pxd6mir/) | Gallery Residential | Chester, VA, United States | not published |
-| [Real Estate Expansion Specialist](https://midas-tools.pages.dev/job/03jgcyabvzm/) | Saronic | Austin, TX | not published |
-| [Enterprise Systems Operations Manager](https://midas-tools.pages.dev/job/142jr7mlh5q/) | Bright Vision Technologies | Nampa, ID, United States | $115k – $165k a year |
-| [Production Reliability Lead](https://midas-tools.pages.dev/job/0oxhnyy1g4m/) | Bright Vision Technologies | Dallas, TX, United States | $115k – $165k a year |
-| [Utilities & Facilities Manager](https://midas-tools.pages.dev/job/1y99sf282b8/) | TCM | Prairie View, TX | not published |
-| [Commissary Supervisor](https://midas-tools.pages.dev/job/0840rq7900e/) | Challenge Unlimited Inc | Mascoutah, IL, United States | not published |
-| [Inkjet Technician](https://midas-tools.pages.dev/job/1uhq9b835l8/) | Dandy | USA - Provo UT | not published |
+| [Turboprop Service Manager](https://midas-tools.pages.dev/job/0a92ptu5s99/) | Westair | Boise, ID | not published |
+| [Team Lead - Tucson La Encantada](https://midas-tools.pages.dev/job/0z9cwdam8pf/) | Tecovas | Tucson, AZ | $19 – $21 an hour |
+| [Chief of Staff, Operations](https://midas-tools.pages.dev/job/0j5r2x55y03/) | Swish Dental | Austin, TX | not published |
+| [Epic Beaker Testing Lead](https://midas-tools.pages.dev/job/136s659g7jh/) | Chartis | Remote | not published |
+| [Principal Adsorption Process Specialist](https://midas-tools.pages.dev/job/1ikywny8vcv/) | Remora | Wixom, Michigan, United States | $159k – $200k a year |
+| [Dispensary Associate](https://midas-tools.pages.dev/job/063zbhq93us/) | Texas Original | Tyler, Texas | $20 an hour |
+| [Associate Director](https://midas-tools.pages.dev/job/06dci849wbl/) | HPI Real Estate Services & Investments | Dallas, TX, United States | not published |
+| [Director of Outreach](https://midas-tools.pages.dev/job/0scuhwpkfv6/) | Digital Harbor Foundation | Remote, MD, United States | $190k – $210k a year |
+| [3rd Shift Compounder Lead](https://midas-tools.pages.dev/job/1849wtnmdfi/) | IFS Industries Inc | Garland, TX, United States | not published |
+| [Regional Community Director - Affordable](https://midas-tools.pages.dev/job/14sdhrfkh06/) | Property Management, Inc. | Camp Hill, PA, United States | not published |
+| [Acquisition Manager, Journeyman](https://midas-tools.pages.dev/job/0zk1jfwdpio/) | Diaconia LLC | Warner Robins, GA, United States | $60k – $72k a year |
+| [Corporate Associate - DFW](https://midas-tools.pages.dev/job/1wdaf81l0gc/) | Scale LLP | United States | not published |
+| [Operations Manager](https://midas-tools.pages.dev/job/1l79tvo4kz2/) | HelloFresh | New York, NY, United States | $101k – $124k a year |
+| [Chief Operations Officer](https://midas-tools.pages.dev/job/0sp4bd75fzl/) | St Jude Neighborhood Health Centers | Orange, CA, United States | $173.2k – $245.7k a year |
+| [Senior Analyst, Pricing Operations](https://midas-tools.pages.dev/job/07i7uyo5gwy/) | Anduril Industries | Costa Mesa, California, United States | $117k – $154k a year |
+| [Area Supervisor](https://midas-tools.pages.dev/job/064sgf1ampv/) | Tangram, Inc. | Indianapolis, IN, United States | $50k – $55k a year |
+| [Property Manager](https://midas-tools.pages.dev/job/0ejih5mhjhf/) | CAF Management | Austin, TX, United States | not published |
+| [Digital Shelf Manager (Jade Leaf Matcha)](https://midas-tools.pages.dev/job/00aoo70jdf4/) | WM Partners' Portfolio Companies | United States | $100k – $128k a year |
+| [Engagement Lead & Governance Assessment Lead](https://midas-tools.pages.dev/job/1kg9jmfblvt/) | Aspenview Technology Partners | United States | not published |
+| [Go-To-Market Enablement Director](https://midas-tools.pages.dev/job/0lmp0cc2vlv/) | The Trade Desk | New York | $124.9k – $228.9k a year |
 
 ## About the numbers
 

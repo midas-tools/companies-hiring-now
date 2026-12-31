@@ -1,6 +1,6 @@
 # Production and quality: employers with jobs open 30 days or more
 
-United States, updated 2026-12-30 21:09 UTC. 7,282 of 12,064 open jobs at 3,628 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-31 18:16 UTC. 7,431 of 12,041 open jobs at 3,626 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/production-and-quality](https://midas-tools.pages.dev/hiring/production-and-quality/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-30 21:09 UTC. 7,282 of 12,064 open jobs at 3,628 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| ThirdChannel | 355 | 321 | 13 days | 43 days |
-| SpaceX | 178 | 127 | 1 day | 217 days |
-| Beacon Inspection | 119 | 117 | 23 days | 68 days |
-| Associated Services Inspections | 126 | 109 | 1 day | 292 days |
-| National Assemblers | 111 | 85 | 1 day | 85 days |
-| Anduril Industries | 110 | 74 | 7 days | over a year |
-| Home Chef | 69 | 62 | today | over a year |
-| Karman Space & Defense | 65 | 49 | 12 days | 51 days |
-| Seek Now | 134 | 41 | 6 days | 35 days |
-| Innovation At Work Inc | 41 | 41 | 44 days | 243 days |
+| ThirdChannel | 355 | 321 | 14 days | 44 days |
+| SpaceX | 178 | 131 | 2 days | 218 days |
+| Beacon Inspection | 119 | 117 | 24 days | 69 days |
+| Seek Now | 134 | 112 | 7 days | 36 days |
+| Associated Services Inspections | 126 | 109 | 2 days | 293 days |
+| National Assemblers | 113 | 83 | today | 86 days |
+| Anduril Industries | 110 | 76 | 8 days | over a year |
+| Home Chef | 67 | 60 | 1 day | over a year |
+| Karman Space & Defense | 65 | 49 | 13 days | 52 days |
+| Innovation At Work Inc | 41 | 41 | 45 days | 244 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Field Inspector 1099 Contractor](https://midas-tools.pages.dev/job/197isfb64s9/) | Seek Now | Saginaw, MI, United States | not published |
-| [Field Inspector 1099 Contractor](https://midas-tools.pages.dev/job/122i5a17f71/) | Seek Now | Delmarva Peninsula, DE, United States | not published |
-| [Mixing Room Operator](https://midas-tools.pages.dev/job/0l9ga3jezv2/) | Matrix Adhesives | Somerset, PA | $16 – $17.6 an hour |
-| [Quality Control Inspector](https://midas-tools.pages.dev/job/1huxyr114vn/) | Bergen Cable Technology, Inc. | Fairfield, NJ, United States | $22 – $26 an hour |
-| [Housekeeping Inspector - Hotel Legends](https://midas-tools.pages.dev/job/0nq6pkw2n0z/) | Hotel Legends - Watermark Biloxi | Biloxi, MS, United States | not published |
-| [Plant Operator](https://midas-tools.pages.dev/job/15gr4hm2roo/) | Daniels Health | Shakopee, MN | $22 an hour |
-| [Packaging Supervisor](https://midas-tools.pages.dev/job/1e38l1835ej/) | Cresco Labs | Uxbridge, MA | $60k – $62k a year |
-| [Advanced Machine Operator - Pouching Machine - 2nd shift - Middleton, WI](https://midas-tools.pages.dev/job/1d1n3urjvjn/) | ePac Flexible Packaging | Middleton, WI | not published |
-| [PRODUCTION ASSOCIATE](https://midas-tools.pages.dev/job/0o9ru3peplp/) | King Plastic Corporation | North Port, FL, United States | $17 an hour |
-| [Web Press Operator](https://midas-tools.pages.dev/job/0bmv8hekqie/) | Midstates Inc | Aberdeen, SD, United States | not published |
-| [Printing Press Operator](https://midas-tools.pages.dev/job/15li1aa93vb/) | Midstates Inc | Aberdeen, SD, United States | not published |
-| [3860 Capping Machine Operator Goldsboro (Day Shift)](https://midas-tools.pages.dev/job/1kpi252l4p8/) | Mt. Olive Pickle Company, INC. | Goldsboro, NC, United States | not published |
-| [Snow Plow Truck Operator - Seasonal](https://midas-tools.pages.dev/job/0z4fz7fd67b/) | North Atlantic Snow Services, LLC | Manchester, NH, United States | $24 – $30 an hour |
-| [Residential Energy Home Inspector - Panama City Beach, FL](https://midas-tools.pages.dev/job/0u7mdxym267/) | Path Light Pro | Panama City Beach, FL, United States | $45k – $48k a year |
-| [CNC Operator - 1st Shift](https://midas-tools.pages.dev/job/1h0lk6xdybs/) | Twin City Die Castings Company | Watertown, SD, United States | $17.25 – $20.5 an hour |
-| [Weld Mill Operator TRE- 2nd Shift](https://midas-tools.pages.dev/job/1kv7pdhf0a3/) | Plymouth Tube Company - Trent | East Troy, WI, United States | $25 – $31 an hour |
-| [Manufacturing Subject Matter Expert (SME)](https://midas-tools.pages.dev/job/15ogw14dj37/) | Spectrum Comm Inc | McLean, VA, United States | $60k – $80k a year |
-| [Owner Operator, 26' Box Truck Routes (Albany, NY)](https://midas-tools.pages.dev/job/108n2c0hcm8/) | Dropoff, Inc. | Albany, NY, United States | not published |
-| [Finishing Operator TRE - 1st Shift](https://midas-tools.pages.dev/job/0ehtbqsc2sq/) | Plymouth Tube Company - Trent | East Troy, WI, United States | $20.5 – $25 an hour |
-| [Packaging Agent - 2nd Shift](https://midas-tools.pages.dev/job/074ff5xhs92/) | Cresco Labs | Brookville, PA | not published |
+| [2nd Shift Production Supervisor](https://midas-tools.pages.dev/job/1xixsj18l28/) | IFS Industries Inc | Garland, TX, United States | not published |
+| [Field Roof Inspector - (Troy, AL)](https://midas-tools.pages.dev/job/0gn01h15aih/) | Hancock Claims Consultants Technicians | Troy, AL, United States | not published |
+| [Quality Inspector](https://midas-tools.pages.dev/job/0kf5zlqdiih/) | Greenpoint Technologies | Moses Lake, Washington, United States | $51k – $70k a year |
+| [Post-Production State Inspector](https://midas-tools.pages.dev/job/0zxmv5rmfti/) | Carvana | Concord, NC | not published |
+| [Septic Truck Operator](https://midas-tools.pages.dev/job/1h1ung3kaep/) | The Providence Groups | White House, TN, United States | $25 – $30 an hour |
+| [Panel Shop Fabricator](https://midas-tools.pages.dev/job/08zb8jodkdt/) | Combustion & Control Solutions | Olive Branch, MS, United States | not published |
+| [Contents Onsite Field Inspector](https://midas-tools.pages.dev/job/1joiomyepi8/) | Hancock Claims Consultants Technicians | Farmington Hills, MI, United States | not published |
+| [Recruiter, High Volume Manufacturing (Starlink)](https://midas-tools.pages.dev/job/0p0fras8kk3/) | SpaceX | Redmond, WA | $95k – $140k a year |
+| [FULL-TIME TAILOR/SEAMSTRESS](https://midas-tools.pages.dev/job/0ygc90i5xz2/) | Best Cleaners | North Haven, CT, United States | $18 – $24 an hour |
+| [Aerospace Source Inspector](https://midas-tools.pages.dev/job/1yknajm34fk/) | TRIGO ADR Americas | Jackson, MS, United States | $25 – $40 an hour |
+| [Aerospace Source Inspector](https://midas-tools.pages.dev/job/1cd7jb2f70m/) | TRIGO ADR Americas | West Memphis, AR, United States | $25 – $40 an hour |
+| [Craft Beer Packaging Technician/Canning Line Operator (Night Shift)](https://midas-tools.pages.dev/job/0vktfim6j6s/) | Iron Heart Canning Company LLC | Toledo, OH, United States | $20 – $21 an hour |
+| [Precision Machinist - Manual Lathe (Entry/Experienced)](https://midas-tools.pages.dev/job/0m5odwg7go8/) | Dreisilker Electric Motors Inc | Glen Ellyn, IL, United States | $24 – $32 an hour |
+| [Fabricator 1](https://midas-tools.pages.dev/job/0w3p8bsjrwe/) | RAM Fabrication | Hephzibah, GA, United States | not published |
+| [Quality Control Technician - Asphalt](https://midas-tools.pages.dev/job/0b8wn1qay6k/) | Branscome | Richmond, VA, United States | not published |
+| [Production Supervisor](https://midas-tools.pages.dev/job/0368gr3gcvm/) | Conner Industries Inc. | Chester, VA, United States | $23 – $30 an hour |
+| [Production Supervisor](https://midas-tools.pages.dev/job/09e67or3jyp/) | Weaver Popcorn Manufacturing LLC | Van Buren, IN, United States | not published |
+| [Machine Operator - 2nd & 3rd Shift](https://midas-tools.pages.dev/job/0kr1lqn83oa/) | Winona Foods | Green Bay, WI, United States | not published |
+| [Environmental Operator](https://midas-tools.pages.dev/job/0alhlhdftj7/) | Mentor Technical Group | Cidra, United States | not published |
+| [Manufacturing Planner](https://midas-tools.pages.dev/job/1wmex4pbr3p/) | Wow Bao | Forest City, NC, United States | not published |
 
 ## About the numbers
 

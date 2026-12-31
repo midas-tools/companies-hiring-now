@@ -1,6 +1,6 @@
 # Healthcare: employers with jobs open 30 days or more
 
-United States, updated 2026-12-30 21:09 UTC. 39,360 of 69,893 open jobs at 6,386 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-31 18:16 UTC. 40,894 of 71,383 open jobs at 6,390 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/healthcare](https://midas-tools.pages.dev/hiring/healthcare/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-30 21:09 UTC. 39,360 of 69,893 open jobs at 6,386
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| LifeStance | 1,412 | 700 | today | 272 days |
-| Commonwealth Medical Services | 661 | 549 | today | 361 days |
-| Upstream Rehabilitation | 1,100 | 541 | today | over a year |
-| Houston Methodist | 903 | 534 | today | 358 days |
-| Moffitt | 510 | 381 | 2 days | 190 days |
-| BlueSky Telepsych | 409 | 354 | 4 days | over a year |
-| FeldCare Connects | 509 | 339 | today | 153 days |
-| Banner Health | 920 | 323 | today | 211 days |
-| Lyra Health | 324 | 298 | 8 days | over a year |
-| Sea Mar | 319 | 286 | today | 358 days |
+| LifeStance | 1,415 | 811 | today | 273 days |
+| Commonwealth Medical Services | 664 | 550 | today | 362 days |
+| Houston Methodist | 903 | 548 | 1 day | 359 days |
+| Upstream Rehabilitation | 1,112 | 528 | today | over a year |
+| DOCS Health | 465 | 447 | 2 days | 299 days |
+| Team Member Services | 916 | 421 | today | 352 days |
+| Moffitt | 512 | 368 | 1 day | 191 days |
+| BlueSky Telepsych | 409 | 354 | 5 days | over a year |
+| FeldCare Connects | 510 | 344 | today | 154 days |
+| SLP Operations, LLC | 410 | 338 | today | 176 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Pediatric Speech Language Pathologist](https://midas-tools.pages.dev/job/1ax5qohlzha/) | Family of Kidz | Columbia, NY | $90 – $94 an hour |
-| [Principal, Health Systems](https://midas-tools.pages.dev/job/1vdm4g4da8w/) | Tennr | Remote | $400k – $500k a year |
-| [Nurse Practitioner - PRN (1099)](https://midas-tools.pages.dev/job/12tlr24lgi5/) | Health & Safety Council | Sulphur, LA, United States | not published |
-| [Physician Assistant - PRN (1099)](https://midas-tools.pages.dev/job/08xjy2mmbd6/) | Health & Safety Council | Sulphur, LA, United States | not published |
-| [Pediatric Speech Language Pathologist](https://midas-tools.pages.dev/job/1pxzu6w3jgi/) | Family of Kidz | Schoharie, NY | $90 – $94 an hour |
-| [Clinical Research Associate](https://midas-tools.pages.dev/job/0edr6ru98f8/) | Translational Research in Oncology | San Francisco, CA, United States | $120k – $150k a year |
-| [Physical Therapist Clinic Director - Panorama PT](https://midas-tools.pages.dev/job/09ymgu3m1pn/) | Integrity Rehab Group | South Lakewood, CO | $85k – $105k a year |
-| [Physical Therapist Clinic Director - Panorama PT](https://midas-tools.pages.dev/job/0t80ye0d2gs/) | Upstream Rehabilitation | South Lakewood, CO | $85k – $105k a year |
-| [Admissions Nurse](https://midas-tools.pages.dev/job/0iwjwnq5hkw/) | Christian Care | Muskegon, MI, United States | not published |
-| [RN Charge Nurse - Every other weekend - Cura of Sandstone](https://midas-tools.pages.dev/job/1a82znui5fi/) | Cura Health | Sandstone, MN, United States | not published |
-| [Part Time Outpatient Therapist](https://midas-tools.pages.dev/job/16a1nuuh7jj/) | Child Guidance Center | Jacksonville, FL, United States | $21 – $32 an hour |
-| [Outpatient Therapist](https://midas-tools.pages.dev/job/1u9f0ymjwg1/) | Child Guidance Center | Jacksonville, FL, United States | $38.6k – $39.6k a year |
-| [Certified Personal Trainer and/or Certified Health Coach](https://midas-tools.pages.dev/job/0j08zt4bpuf/) | ACAC Richmond | Glen Allen, VA, United States | not published |
-| [Clinic Advanced Practice Provider (APP) Tucson](https://midas-tools.pages.dev/job/0i782u6iwed/) | Arizona Liver Health | Tucson, AZ | $110k – $150k a year |
-| [Physical Therapis - Ozark Orthopaedics](https://midas-tools.pages.dev/job/035s6ncbx3d/) | Integrity Rehab Group | Siloam Springs, AR | $75k – $90k a year |
-| [Physical Therapis - Ozark Orthopaedics](https://midas-tools.pages.dev/job/1otd4cajsk4/) | Upstream Rehabilitation | Siloam Springs, AR | $75k – $90k a year |
-| [Physical Therapist (PT) - Home Health - PRN](https://midas-tools.pages.dev/job/1xzlbvl53wo/) | VitalCaring Group | Gulfport, Mississippi, United States | not published |
-| [Wound Care Nurse – Regional Liaison](https://midas-tools.pages.dev/job/0x2gz403usk/) | Skilled Wound Care | Sacramento, CA | $75k – $90k a year |
-| [Nurse LPN](https://midas-tools.pages.dev/job/00z18wvkkaw/) | Community Medical Services | Everett, WA, United States | not published |
-| [X-Ray Technologist](https://midas-tools.pages.dev/job/1879sysdir3/) | Piedmont HealthCare PA | Statesville, NC, United States | not published |
+| [Part-Time Mobile Dentist](https://midas-tools.pages.dev/job/026am6oj2uk/) | The MedServ Group | Stamford, CT, United States | not published |
+| [Occupational Therapist (OT)](https://midas-tools.pages.dev/job/0zhbf9eipx4/) | Fira Health | Galveston | not published |
+| [Overnight Nurse](https://midas-tools.pages.dev/job/007782441kc/) | Aspire Health and Community Services | Quincy, MA | $31.25 – $48.32 an hour |
+| [Nurse Practitioner](https://midas-tools.pages.dev/job/0c6edegfg48/) | Comprehensive Rehab Consultants | Boise, ID, United States | not published |
+| [Crisis Mental Health Worker](https://midas-tools.pages.dev/job/0n80v6pm8yc/) | Aspire Health and Community Services | Quincy, MA | $22.4 – $25.25 an hour |
+| [Tailor - Seamstress PT/FT](https://midas-tools.pages.dev/job/0dp5ce731gw/) | Best Cleaners | Glastonbury, CT, United States | $18 – $24 an hour |
+| [Medical Translators - Greek - US-based ONLY](https://midas-tools.pages.dev/job/03lc2ngczj8/) | Lilt Production | USA (Remote) | not published |
+| [Physician - Primary Care](https://midas-tools.pages.dev/job/1kh2jo70anl/) | Jordan Valley Health | Springfield, MO, United States | not published |
+| [Epic Clinical Engagement Lead](https://midas-tools.pages.dev/job/1cst444drae/) | Chartis | Remote | $110 – $115 an hour |
+| [Nurse Practitioner or Physician Assistant](https://midas-tools.pages.dev/job/12ik8q71dyv/) | Optimal Care | Muskegon, MI | not published |
+| [Fulltime Physician Assistant- 5 days/week](https://midas-tools.pages.dev/job/1n1xqutallb/) | Comprehensive Rehab Consultants | Richmond, VA, United States | not published |
+| [Licensed Behavioral Health Professional - Fort Supply](https://midas-tools.pages.dev/job/18o0ase9e8r/) | Oklahoma Department of Mental Health an… | Fort Supply, OK, United States | $66k – $71k a year |
+| [Cardiology Nurse Practitioner or Physician Assistant](https://midas-tools.pages.dev/job/17maww0kd49/) | Cardiovascular Associates of America | Ocala, FL, United States | not published |
+| [Speech-Language Pathologist (SLP)](https://midas-tools.pages.dev/job/1ut90yq430o/) | Career Links | Houston, TX, United States | not published |
+| [Speech-Language Pathologist (SLP)](https://midas-tools.pages.dev/job/1lxw1vw807a/) | Career Links | Selah, WA, United States | $55 – $70 an hour |
+| [CNA](https://midas-tools.pages.dev/job/0rsyp5c24rw/) | Bridgemark Employee Services LLC | Newton, IL, United States | $19 – $30 an hour |
+| [Assistant Professor of Occupational Therapy](https://midas-tools.pages.dev/job/09lqnuu52et/) | Elizabethtown College | Elizabethtown, PA, United States | not published |
+| [Physical Therapist (PT)](https://midas-tools.pages.dev/job/1e85722ezj5/) | Fira Health | Waco | not published |
+| [Patient Coordinator I](https://midas-tools.pages.dev/job/12twzno90os/) | MedStar Radiology Network - Washington,… | Bethesda, MD, United States | not published |
+| [Physician, Family Medicine - Logansport & Peru Clinics](https://midas-tools.pages.dev/job/078f7igivti/) | Indiana Health Centers, Inc. | Logansport, IN, United States | not published |
 
 ## About the numbers
 

@@ -1,6 +1,6 @@
 # Fitness and beauty: employers with jobs open 30 days or more
 
-United States, updated 2026-12-30 21:09 UTC. 3,655 of 5,302 open jobs at 1,266 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-31 18:16 UTC. 3,752 of 5,359 open jobs at 1,273 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/fitness-and-beauty](https://midas-tools.pages.dev/hiring/fitness-and-beauty/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-30 21:09 UTC. 3,655 of 5,302 open jobs at 1,266 e
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| EōS Fitness | 982 | 870 | 6 days | over a year |
-| Crunch Fitness - CR Holdings | 214 | 168 | 12 days | 358 days |
-| Leland | 99 | 99 | 165 days | 288 days |
-| Super Soccer Stars | 95 | 91 | today | 356 days |
-| Impact Kids | 64 | 61 | 27 days | 65 days |
-| Solidcore | 71 | 60 | 7 days | over a year |
-| Madison Reed | 78 | 57 | 1 day | 315 days |
-| Weight Watchers | 62 | 56 | 14 days | over a year |
-| Resident Salon Services | 56 | 50 | 1 day | 251 days |
-| Sofive | 43 | 41 | 3 days | 231 days |
+| EōS Fitness | 982 | 889 | 7 days | over a year |
+| Crunch Fitness - CR Holdings | 214 | 172 | 13 days | 359 days |
+| Leland | 99 | 99 | 166 days | 289 days |
+| Super Soccer Stars | 95 | 91 | 1 day | 357 days |
+| Impact Kids | 64 | 61 | 28 days | 66 days |
+| Solidcore | 71 | 60 | 8 days | over a year |
+| Madison Reed | 76 | 59 | 2 days | 316 days |
+| Weight Watchers | 63 | 57 | today | over a year |
+| Resident Salon Services | 56 | 50 | 2 days | 252 days |
+| Sofive | 43 | 41 | 4 days | 232 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Job Coach - Local Day Care](https://midas-tools.pages.dev/job/0g0xrix4iqu/) | Dutton Farm Inc. | Rochester, MI, United States | not published |
-| [Athletic Trainer](https://midas-tools.pages.dev/job/1xrnoe85jmu/) | Venesco, LLC | Newport News, VA, United States | not published |
-| [Massage Therapist- Full Time- Nouveau Day Spa-Kennewick, WA](https://midas-tools.pages.dev/job/1fnno5740dj/) | Advanced MedAesthetic Partners, Inc. | Kennewick, WA | not published |
-| [Lifeguard 1 and 2](https://midas-tools.pages.dev/job/18688fz27ob/) | Bend Park and Recreation | Bend, OR, United States | $19.53 – $24.09 an hour |
-| [Wellness Specialist II (Resource Center Environment, Monday - Friday, 8:30 am -…](https://midas-tools.pages.dev/job/0zruip5eddc/) | Mental Health Connecticut Inc | Waterbury, CT, United States | not published |
-| [Beautician - PRN (Ephrata Manor)](https://midas-tools.pages.dev/job/10fbfxo66ld/) | United Church of Christ Homes | Ephrata, Pennsylvania, United States | not published |
-| [Athletic Trainer Utah Valley University](https://midas-tools.pages.dev/job/0zqalvjlqal/) | Rehabilitation Services - Canyons | Intermountain Health Utah Valley Hospit… | $29.43 – $45.39 an hour |
-| [Athletically Minded Sales Representative](https://midas-tools.pages.dev/job/0zbflb3j4rq/) | DaBella | Dallas, TX | $70k – $100k a year |
-| [Athletically Minded Sales Representative](https://midas-tools.pages.dev/job/07gygzrlvmu/) | DaBella | OK-TUL | $70k – $100k a year |
-| [Director of Athletics Marketing](https://midas-tools.pages.dev/job/10ljc2zg98a/) | Ball State University | Ball State University | $43k – $46.4k a year |
-| [Coordinator of Intramurals, Club Sports and Recreation](https://midas-tools.pages.dev/job/1a47ah0mgr1/) | Northwest Missouri State University | Northwest Missouri State University Mar… | not published |
-| [Lifeguard (Part Time/Summer Seasonal)](https://midas-tools.pages.dev/job/08h0kpefcro/) | Glen Ellyn Park District | Glen Ellyn, Illinois, United States | not published |
-| [Esthetician - Hanover](https://midas-tools.pages.dev/job/0y8mv6ji3ww/) | Nurse Practitioner On Call LLC | Hanover, Maryland, United States | $18 – $22 an hour |
-| [Sports Post Production Coordinator](https://midas-tools.pages.dev/job/13aih5v7h5u/) | Linda Werner & Associates | United States | not published |
-| [Wellness Coach](https://midas-tools.pages.dev/job/1r4bd22jvi2/) | YMCA of Northwest North Carolina | Mocksville, NC, United States | not published |
-| [Math Instructional Coach](https://midas-tools.pages.dev/job/1bu41j8l8j8/) | Innovamat | Dallas, United States | $80k – $90k a year |
-| [Full-time or Part-time Cosmetology Educator](https://midas-tools.pages.dev/job/1ps6k5h5r1q/) | Ladies & Gentlemen Salon and Spa | Mentor, OH, United States | not published |
-| [Licensed Esthetician or Cosmetologist](https://midas-tools.pages.dev/job/12q4b5yanpk/) | European Wax Center | Panama City Beach, FL, United States | $20 – $35 an hour |
-| [Sports Post Coordinator III (6401)](https://midas-tools.pages.dev/job/0pn7hv1d8dp/) | itD Tech | San Jose | not published |
-| [Program Staff - Racquet Sports](https://midas-tools.pages.dev/job/0wnov5fhwu8/) | Central Lincoln County YMCA | Damariscotta, ME, United States | not published |
+| [Junior High Head Coach](https://midas-tools.pages.dev/job/1oh4madhe8j/) | Valley Christian Schools | Tempe, AZ, United States | not published |
+| [Junior High Assistant Coach](https://midas-tools.pages.dev/job/0ezl6ou1aby/) | Valley Christian Schools | Tempe, AZ, United States | not published |
+| [Personal Trainer - Spanish](https://midas-tools.pages.dev/job/0ts1r46agfp/) | PureGym US | Bronx, NY, United States | not published |
+| [Personal Trainer](https://midas-tools.pages.dev/job/13molkcl2vf/) | PureGym US | Harlem, NY, United States | not published |
+| [Recovery Coach - Wisconsin (Future Hire)](https://midas-tools.pages.dev/job/0vb3xklhc91/) | Holon Health | Milwaukee, WI, United States | $23 an hour |
+| [ONA Job Coach - 2025957](https://midas-tools.pages.dev/job/1hao46k0bsb/) | Wr | Rochester, NY | $26 – $27.4 an hour |
+| [Aesthetic & Regenerative Medicine Provider](https://midas-tools.pages.dev/job/0mg1e5ra4rd/) | Cosmetic Skin & Laser Center RegenCen | Palmetto, FL, United States | $110k – $140k a year |
+| [Recovery Coach - New Jersey (Future Hire)](https://midas-tools.pages.dev/job/14e7ybdl653/) | Holon Health | Newark, NJ, United States | $23 an hour |
+| [Fitness Professional - Flexologist](https://midas-tools.pages.dev/job/0ai8qdzadx2/) | Core Ventures | South Windsor, CT, United States | not published |
+| [Job Coach](https://midas-tools.pages.dev/job/0pumfgea9a1/) | Chrysalis | Midvale, UT, United States | $16.25 – $19.5 an hour |
+| [Personal Trainer](https://midas-tools.pages.dev/job/16kr3sf5im3/) | EōS Fitness | Spring, TX: Louetta Rd./Stuebner | $10 – $30 an hour |
+| [Personal Trainer](https://midas-tools.pages.dev/job/1asoe160zbx/) | EōS Fitness | Atascocita, TX: W Lake Houston Pkwy/Wil… | $10 – $30 an hour |
+| [LIFEGUARD](https://midas-tools.pages.dev/job/18z5wsr81b5/) | Carilion Clinic | Roanoke, Virginia | not published |
+| [Jefferson- CCMC Chair Position](https://midas-tools.pages.dev/job/0ghqtxdbtxc/) | JR - Jefferson Radiology, P.C. | Hartford, CT | not published |
+| [Recreation Attendant](https://midas-tools.pages.dev/job/1kbq9x8ijyx/) | City of High Point | High Point, NC | not published |
+| [Recreation Attendant - Center for Active Adults](https://midas-tools.pages.dev/job/04n8tusc3af/) | City of High Point | High Point, NC | not published |
+| [Lifeguard](https://midas-tools.pages.dev/job/16kvy04ammx/) | Town of Danville | Danville, Indiana, United States | not published |
+| [Recreation Program Assistant](https://midas-tools.pages.dev/job/1saj7xn8688/) | Mt. Lebanon, PA | Pittsburgh, Pennsylvania, United States | not published |
+| [Licensed Esthetician & Laser Technician](https://midas-tools.pages.dev/job/1mr40ik0zd3/) | DHVAJ | Houston, Texas, United States | $18 – $19 an hour |
+| [Arkansas Tourism & Recreation I Agentic Designer](https://midas-tools.pages.dev/job/1kxobgpb2n3/) | Arch Ford | Plumerville, Arkansas, United States | not published |
 
 ## About the numbers
 

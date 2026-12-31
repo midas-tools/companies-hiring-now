@@ -1,6 +1,6 @@
 # Marketing and media: employers with jobs open 30 days or more
 
-United States, updated 2026-12-30 21:09 UTC. 8,568 of 13,614 open jobs at 5,025 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-31 18:16 UTC. 8,799 of 13,717 open jobs at 5,032 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/marketing-and-media](https://midas-tools.pages.dev/hiring/marketing-and-media/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-30 21:09 UTC. 8,568 of 13,614 open jobs at 5,025 
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Best Version Media | 592 | 540 | today | 139 days |
-| Abercrombie | 213 | 200 | 12 days | 240 days |
-| NoGigiddy | 148 | 148 | 73 days | 225 days |
-| Beauty Barrage | 171 | 129 | 22 days | 300 days |
-| Hearst | 163 | 123 | today | 65 days |
-| TEGNA Inc. | 138 | 106 | 1 day | over a year |
-| House Buyers of America | 103 | 103 | 168 days | 168 days |
-| Veeva | 69 | 65 | 8 days | over a year |
-| CXG | 60 | 58 | 6 days | 305 days |
-| The New York Times | 58 | 40 | 8 days | 364 days |
+| Best Version Media | 600 | 539 | today | 140 days |
+| Abercrombie | 273 | 259 | 13 days | 241 days |
+| NoGigiddy | 148 | 148 | 74 days | 226 days |
+| Beauty Barrage | 170 | 147 | 23 days | 301 days |
+| Hearst | 164 | 124 | today | 66 days |
+| TEGNA Inc. | 139 | 108 | today | over a year |
+| House Buyers of America | 103 | 103 | 169 days | 169 days |
+| Veeva | 69 | 65 | 9 days | over a year |
+| CXG | 60 | 58 | 7 days | 306 days |
+| The New York Times | 58 | 41 | 9 days | 365 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Paid Search Strategist Freelancer](https://midas-tools.pages.dev/job/0uo12p85ow8/) | Optidge Inc | Houston, TX, United States | not published |
-| [Digital Marketer](https://midas-tools.pages.dev/job/0weyovl66ue/) | Sierra | San Francisco, CA | $130k – $170k a year |
-| [Social Media Manager](https://midas-tools.pages.dev/job/05z3no7iq6l/) | REE Medical | United States | $80k – $95k a year |
-| [Marketing Director](https://midas-tools.pages.dev/job/053cwlyinb6/) | Bath Planet | Arlington, TX, United States | $80k – $120k a year |
-| [Marketing Director](https://midas-tools.pages.dev/job/1mmktb9ey9a/) | Bath Planet | Fort Worth, TX, United States | $80k – $120k a year |
-| [Sales Leadership & Development (Remote) - Fast Career Growth](https://midas-tools.pages.dev/job/1ivs9bu4njy/) | Fisher Agencies | Boston, MA, United States | not published |
-| [Technical Manual Writer: Industrial Automation / Equipment Manual](https://midas-tools.pages.dev/job/1gyu2qbgg1o/) | Compose.ly | United States | not published |
-| [AEO & SEO Strategist (Remote US)](https://midas-tools.pages.dev/job/0u5xvbc7ljv/) | Directive | Remote - United States | $75k – $95k a year |
-| [GEO & SEO Strategist (Remote US)](https://midas-tools.pages.dev/job/1k536qjaew9/) | Directive | Remote - United States | $75k – $95k a year |
-| [Digital Communications Associate](https://midas-tools.pages.dev/job/0ktkt3b2xrj/) | McGovern | Remote | $83k – $93k a year |
-| [Producer, Creative Production](https://midas-tools.pages.dev/job/1ywn8if7u6h/) | Bandit Running | Brooklyn, NY, United States | $100k – $110k a year |
-| [Staff Writer, Culture & Lifestyle](https://midas-tools.pages.dev/job/1j6sjqi3bos/) | Forbes | United States | $90k – $100k a year |
-| [Senior Writer, Entertainment](https://midas-tools.pages.dev/job/1yjomfv4kmq/) | Forbes | United States | $120k – $135k a year |
-| [Specialist, Partnerships & Creators Operations](https://midas-tools.pages.dev/job/1j2r2itbqf3/) | moomoo | Jersey City, NJ, United States | $78k – $95k a year |
-| [Head of Strategic Marketing](https://midas-tools.pages.dev/job/1ru6h1y4xmd/) | Girl Scouts of Northern New Jersey | Riverdale, NJ, United States | $95k – $100k a year |
-| [Senior Commercial Lines Producer](https://midas-tools.pages.dev/job/156j071j4bf/) | Agiholdings | Hunt Valley HK HQ | not published |
-| [Executive Director, Communications](https://midas-tools.pages.dev/job/1775bbh8xis/) | Paratek Pharmaceuticals | King Of Prussia, Pennsylvania, United S… | not published |
-| [Influencer Strategist](https://midas-tools.pages.dev/job/0zs4txr8vn9/) | SoFi | New York, New York | not published |
-| [AtomEngine Enablement Content Creator](https://midas-tools.pages.dev/job/14tcepn6j2d/) | Onebrief | United States Remote | $125k – $150k a year |
-| [Commercial Lines Producer](https://midas-tools.pages.dev/job/1ycjbaoh5ch/) | Agiholdings | Hunt Valley HK HQ | not published |
+| [Digital Advertising Analyst](https://midas-tools.pages.dev/job/0zy7iiw2prq/) | Search Influence | New Orleans, LA, United States | not published |
+| [Account Coordinator, Paid Search](https://midas-tools.pages.dev/job/12u1i1x84kp/) | DEPT® | US - Remote | $47k – $60k a year |
+| [Summer 2027 Sony Music Nashville Media Internship, Nashville, TN - Onsite](https://midas-tools.pages.dev/job/05jci61l8lc/) | Sony Music Entertainment Internship Pro… | United States, Tennessee, Nashville | not published |
+| [Summer 2027 Sony Music Nashville Media Internship, Nashville, TN - Onsite](https://midas-tools.pages.dev/job/0xiimp2geh6/) | Sony Music | United States, Tennessee, Nashville | not published |
+| [PR Assistant Account Executive](https://midas-tools.pages.dev/job/09fse5kfdgx/) | Matter | Boston, MA, MA, United States | $50k – $55k a year |
+| [Summer 2027 Sony Music Nashville Marketing & Digital Internship, Nashville, TN…](https://midas-tools.pages.dev/job/15jzgf48w1u/) | Sony Music Entertainment Internship Pro… | United States, Tennessee, Nashville | not published |
+| [Director of Marketing](https://midas-tools.pages.dev/job/0q1q26ih9qt/) | Garland Industries, Inc. | Cleveland, OH, United States | not published |
+| [Summer 2027 Sony Music Nashville Marketing & Digital Internship, Nashville, TN…](https://midas-tools.pages.dev/job/142k4wyh62c/) | Sony Music | United States, Tennessee, Nashville | not published |
+| [Performance Marketing Manager](https://midas-tools.pages.dev/job/17hs0q9lbds/) | Keyfactor, Inc. | United States or Canada (Remote) | not published |
+| [Advertising Art Director](https://midas-tools.pages.dev/job/1eo7nq4etuk/) | Lactalis US Yogurt, Inc. | Maple Grove, MN, United States | $90k – $105k a year |
+| [Senior Manager, Media Strategy](https://midas-tools.pages.dev/job/1rvvipr8okp/) | Highwire | Colorado, United States | $90k – $110k a year |
+| [Director of Paid Media](https://midas-tools.pages.dev/job/12mu6nabfu7/) | Gatorworks | Baton Rouge, LA, United States | not published |
+| [Senior Manager, Media Strategy](https://midas-tools.pages.dev/job/1mnj19nexyo/) | Highwire | California, United States | $90k – $125k a year |
+| [Brand and Marketing Manager](https://midas-tools.pages.dev/job/0f0bx7u705l/) | PPMW | Washington D.C. Metro Area | $80k – $90k a year |
+| [Director of Programmatic Media](https://midas-tools.pages.dev/job/0y0lqhyifco/) | Gatorworks | Baton Rouge, LA, United States | not published |
+| [Proposal Writer](https://midas-tools.pages.dev/job/1g4505h4lsl/) | Garland Industries, Inc. | Cleveland, OH, United States | not published |
+| [Associate Producer, Experiential](https://midas-tools.pages.dev/job/1scf772ma24/) | Vector Media | New York, NY, United States | $65k – $75k a year |
+| [Organic Growth & Search Director](https://midas-tools.pages.dev/job/1ark5be0sh4/) | Daloopa, Inc. | Remote (San Francisco, CA, US) | $230k – $250k a year |
+| [Account Supervisor - Public Relations](https://midas-tools.pages.dev/job/1y679hndyi2/) | TruePoint Communications | Dallas, TX, United States | not published |
+| [Demand Generation Marketing Manager](https://midas-tools.pages.dev/job/1d1i7yz0pqj/) | East Daley Analytics | Greenwood Village, CO, United States | $90k – $130k a year |
 
 ## About the numbers
 

@@ -1,6 +1,6 @@
 # Food, hotels and cleaning: employers with jobs open 30 days or more
 
-United States, updated 2026-12-30 21:09 UTC. 13,767 of 23,105 open jobs at 4,116 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2026-12-31 18:16 UTC. 14,402 of 23,799 open jobs at 4,142 employers have been open for 30 days or more. [All fields](../README.md)
 
 **By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/food-hotels-and-cleaning](https://midas-tools.pages.dev/hiring/food-hotels-and-cleaning/)**
 
@@ -8,41 +8,41 @@ United States, updated 2026-12-30 21:09 UTC. 13,767 of 23,105 open jobs at 4,116
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Top Shelf Trivia | 527 | 502 | today | 354 days |
-| Peet's | 344 | 340 | 2 days | 212 days |
-| DoorDash High Volume | 230 | 220 | 12 days | over a year |
-| SBM Management | 460 | 201 | today | 243 days |
-| Nexodus Clean | 270 | 192 | 10 days | 128 days |
-| Solidcore | 191 | 186 | 18 days | over a year |
-| Burtons Grill & Bar Red Heat American Tavern | 186 | 165 | today | 100 days |
-| Arcis | 159 | 138 | 3 days | 357 days |
-| Weis | 201 | 126 | 2 days | 305 days |
-| Cousins Subs Inc | 129 | 126 | 7 days | 345 days |
+| Top Shelf Trivia | 527 | 502 | 1 day | 355 days |
+| Peet's | 344 | 341 | 3 days | 213 days |
+| SBM Management | 524 | 254 | 1 day | 361 days |
+| DoorDash High Volume | 230 | 220 | 13 days | over a year |
+| Nexodus Clean | 270 | 192 | 11 days | 129 days |
+| Solidcore | 191 | 186 | 19 days | over a year |
+| Rubio’s Coastal Grill | 205 | 183 | 8 days | 170 days |
+| Burtons Grill & Bar Red Heat American Tavern | 184 | 162 | today | 101 days |
+| Taco Bell | 360 | 160 | today | 71 days |
+| Brookshire's | 175 | 144 | 1 day | 308 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Line 3-4 Cook](https://midas-tools.pages.dev/job/0p5fr1mfrxr/) | Rubio’s Coastal Grill | Ramona, CA, United States | $20 – $20.5 an hour |
-| [Pastry Cook](https://midas-tools.pages.dev/job/1952h9xaze7/) | Fabio Viviani Hospitality Group | Cincinnati, OH, United States | $15 – $17 an hour |
-| [Housekeeping Aide](https://midas-tools.pages.dev/job/0ucdh13hhsa/) | The Wealshire, LLC | Burnsville, MN, United States | not published |
-| [Customer Service / Front Desk SR](https://midas-tools.pages.dev/job/0lrmkxu2jhc/) | TruFit Athletic Clubs | Midland, TX, United States | not published |
-| [General Cleaner (FULL TIME, $25.90/Hr)](https://midas-tools.pages.dev/job/0za4ckgcdwc/) | MFM Industries | Kittery, ME, United States | not published |
-| [Housekeeping Aide](https://midas-tools.pages.dev/job/1o9uxr6iuu2/) | The Wealshire, LLC | Minneapolis, MN, United States | not published |
-| [Barista (Part-Time)](https://midas-tools.pages.dev/job/0lusk1d88ee/) | Top Pot Doughnuts & Coffee | Bothell, WA, United States | $18 an hour |
-| [Dishwasher-Delray Beach](https://midas-tools.pages.dev/job/11xh4p0bgpx/) | Barcelona Wine Bar | Delray Beach, FL, United States | not published |
-| [Line Cook-Delray Beach](https://midas-tools.pages.dev/job/11dj12xdqar/) | Barcelona Wine Bar | Delray Beach, FL, United States | $18 – $25 an hour |
-| [Housekeeping/Cleaner (FT)](https://midas-tools.pages.dev/job/1u8f2u0eozb/) | Delmar Gardens of South County | Saint Louis, MO, United States | $16 – $20 an hour |
-| [Guest Relations Teammate](https://midas-tools.pages.dev/job/1mit18dgahe/) | Team Fx | Willow Park, TX, United States | not published |
-| [Part-Time - Shift Supervisor II – Fitness Center](https://midas-tools.pages.dev/job/109lb6406mr/) | Kilgore College | Kilgore, TX, United States | $10 – $12 an hour |
-| [Bartender](https://midas-tools.pages.dev/job/1buc6et06r0/) | Hideaway Pizza | Fort Worth, TX, United States | $18 – $30 an hour |
-| [Kitchen Supervisor (Seasonal)](https://midas-tools.pages.dev/job/1lgtzwu3y6y/) | Girl Scouts North Carolina Coastal Pines | Selma, NC, United States | not published |
-| [Baker](https://midas-tools.pages.dev/job/0p1a1pcfwdd/) | Swamp Rabbit Cafe and Grocery | Greenville, SC, United States | $16.5 an hour |
-| [Kitchen Crew](https://midas-tools.pages.dev/job/033b6uw4lbj/) | Hideaway Pizza | Rogers, AR, United States | $14 – $15 an hour |
-| [Guest Relations Team Lead](https://midas-tools.pages.dev/job/1idnn966fdq/) | Team Fx | Willow Park, TX, United States | not published |
-| [Part-Time Evening Bank Cleaner](https://midas-tools.pages.dev/job/0smipwylwpn/) | B and B Maintenance | Ann Arbor, MI, United States | $18 an hour |
-| [Kitchen Assistant Manager](https://midas-tools.pages.dev/job/0dljrs0c6n8/) | Swamp Rabbit Cafe and Grocery | Greenville, SC, United States | $21 an hour |
-| [Cook - Senior Living](https://midas-tools.pages.dev/job/0lpv57xcqzj/) | United Methodist Communities | Ocean City, NJ, United States | $19 – $25 an hour |
+| [Barista](https://midas-tools.pages.dev/job/0otl38s99vt/) | French Truck Coffee | Baton Rouge, LA, United States | not published |
+| [Restaurant Host - Part-time - Lavender Rooftop Kitchen + Bar](https://midas-tools.pages.dev/job/0bbus4w5mfw/) | North Point Hospitality | AC Hotel by Marriott Savannah Historic… | not published |
+| [Front Desk Agent- Full Time MUST HAVE WEEKEND AVAILABILITY](https://midas-tools.pages.dev/job/1wl01lbepvy/) | Le Meridien Indianapolis | Indianapolis, IN, United States | not published |
+| [Restaurant Host - Lavender Rooftop Kitchen + Bar](https://midas-tools.pages.dev/job/07387vyd581/) | North Point Hospitality | AC Hotel by Marriott Savannah Historic… | not published |
+| [Night Auditor](https://midas-tools.pages.dev/job/14j4c42jr3w/) | Study Hotels | Philadelphia, PA, United States | not published |
+| [Sous Chef](https://midas-tools.pages.dev/job/0i43v0a83uu/) | Naked Farmer | 137 Giralda Ave Miami, FL 33134 | not published |
+| [Dietary Cook](https://midas-tools.pages.dev/job/1vmosbs8fum/) | Magnolia Health Systems | Columbus, IN, United States | not published |
+| [Overnight Relief Guest Services Specialist](https://midas-tools.pages.dev/job/17w2521hgip/) | Pine Street Inn Inc | Boston, MA, United States | $21.4 – $23.97 an hour |
+| [Chef de Cuisine](https://midas-tools.pages.dev/job/1ir4zjx0yji/) | Naked Farmer | 200 S. Biscayne Blvd, Miami, FL 33131 | not published |
+| [Restaurant Supervisor (Full-Time Year-Round)](https://midas-tools.pages.dev/job/00ldcw24n79/) | Pelican Bay Foundation, Inc. | Naples, FL, United States | not published |
+| [General Utility Kitchen](https://midas-tools.pages.dev/job/06zr7lbi4dw/) | MSG Entertainment Holdings, LLC | New York City, NY | $25.25 an hour |
+| [Housekeeper, PRN](https://midas-tools.pages.dev/job/0ik9nczhesx/) | Iredell Memorial Hospital Incorporated | Statesville, NC, United States | not published |
+| [Casino Housekeeper](https://midas-tools.pages.dev/job/1xix25m54ht/) | Citizen Potawatomi Nation | Shawnee, OK, United States | $10 – $20 an hour |
+| [Custodial/Cleaner](https://midas-tools.pages.dev/job/1gqxqyya26k/) | Picerne Real Estate Group | Warwick, RI, United States | $18 – $20 an hour |
+| [Cook for Senior Living](https://midas-tools.pages.dev/job/1uq8ddh8qwx/) | Parallel Management Group | Auburn, IN, United States | not published |
+| [Part-Time Cook](https://midas-tools.pages.dev/job/075esaeakyn/) | Parallel Management Group | Butler, IN, United States | not published |
+| [Dietary Cook - PT](https://midas-tools.pages.dev/job/0dunuaohg88/) | Magnolia Health Systems | Logansport, IN, United States | not published |
+| [Grill Cook in Crestwood Part Time - Days](https://midas-tools.pages.dev/job/1pnorftbh2o/) | Virginia Mennonite Retirement Community… | Harrisonburg, VA, United States | not published |
+| [Day Shift Team Member- Azzip Newburgh](https://midas-tools.pages.dev/job/1y1wn38fo3o/) | Azzip Pizza | Newburgh, IN | not published |
+| [Housekeeper](https://midas-tools.pages.dev/job/1rajwty4n53/) | Cobb-Marietta Coliseum a nd Exhibit | Atlanta, GA, United States | $15 an hour |
 
 ## About the numbers
 
