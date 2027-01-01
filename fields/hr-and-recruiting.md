@@ -1,48 +1,48 @@
 # HR and recruiting: employers with jobs open 30 days or more
 
-United States, updated 2026-12-31 18:16 UTC. 3,703 of 6,362 open jobs at 3,307 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2027-01-01 18:35 UTC. 3,829 of 6,356 open jobs at 3,305 employers have been open for 30 days or more. [All fields](../README.md)
 
-**By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/hr-and-recruiting](https://midas-tools.pages.dev/hiring/hr-and-recruiting/)**
+**By state, with an Excel sample and a free feed: [midashire.com/hiring/hr-and-recruiting](https://midashire.com/hiring/hr-and-recruiting/)**
 
 ## Employers
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| SpaceX | 87 | 56 | 7 days | 196 days |
-| Anduril Industries | 87 | 53 | 12 days | over a year |
+| SpaceX | 87 | 56 | 8 days | 197 days |
+| Anduril Industries | 87 | 53 | 13 days | over a year |
 | House Buyers of America | 43 | 43 | over a year | over a year |
-| Capital One | 52 | 32 | 9 days | 210 days |
-| Dane Street, LLC | 36 | 26 | 14 days | 219 days |
-| Morgan & Morgan, P.A. | 29 | 23 | 2 days | over a year |
-| Brookshire's | 26 | 20 | 1 day | 306 days |
-| KMO Burger | 21 | 19 | 14 days | 174 days |
-| Veterinary Emergency Group (VEG) | 33 | 18 | 3 days | 210 days |
-| Brex | 23 | 18 | 21 days | 313 days |
+| Capital One | 52 | 32 | 10 days | 211 days |
+| Dane Street, LLC | 36 | 28 | 16 days | 220 days |
+| Morgan & Morgan, P.A. | 29 | 23 | 3 days | over a year |
+| Direct Demo LLC | 57 | 21 | 1 day | 62 days |
+| Brookshire's | 26 | 20 | 2 days | 307 days |
+| KMO Burger | 21 | 19 | 15 days | 175 days |
+| Veterinary Emergency Group (VEG) | 33 | 18 | 4 days | 211 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Human Resources Generalist](https://midas-tools.pages.dev/job/0jlvll69egw/) | Vertical Bridge | Delray Beach, Florida, United States | not published |
-| [Talent Partner, G&A](https://midas-tools.pages.dev/job/0qo443m5pa3/) | Cohere | United States | $95k – $125k a year |
-| [Payroll Specialist](https://midas-tools.pages.dev/job/1auzsrtjsfw/) | Garland Industries, Inc. | Cleveland, OH, United States | not published |
-| [Director of Recruiting and Development](https://midas-tools.pages.dev/job/08h9m6mkpqc/) | Segal McCambridge | United States | $175k – $225k a year |
-| [Legal Recruiter](https://midas-tools.pages.dev/job/1a3ltwcaob6/) | Segal McCambridge | United States | $55k – $80k a year |
-| [Recruiter, Go-To-Market (Starlink)](https://midas-tools.pages.dev/job/0ysrhf1i4yk/) | SpaceX | Redmond, WA | $95k – $140k a year |
-| [Technical Recruiter (Redmond)](https://midas-tools.pages.dev/job/1j9ranyafr5/) | SpaceX | Redmond, WA | $95k – $140k a year |
-| [Sr. HR Business Partner](https://midas-tools.pages.dev/job/099caxfciom/) | The Copper River Family of Companies | Clackamas, Oregon, United States | $80k – $90k a year |
-| [Talent Acquisition Manager](https://midas-tools.pages.dev/job/1rzlqe2hcq3/) | Prime Intellect | San Francisco | $165k – $250k a year |
-| [Payroll and Human Resource Specialist](https://midas-tools.pages.dev/job/0cck7xulnil/) | Radiology Associates of Tallahassee | Tallahassee, FL, United States | $50k – $65k a year |
-| [Principal Talent Business Partner - Engineering & Product](https://midas-tools.pages.dev/job/1vs5i5njrn6/) | Veho Tech Inc | New York City Office | $160k – $175k a year |
-| [Productions Talent Management - Summer 2027 Student Associate](https://midas-tools.pages.dev/job/1j5qij29zrf/) | MSG Entertainment Holdings, LLC | New York City, NY | $22.5 an hour |
-| [HR Director](https://midas-tools.pages.dev/job/1om2s8th4to/) | Gotion, Inc. | Manteno, Illinois | $150k – $180k a year |
-| [Sales Enablement & Training Manager](https://midas-tools.pages.dev/job/0zycnsjlp8o/) | Club Colors | 2000 Center Drive, East D315, Hoffman E… | $100k a year |
-| [Human Resources Manager - Multi-Site](https://midas-tools.pages.dev/job/0bs8lood9gn/) | Ethos Veterinary Health | Mission, KS, United States | $90k – $95k a year |
-| [Senior Manager, Human Resources](https://midas-tools.pages.dev/job/0vxglnm8lwn/) | Firstmark Credit Union | San Antonio, TX, United States | not published |
-| [Virtual Client Onboarding Representative](https://midas-tools.pages.dev/job/1wlzpecdbey/) | Nuvant Consulting Group | Austin, TX, United States | not published |
-| [Employee Relations - Summer 2027 Student Associate](https://midas-tools.pages.dev/job/0lqijole8r1/) | MSG Entertainment Holdings, LLC | New York City, NY | $22.5 an hour |
-| [Training Manager](https://midas-tools.pages.dev/job/1npfjasirvp/) | Blue Energy | Greater Houston | not published |
-| [Human Resource Trainer with blackboard &Canvas experience full time](https://midas-tools.pages.dev/job/0sd9064eqxn/) | InfiniSource Consulting Solutions | Prattsville, AL, United States | not published |
+| [Technical Recruiter](https://midashire.com/job/0fjms1xbk7k/) | Hedra | San Francisco | not published |
+| [HR Specialist](https://midashire.com/job/1d266v1m59g/) | T & S Roofing Systems , Inc. | Miami, FL, United States | not published |
+| [Technical Recruiter](https://midashire.com/job/1pa4k367z0m/) | Praxent | Remote - CO, FL, GA, MA, MD, MN, NJ, NY… | $80.2k – $92.2k a year |
+| [Technical Recruiter](https://midashire.com/job/1ronn1hjkm2/) | Render | Remote: United States | $155k – $205k a year |
+| [Senior Director, Global HR Operations](https://midashire.com/job/034w67llad9/) | Cloudflare | Hybrid | $264k – $380k a year |
+| [Talent Acquisition Director of GTM Recruiting](https://midashire.com/job/0h3x18m6yx4/) | Rogo | New York City | $200k – $250k a year |
+| [Senior Program Manager, Talent Acquisition Strategy](https://midashire.com/job/05kc2iefez0/) | Dropbox | Remote - US: Select locations | $158.4k – $241.2k a year |
+| [Senior Human Resources Generalist](https://midashire.com/job/002bo0li9py/) | Hamamatsu Corporation | San Jose, CA, United States | $82k – $125k a year |
+| [Senior Manager, Human Resources](https://midashire.com/job/1v275ggk08z/) | Rag & Bone | New York, NY, United States | $110k – $130k a year |
+| [Human Resources Generalist 3rd Shift](https://midashire.com/job/0zejnq10uys/) | Gehl Food & Beverage | Germantown, WI, United States | not published |
+| [Sr. Sales Compensation Analyst](https://midashire.com/job/1m9lmtq6whi/) | Illumio | Sunnyvale, California - HQ | $126k – $145k a year |
+| [Talent Acquisition Manager](https://midashire.com/job/0kmm2yjc25n/) | Verista, Inc. | Indianapolis, IN | $80k – $120k a year |
+| [HR Education Recruiter](https://midashire.com/job/1cfkz52719i/) | Abilities First, Inc | Wappingers Falls, NY, United States | $25.43 – $27.72 an hour |
+| [Human Resources Manager](https://midashire.com/job/17mp1nn1vm1/) | Diez Group Kansas City LLC | Kansas City, MO, United States | not published |
+| [Technical Recruiter](https://midashire.com/job/11qonlk0pfm/) | Flexport | San Francisco, California, United States | $110k – $154k a year |
+| [Human Resources Director](https://midashire.com/job/0o74ebaft9q/) | High Country Community Health | Boone, NC, United States | not published |
+| [Enterprise Onboarding Specialist](https://midashire.com/job/0tct4uejni8/) | Great Question | United States (Remote) | not published |
+| [2027 BT RISE Internship - Human Resources](https://midashire.com/job/14o1h6ze0y7/) | Barnes | Indianapolis | not published |
+| [Payroll AP Specialist - Keswick Multicare - External MOED](https://midashire.com/job/13b0ynx0xep/) | City of Baltimore, Mayor's Office of Em… | baltimroe, MD, United States | $30 – $34 an hour |
+| [Talent Acquisition Partner - ABA Recruiter](https://midashire.com/job/1gozxmfjfsf/) | Carolinacenterforaba | Raleigh, North Carolina | not published |
 
 ## About the numbers
 

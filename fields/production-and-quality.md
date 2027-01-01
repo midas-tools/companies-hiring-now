@@ -1,48 +1,48 @@
 # Production and quality: employers with jobs open 30 days or more
 
-United States, updated 2026-12-31 18:16 UTC. 7,431 of 12,041 open jobs at 3,626 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2027-01-01 18:35 UTC. 7,419 of 11,955 open jobs at 3,623 employers have been open for 30 days or more. [All fields](../README.md)
 
-**By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/production-and-quality](https://midas-tools.pages.dev/hiring/production-and-quality/)**
+**By state, with an Excel sample and a free feed: [midashire.com/hiring/production-and-quality](https://midashire.com/hiring/production-and-quality/)**
 
 ## Employers
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| ThirdChannel | 355 | 321 | 14 days | 44 days |
-| SpaceX | 178 | 131 | 2 days | 218 days |
-| Beacon Inspection | 119 | 117 | 24 days | 69 days |
-| Seek Now | 134 | 112 | 7 days | 36 days |
-| Associated Services Inspections | 126 | 109 | 2 days | 293 days |
-| National Assemblers | 113 | 83 | today | 86 days |
-| Anduril Industries | 110 | 76 | 8 days | over a year |
-| Home Chef | 67 | 60 | 1 day | over a year |
-| Karman Space & Defense | 65 | 49 | 13 days | 52 days |
-| Innovation At Work Inc | 41 | 41 | 45 days | 244 days |
+| ThirdChannel | 285 | 151 | today | 45 days |
+| SpaceX | 178 | 131 | 3 days | 219 days |
+| Beacon Inspection | 119 | 118 | 25 days | 70 days |
+| Seek Now | 134 | 112 | 8 days | 37 days |
+| Associated Services Inspections | 126 | 109 | 3 days | 294 days |
+| National Assemblers | 113 | 87 | today | 87 days |
+| Anduril Industries | 110 | 79 | 9 days | over a year |
+| Home Chef | 62 | 56 | 2 days | over a year |
+| Karman Space & Defense | 65 | 50 | 1 day | 53 days |
+| Ecowize North America | 49 | 45 | 3 days | 363 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [2nd Shift Production Supervisor](https://midas-tools.pages.dev/job/1xixsj18l28/) | IFS Industries Inc | Garland, TX, United States | not published |
-| [Field Roof Inspector - (Troy, AL)](https://midas-tools.pages.dev/job/0gn01h15aih/) | Hancock Claims Consultants Technicians | Troy, AL, United States | not published |
-| [Quality Inspector](https://midas-tools.pages.dev/job/0kf5zlqdiih/) | Greenpoint Technologies | Moses Lake, Washington, United States | $51k – $70k a year |
-| [Post-Production State Inspector](https://midas-tools.pages.dev/job/0zxmv5rmfti/) | Carvana | Concord, NC | not published |
-| [Septic Truck Operator](https://midas-tools.pages.dev/job/1h1ung3kaep/) | The Providence Groups | White House, TN, United States | $25 – $30 an hour |
-| [Panel Shop Fabricator](https://midas-tools.pages.dev/job/08zb8jodkdt/) | Combustion & Control Solutions | Olive Branch, MS, United States | not published |
-| [Contents Onsite Field Inspector](https://midas-tools.pages.dev/job/1joiomyepi8/) | Hancock Claims Consultants Technicians | Farmington Hills, MI, United States | not published |
-| [Recruiter, High Volume Manufacturing (Starlink)](https://midas-tools.pages.dev/job/0p0fras8kk3/) | SpaceX | Redmond, WA | $95k – $140k a year |
-| [FULL-TIME TAILOR/SEAMSTRESS](https://midas-tools.pages.dev/job/0ygc90i5xz2/) | Best Cleaners | North Haven, CT, United States | $18 – $24 an hour |
-| [Aerospace Source Inspector](https://midas-tools.pages.dev/job/1yknajm34fk/) | TRIGO ADR Americas | Jackson, MS, United States | $25 – $40 an hour |
-| [Aerospace Source Inspector](https://midas-tools.pages.dev/job/1cd7jb2f70m/) | TRIGO ADR Americas | West Memphis, AR, United States | $25 – $40 an hour |
-| [Craft Beer Packaging Technician/Canning Line Operator (Night Shift)](https://midas-tools.pages.dev/job/0vktfim6j6s/) | Iron Heart Canning Company LLC | Toledo, OH, United States | $20 – $21 an hour |
-| [Precision Machinist - Manual Lathe (Entry/Experienced)](https://midas-tools.pages.dev/job/0m5odwg7go8/) | Dreisilker Electric Motors Inc | Glen Ellyn, IL, United States | $24 – $32 an hour |
-| [Fabricator 1](https://midas-tools.pages.dev/job/0w3p8bsjrwe/) | RAM Fabrication | Hephzibah, GA, United States | not published |
-| [Quality Control Technician - Asphalt](https://midas-tools.pages.dev/job/0b8wn1qay6k/) | Branscome | Richmond, VA, United States | not published |
-| [Production Supervisor](https://midas-tools.pages.dev/job/0368gr3gcvm/) | Conner Industries Inc. | Chester, VA, United States | $23 – $30 an hour |
-| [Production Supervisor](https://midas-tools.pages.dev/job/09e67or3jyp/) | Weaver Popcorn Manufacturing LLC | Van Buren, IN, United States | not published |
-| [Machine Operator - 2nd & 3rd Shift](https://midas-tools.pages.dev/job/0kr1lqn83oa/) | Winona Foods | Green Bay, WI, United States | not published |
-| [Environmental Operator](https://midas-tools.pages.dev/job/0alhlhdftj7/) | Mentor Technical Group | Cidra, United States | not published |
-| [Manufacturing Planner](https://midas-tools.pages.dev/job/1wmex4pbr3p/) | Wow Bao | Forest City, NC, United States | not published |
+| [Production Manager](https://midashire.com/job/0yav19hf8zd/) | Bath Concepts Independent Dealers | Newington, CT, United States | not published |
+| [Production Manager](https://midashire.com/job/06fmubr105m/) | Bath Concepts Independent Dealers | New Britain, CT, United States | not published |
+| [CNC MACHINIST](https://midashire.com/job/1704624jbru/) | Pequot Manufacturing | Pequot Lakes, MN, United States | $18 – $32 an hour |
+| [Part-Time Flex Schedule Utility Operator](https://midashire.com/job/02ovt2dc41v/) | Sipcam Agro Solutions | Waynesboro, MS | not published |
+| [QC Plating Inspector I](https://midashire.com/job/03k2bk7jzdx/) | Pacific Aerospace & Electronics | Wenatchee, WA, United States | $19 an hour |
+| [Manufacturing Porter](https://midashire.com/job/1rapa6b9rz7/) | Tris Pharma Inc | Monmouth Junction, NJ, United States | not published |
+| [Experienced Tailor/Seamstress](https://midashire.com/job/0xtjaysksr3/) | Tom James | Atlanta, GA | not published |
+| [Quality Technician](https://midashire.com/job/1dwpg6gj8hc/) | DeWys Manufacturing | Walker, MI, United States | $22 – $27 an hour |
+| [Sanitation - FLEX Part Time Scheduling](https://midashire.com/job/1rok5qy1wb4/) | Allen Distribution | Palmetto, GA, United States | $16 – $17 an hour |
+| [Senior Production Manager](https://midashire.com/job/1gdgmupf4yl/) | Carvana | San Antonio, TX | not published |
+| [IHC Traveling Assembler Technician](https://midashire.com/job/072e6cnm9zl/) | National Assemblers | Newark, NJ, United States | $20 – $28 an hour |
+| [Sr. Analyst, Quality Control (1st Shift)](https://midashire.com/job/0215exm5yyf/) | Genezen | Lexington, MA | $100k – $115k a year |
+| [Sanitation Technician](https://midashire.com/job/1vzlu915lal/) | Cerelia Bakery Canada LP | Whitehall, OH, United States | not published |
+| [Experienced CNC Machinist 2nd Shift](https://midashire.com/job/0rsp7gja5tb/) | Conval Inc | Enfield, CT, United States | not published |
+| [Fleet Operator (Travel Required)](https://midashire.com/job/12iq8v8jwy2/) | Axon | Scottsdale, Arizona, United States | not published |
+| [Experienced Tailor/Seamstress](https://midashire.com/job/0mje8uvk7s4/) | Tom James | Southfield, MI | not published |
+| [Yard Operator](https://midashire.com/job/10j7c926oak/) | WE Hereford LLC | Hereford, TX, United States | not published |
+| [Production Operator](https://midashire.com/job/10h20ksd2ev/) | Voyager Technologies, Inc. | Minden, LA | not published |
+| [Machine Operator, Steel Manufacturing](https://midashire.com/job/0vacap47kx4/) | Diez Group Kansas City LLC | Kansas City, MO, United States | not published |
+| [Quality Inspector](https://midashire.com/job/0qcuvwg1p8k/) | Diez Group Kansas City LLC | Kansas City, MO, United States | not published |
 
 ## About the numbers
 

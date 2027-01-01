@@ -1,48 +1,48 @@
 # Management and business: employers with jobs open 30 days or more
 
-United States, updated 2026-12-31 18:16 UTC. 19,885 of 31,645 open jobs at 10,093 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2027-01-01 18:35 UTC. 19,403 of 30,771 open jobs at 10,061 employers have been open for 30 days or more. [All fields](../README.md)
 
-**By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/management-and-business](https://midas-tools.pages.dev/hiring/management-and-business/)**
+**By state, with an Excel sample and a free feed: [midashire.com/hiring/management-and-business](https://midashire.com/hiring/management-and-business/)**
 
 ## Employers
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| EōS Fitness | 1,030 | 1,023 | 13 days | over a year |
-| House Buyers of America | 244 | 244 | 134 days | over a year |
-| Crunch Fitness - CR Holdings | 244 | 199 | 2 days | 361 days |
-| SpaceX | 257 | 180 | 2 days | 216 days |
-| Abercrombie | 183 | 179 | 1 day | 241 days |
-| Anduril Industries | 192 | 138 | 2 days | over a year |
-| Carvana | 243 | 125 | today | over a year |
-| Tapestry | 146 | 108 | 1 day | 277 days |
-| Veeva | 107 | 103 | 28 days | over a year |
-| WealthBridge Financial Group | 107 | 94 | 3 days | 303 days |
+| Abercrombie | 294 | 283 | today | 242 days |
+| House Buyers of America | 244 | 244 | 135 days | over a year |
+| Crunch Fitness - CR Holdings | 244 | 200 | 3 days | 362 days |
+| Tapestry | 257 | 195 | 1 day | 278 days |
+| SpaceX | 257 | 190 | 3 days | 218 days |
+| Anduril Industries | 192 | 140 | 3 days | over a year |
+| Carvana | 243 | 127 | today | over a year |
+| Veeva | 107 | 104 | 29 days | over a year |
+| WealthBridge Financial Group | 107 | 98 | 4 days | 304 days |
+| SBM Management | 159 | 87 | 2 days | 331 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Turboprop Service Manager](https://midas-tools.pages.dev/job/0a92ptu5s99/) | Westair | Boise, ID | not published |
-| [Team Lead - Tucson La Encantada](https://midas-tools.pages.dev/job/0z9cwdam8pf/) | Tecovas | Tucson, AZ | $19 – $21 an hour |
-| [Chief of Staff, Operations](https://midas-tools.pages.dev/job/0j5r2x55y03/) | Swish Dental | Austin, TX | not published |
-| [Epic Beaker Testing Lead](https://midas-tools.pages.dev/job/136s659g7jh/) | Chartis | Remote | not published |
-| [Principal Adsorption Process Specialist](https://midas-tools.pages.dev/job/1ikywny8vcv/) | Remora | Wixom, Michigan, United States | $159k – $200k a year |
-| [Dispensary Associate](https://midas-tools.pages.dev/job/063zbhq93us/) | Texas Original | Tyler, Texas | $20 an hour |
-| [Associate Director](https://midas-tools.pages.dev/job/06dci849wbl/) | HPI Real Estate Services & Investments | Dallas, TX, United States | not published |
-| [Director of Outreach](https://midas-tools.pages.dev/job/0scuhwpkfv6/) | Digital Harbor Foundation | Remote, MD, United States | $190k – $210k a year |
-| [3rd Shift Compounder Lead](https://midas-tools.pages.dev/job/1849wtnmdfi/) | IFS Industries Inc | Garland, TX, United States | not published |
-| [Regional Community Director - Affordable](https://midas-tools.pages.dev/job/14sdhrfkh06/) | Property Management, Inc. | Camp Hill, PA, United States | not published |
-| [Acquisition Manager, Journeyman](https://midas-tools.pages.dev/job/0zk1jfwdpio/) | Diaconia LLC | Warner Robins, GA, United States | $60k – $72k a year |
-| [Corporate Associate - DFW](https://midas-tools.pages.dev/job/1wdaf81l0gc/) | Scale LLP | United States | not published |
-| [Operations Manager](https://midas-tools.pages.dev/job/1l79tvo4kz2/) | HelloFresh | New York, NY, United States | $101k – $124k a year |
-| [Chief Operations Officer](https://midas-tools.pages.dev/job/0sp4bd75fzl/) | St Jude Neighborhood Health Centers | Orange, CA, United States | $173.2k – $245.7k a year |
-| [Senior Analyst, Pricing Operations](https://midas-tools.pages.dev/job/07i7uyo5gwy/) | Anduril Industries | Costa Mesa, California, United States | $117k – $154k a year |
-| [Area Supervisor](https://midas-tools.pages.dev/job/064sgf1ampv/) | Tangram, Inc. | Indianapolis, IN, United States | $50k – $55k a year |
-| [Property Manager](https://midas-tools.pages.dev/job/0ejih5mhjhf/) | CAF Management | Austin, TX, United States | not published |
-| [Digital Shelf Manager (Jade Leaf Matcha)](https://midas-tools.pages.dev/job/00aoo70jdf4/) | WM Partners' Portfolio Companies | United States | $100k – $128k a year |
-| [Engagement Lead & Governance Assessment Lead](https://midas-tools.pages.dev/job/1kg9jmfblvt/) | Aspenview Technology Partners | United States | not published |
-| [Go-To-Market Enablement Director](https://midas-tools.pages.dev/job/0lmp0cc2vlv/) | The Trade Desk | New York | $124.9k – $228.9k a year |
+| [Senior Manager, Global Category Management](https://midashire.com/job/164yiekaij6/) | Xometry | Waltham, MA | $112k – $145k a year |
+| [Senior Manager, Global Category Management](https://midashire.com/job/0wec2og8gpv/) | Xometry | North Bethesda, MD | $112k – $145k a year |
+| [Granite Shop Associate](https://midashire.com/job/0ct0hrlh238/) | Nonn's Flooring LLC | Dane, WI, United States | not published |
+| [Toolroom Supervisor](https://midashire.com/job/0rwnorn0yp9/) | Biomerics LLC | Mebane, NC, United States | not published |
+| [Senior Operations Manager](https://midashire.com/job/18q7jdbbbgy/) | Everseen | Herndon, VA | not published |
+| [Practice Manager](https://midashire.com/job/1mg9dkw6w14/) | Fair Haven Community Health Care | New Haven, CT, United States | not published |
+| [Senior Grants and Planning Associate](https://midashire.com/job/176cqiphx0r/) | JCFS Chicago | Chicago, IL, United States | not published |
+| [Operations Specialist, When Choice](https://midashire.com/job/04al1lw1ujl/) | When | USA | not published |
+| [Associate, Energy Management](https://midashire.com/job/19puqww6pj2/) | Clearway Energy | Princeton, New Jersey, United States | $140k – $160k a year |
+| [Enrollment Manager, When Choice](https://midashire.com/job/1v2jkd3e2id/) | When | USA | $115k – $130k a year |
+| [Operations Manager - Houston](https://midashire.com/job/0frocq54m4m/) | Relay | US Houston | not published |
+| [Senior Middleware Team Lead (ALTESS)](https://midashire.com/job/1gm0lr6145w/) | Data Systems Analysts, Inc. | Radford, VA | $78k – $81k a year |
+| [Principal Consultant, Nautical Systems](https://midashire.com/job/03n96b26l7s/) | CG Infinity | United States | not published |
+| [District Manager - DashMart](https://midashire.com/job/1hr7qq8gdjz/) | DoorDash USA | Las Vegas, NV | $84.8k – $124.7k a year |
+| [Director of Resource Development](https://midashire.com/job/0pjxkpt877n/) | Avesta Housing | Portland, ME, United States | $101.5k – $124.1k a year |
+| [Computer Network Defense Analyst (CNDA)](https://midashire.com/job/1qbarakfdf8/) | Set of X | Annapolis Junction, MD, United States | $120k – $210k a year |
+| [Digital Network Exploitation Analyst (DNEA)](https://midashire.com/job/0msl727fni6/) | Set of X | Annapolis Junction, MD, United States | $120k – $210k a year |
+| [Head of Site - Houston](https://midashire.com/job/0nvj49cmbbo/) | Relay | US Houston | not published |
+| [Branch Manager](https://midashire.com/job/132k1qq0d4b/) | TAL Building Centers | Cle Elum, WA, United States | $93k – $140k a year |
+| [Director, Global Supply Management](https://midashire.com/job/1okhpj650i7/) | Sila | Alameda, CA | $193k – $244k a year |
 
 ## About the numbers
 

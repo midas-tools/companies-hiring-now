@@ -1,48 +1,48 @@
 # Care and social work: employers with jobs open 30 days or more
 
-United States, updated 2026-12-31 18:16 UTC. 6,026 of 12,625 open jobs at 1,844 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2027-01-01 18:35 UTC. 6,137 of 12,646 open jobs at 1,839 employers have been open for 30 days or more. [All fields](../README.md)
 
-**By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/care-and-social-work](https://midas-tools.pages.dev/hiring/care-and-social-work/)**
+**By state, with an Excel sample and a free feed: [midashire.com/hiring/care-and-social-work](https://midashire.com/hiring/care-and-social-work/)**
 
 ## Employers
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Healthy Kids Programs | 417 | 355 | 7 days | 55 days |
-| Alpaca Health | 363 | 296 | today | 197 days |
-| Centria Autism | 898 | 184 | today | over a year |
-| BrightBridge ABA | 139 | 137 | 16 days | 355 days |
-| Acorn Health | 120 | 116 | 1 day | over a year |
-| Caring Senior Service | 173 | 107 | today | 301 days |
-| ICBD | 155 | 101 | 1 day | 331 days |
-| 365 Health Services | 99 | 84 | today | 147 days |
-| Helping Hands Family | 74 | 69 | 8 days | over a year |
-| Caring for Others | 60 | 60 | 54 days | 95 days |
+| Healthy Kids Programs | 475 | 413 | 8 days | 197 days |
+| Alpaca Health | 363 | 298 | 1 day | 198 days |
+| Centria Autism | 898 | 185 | 1 day | over a year |
+| BrightBridge ABA | 139 | 137 | 17 days | 356 days |
+| Acorn Health | 131 | 128 | 3 days | over a year |
+| Caring Senior Service | 173 | 112 | 1 day | 302 days |
+| ICBD | 155 | 107 | 2 days | 332 days |
+| 365 Health Services | 99 | 84 | 1 day | 148 days |
+| Helping Hands Family | 74 | 69 | 9 days | over a year |
+| Bierman Autism Centers | 74 | 68 | 27 days | 70 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Targeted Case Manager (TCM) Forensic Assertive Community Treatment (FACT)](https://midas-tools.pages.dev/job/0kp5984338m/) | Wellspring | Louisville, KY, United States | $45k – $50k a year |
-| [Direct Support Professional (DSP) - Wabash Day Services](https://midas-tools.pages.dev/job/1j24e8xhiz9/) | Carey Services Inc | Wabash, IN, United States | not published |
-| [Childcare Teacher Assistant](https://midas-tools.pages.dev/job/16ouqmo3yap/) | Boothbay Region YMCA | Boothbay Harbor, ME, United States | not published |
-| [Personal Care Assistant (PCA)](https://midas-tools.pages.dev/job/0ok2iyn26l7/) | Eminence Home Care | Concord, NH, United States | $19 – $22 an hour |
-| [Registered Behavioral Technician](https://midas-tools.pages.dev/job/16rn51xil12/) | Tangram, Inc. | Indianapolis, IN, United States | $18 – $24 an hour |
-| [Direct Support Professional](https://midas-tools.pages.dev/job/09ha1r74vlg/) | Tangram, Inc. | Lafayette, IN, United States | $15 – $16.5 an hour |
-| [School-Age Childcare Lead - After School](https://midas-tools.pages.dev/job/04yy1ty0jd7/) | Healthy Kids Programs | Vine Grove, KY, United States | $17 – $18 an hour |
-| [School-Age Childcare Lead - After School](https://midas-tools.pages.dev/job/0hxdva792d8/) | Healthy Kids Programs | Radcliff, KY, United States | $17 – $18 an hour |
-| [Case Manager](https://midas-tools.pages.dev/job/1vdo94ji7wb/) | Signature Health Inc | Maple Hts., OH, United States | not published |
-| [Certified Peer Specialist - Warmline](https://midas-tools.pages.dev/job/1gzr88fj1tp/) | Mental Health America of South Central… | Wichita, KS, United States | not published |
-| [Certified Peer Specialist (CPS)](https://midas-tools.pages.dev/job/159k8pndevz/) | Mental Health America of South Central… | Wichita, KS, United States | not published |
-| [Behavior Technician - BT - Full-Time ($500 Sign-on Bonus)](https://midas-tools.pages.dev/job/0tmiu8oft5h/) | ICBD | Fitchburg, MA, United States | $22.6 – $31 an hour |
-| [Caregiver](https://midas-tools.pages.dev/job/1u7zxog0md8/) | A First Name Basis | Iuka, MS, United States | $11 an hour |
-| [Caregiver Partime Dayshift](https://midas-tools.pages.dev/job/02uxfzzlepa/) | Frontline Resource Management Inc | Lafayette, CO, United States | not published |
-| [Port Royal Caregiver - Weekly Pay](https://midas-tools.pages.dev/job/16fho0sa6q9/) | Independent Home Health | Port Royal, PA, United States | not published |
-| [Case Manager](https://midas-tools.pages.dev/job/1xxuer63e8p/) | Signature Health Inc | Lakewood, OH, United States | not published |
-| [Caregiver FULL TIME](https://midas-tools.pages.dev/job/1995uje2k5k/) | Caring Senior Service | Gainesville, VA, United States | not published |
-| [ISO Support Service Worker/Caregiver](https://midas-tools.pages.dev/job/0xnqymkb8sb/) | Passavant Memorial Homes | Beaver County, PA, United States | $18 – $22.5 an hour |
-| [Full Time Live-In Caregiver (Special Needs Experience Preferred) – North Dallas…](https://midas-tools.pages.dev/job/0igjmmo35dy/) | Wellthy Care Network | United States | $200 – $250 a day |
-| [ISO Support Service Worker/Caregiver](https://midas-tools.pages.dev/job/1uqp1l6akjt/) | Passavant Memorial Homes | Westmoreland County, PA, United States | $18 – $22.5 an hour |
+| [Registered Behavior Technician (RBT) up to $1,500 Sign-On Bonus](https://midashire.com/job/1tglz1nki9c/) | Children's Specialized ABA | Barnegat, NJ, United States | $30 – $35 an hour |
+| [Registered Behavior Technician (RBT) up to $1,500 Sign-On Bonus](https://midashire.com/job/1ytr43l13su/) | Children's Specialized ABA | Brick, NJ, United States | $30 – $35 an hour |
+| [Foster Care / Adoption Case Manager](https://midashire.com/job/00z0f5ievmr/) | Presbyterian Childrens Homes and Servic… | Itasca, TX, United States | $22 – $25.5 an hour |
+| [Sr Case Manager/Case Manager, 74 Avenue A](https://midashire.com/job/0wjisg12p8b/) | Acmh Inc | Queens Village, NY, United States | $52.1k – $60.4k a year |
+| [Caregivers Needed ASAP - Hatboro](https://midashire.com/job/1otxcqadww6/) | Visiting Angels Greater Philadelphia | Hatboro, PA, United States | $15 – $17 an hour |
+| [Board Certified Behavior Analyst](https://midashire.com/job/0uy27nhau0t/) | Acorn Health | Kissimmee, Florida, United States | $75k – $93.5k a year |
+| [Caregiver](https://midashire.com/job/0vktl831s8f/) | Avid Health at Home | Aurora, IL, United States | not published |
+| [Caregiver - Flexible Schedules - Weekly Pay](https://midashire.com/job/00q6nei9cjy/) | Independent Home Health | Saint Marys, PA, United States | not published |
+| [Behavior Technician](https://midashire.com/job/0s1amtql8uj/) | Benchmark Human Services | La Fontaine, IN, United States | $18 an hour |
+| [Residential Aide](https://midashire.com/job/04tp2kjciao/) | Transformation Healthcare Inc. | Baltimore, MD, United States | not published |
+| [Case Manager](https://midashire.com/job/09sm6wdl8tm/) | Alliant Human Capital | Chicago, IL, United States | $45k – $50k a year |
+| [Residential Relief - Developmental Disabilities](https://midashire.com/job/1nm1p7ulv4w/) | Eliot Community Human Services | Bedford, Massachusetts | $20 an hour |
+| [Behavior Technician - Glenview, IL 60025](https://midashire.com/job/12n5d7qi8p8/) | ABA Midwest | Glenview, IL, United States | $19 – $30 an hour |
+| [Direct Support Professional - Day Programs](https://midashire.com/job/1t2gfxogji7/) | Living Resources Corp | Middletown, NY, United States | $20.75 an hour |
+| [Home Health Aide- Delaware County (Drivers Only)](https://midashire.com/job/10o926yfjx7/) | Serenity Care Resources | Delaware County, PA, United States | not published |
+| [Caregiver](https://midashire.com/job/1d4d7n63ic0/) | Independent Home Health | Laporte, PA, United States | $15 – $17 an hour |
+| [Behavior Technician - BT - Part-Time](https://midashire.com/job/0rleu94a81p/) | ICBD | Westerly, RI, United States | $22.6 – $27 an hour |
+| [Board Certified Behavior Analyst / BCBA](https://midashire.com/job/0bz0ond4cm5/) | ICBD | Memphis, TN, United States | $85k – $110k a year |
+| [Case Manager - West Virginia](https://midashire.com/job/1ye6hk0d92o/) | Tidal Basin Holdco, LLC | WV, United States | not published |
+| [Caregiver Companion](https://midashire.com/job/08h210havha/) | AmanaCare LLC | Ord, NE, United States | not published |
 
 ## About the numbers
 

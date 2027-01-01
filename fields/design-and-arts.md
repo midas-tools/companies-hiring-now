@@ -1,48 +1,48 @@
 # Design and arts: employers with jobs open 30 days or more
 
-United States, updated 2026-12-31 18:16 UTC. 3,156 of 4,470 open jobs at 2,156 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2027-01-01 18:35 UTC. 3,232 of 4,491 open jobs at 2,156 employers have been open for 30 days or more. [All fields](../README.md)
 
-**By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/design-and-arts](https://midas-tools.pages.dev/hiring/design-and-arts/)**
+**By state, with an Excel sample and a free feed: [midashire.com/hiring/design-and-arts](https://midashire.com/hiring/design-and-arts/)**
 
 ## Employers
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| DaBella | 68 | 67 | 21 days | 366 days |
-| CannonDesign | 35 | 31 | 16 days | over a year |
-| Capital One | 34 | 26 | 9 days | 196 days |
-| Olsson | 33 | 26 | 1 day | 261 days |
-| Sigma Technologies | 25 | 22 | 28 days | 77 days |
-| SpaceX | 27 | 21 | 2 days | 216 days |
-| Arch Ford | 24 | 20 | 13 days | 30 days |
-| Abercrombie | 20 | 19 | 23 days | 239 days |
-| Anduril Industries | 23 | 18 | 8 days | 335 days |
-| Benesch | 19 | 17 | 12 days | over a year |
+| DaBella | 68 | 67 | 22 days | 367 days |
+| CannonDesign | 35 | 33 | 17 days | over a year |
+| Capital One | 34 | 26 | 10 days | 197 days |
+| Olsson | 33 | 26 | 2 days | 262 days |
+| Abercrombie | 25 | 24 | 24 days | 240 days |
+| Sigma Technologies | 25 | 22 | 29 days | 78 days |
+| SpaceX | 27 | 21 | 3 days | 217 days |
+| Arch Ford | 24 | 20 | 14 days | 31 days |
+| Anduril Industries | 23 | 20 | 9 days | 336 days |
+| Benesch | 19 | 17 | 13 days | over a year |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Summer 2027 Design and Production Internship, Los Angeles - Onsite](https://midas-tools.pages.dev/job/04zxafif7q7/) | Sony Music Entertainment Internship Pro… | United States, California, Los Angeles | not published |
-| [Summer 2027 Design and Production Internship, New York - Onsite](https://midas-tools.pages.dev/job/1mtt6uxhx6w/) | Sony Music Entertainment Internship Pro… | United States, New York, New York | not published |
-| [Summer 2027 Design and Production Internship, Los Angeles - Onsite](https://midas-tools.pages.dev/job/1r10v4e6f15/) | Sony Music | United States, California, Los Angeles | not published |
-| [Summer 2027 Design and Production Internship, New York - Onsite](https://midas-tools.pages.dev/job/005dkfj9qs1/) | Sony Music | United States, New York, New York | not published |
-| [Staff Product Designer - Core](https://midas-tools.pages.dev/job/1bvmqb0kel1/) | Fanatics Betting & Gaming | New York, NY, United States | $147k – $194k a year |
-| [Instructional Designer](https://midas-tools.pages.dev/job/03ak588kw14/) | Sand Cherry Associates | United States | $75k – $110k a year |
-| [Paid Interior Design Student Intern](https://midas-tools.pages.dev/job/04fpi2g4n78/) | SMRT Architects & Engineers | Schenectady, NY, United States | $20 an hour |
-| [Paid Interior Design Student Intern](https://midas-tools.pages.dev/job/10mp7yjm7sh/) | SMRT Architects & Engineers | Portland, ME, United States | $20 an hour |
-| [Staff Product Designer (UI/UX)](https://midas-tools.pages.dev/job/18jw04ybrry/) | Black Airplane | United States | $108.1k – $131.5k a year |
-| [Senior Interior Project Designer](https://midas-tools.pages.dev/job/1bsy1i21gee/) | The Gettys Group | Chicago, IL, United States | not published |
-| [MEP Design Intern-2612220JCI02](https://midas-tools.pages.dev/job/1tznqroggql/) | Ardmore Roderick | Chicago, IL, United States | not published |
-| [Creative Operations - Summer 2027 Student Associate](https://midas-tools.pages.dev/job/0shahh0bjs0/) | MSG Entertainment Holdings, LLC | New York City, NY | $22.5 an hour |
-| [CX Product Designer](https://midas-tools.pages.dev/job/1y6090tck5a/) | Red Ventures | Charlotte, NC | not published |
-| [UI/UX Designer](https://midas-tools.pages.dev/job/19nnjg7d5r6/) | Knight Federal Solutions Inc | Washington, DC, United States | not published |
-| [Senior Product Designer](https://midas-tools.pages.dev/job/1jbdl3xgb33/) | SOFTSWISS | T'bilisi, Georgia | not published |
-| [Learning Management System (LMS) & Systems Design Specialist:](https://midas-tools.pages.dev/job/1kia89kdc0c/) | InfiniSource Consulting Solutions | Montgomery, AL, United States | not published |
-| [Commercial Furniture Dealer Designer](https://midas-tools.pages.dev/job/1a1de3phxzz/) | Henricksen | Chicago, IL, United States | $65k – $85k a year |
-| [Junior Creative Strategist](https://midas-tools.pages.dev/job/0bdo0rcda3b/) | BugMD | Santa Ana, CA, United States | $24 – $27 an hour |
-| [Architectural Designer II](https://midas-tools.pages.dev/job/1xnxh1odpkw/) | Hutker Architects Inc | Vineyard Haven, MA | $75k – $98k a year |
-| [Manager, Designer Advocates - Figma Weave (New York, United States)](https://midas-tools.pages.dev/job/1j2uusa0uur/) | Figma | New York, NY | $185k – $317k a year |
+| [Independent Alterations Professional (1099 Contractor) – Custom Clothing](https://midashire.com/job/0ye95zadp4o/) | Tom James | Daphne, AL | not published |
+| [Hydrographic Survey Technician](https://midashire.com/job/1x1r4q30n1o/) | Prudent Engineering LLP | Syracuse, NY, United States | $21.65 – $28.85 an hour |
+| [Outside Sales & Design Consultant](https://midashire.com/job/18wqalrid28/) | Renewal by Andersen of Boise | Caldwell, ID, United States | $120k – $225k a year |
+| [Outside Sales & Design Consultant](https://midashire.com/job/0d8eordgog4/) | Renewal by Andersen of Boise | Boise, ID, United States | $120k – $225k a year |
+| [Mid Level Interior Designer](https://midashire.com/job/0xnd1o4jqpm/) | Soho House & Co. | New York Support Office, 55 Water Stree… | $90k a year |
+| [Senior Artist](https://midashire.com/job/1c9ip5zlu6c/) | Arrow International, Inc. | Chicago, IL, United States | not published |
+| [Sage Intacct Designer & Sales Solution Consultant](https://midashire.com/job/170oid8kfbn/) | TydeCo | United States | not published |
+| [DESIGN TECHNICIAN II](https://midashire.com/job/1pqu3nalmfs/) | CommTech Global | Omaha, NE, United States | $27 – $33 an hour |
+| [Principal Electronics Designer, Space](https://midashire.com/job/1khdapgg6fv/) | Anduril Industries | Boulder, Colorado, United States | $190k – $252k a year |
+| [Principal Electronics Designer, Space](https://midashire.com/job/1mvh0jxfvrv/) | Anduril Industries | Waltham, Massachusetts, United States | $220k – $292k a year |
+| [UX Research Intern](https://midashire.com/job/049c3jf2pgl/) | SageSure | Jersey City, New Jersey, United States | not published |
+| [Design Consultant](https://midashire.com/job/09rxwr4abhv/) | Mosaic Tile Co of Virginia Inc & Subs | North Bethesda, MD, United States | not published |
+| [RTL Design, Networking ASIC](https://midashire.com/job/0s7p98y1rw1/) | Eridu AI | Saratoga, CA | $210k – $275k a year |
+| [Incentive Design Lead](https://midashire.com/job/1onwcf7eoci/) | Exa | San Francisco, California | $200k – $270k a year |
+| [Workstation Design Technician](https://midashire.com/job/1ee47sjdfan/) | 1x | San Carlos, CA | $28 – $36 an hour |
+| [EHS Technical Representative - Subcontractor](https://midashire.com/job/1n6abbl3skq/) | Napakiak | Piketon, OH, United States | not published |
+| [Associate Art Director - Santa Monica (On-site)](https://midashire.com/job/177ie1s4ep0/) | Helios WorldWide | Santa Monica, CA, United States | $70k – $90k a year |
+| [Graphic Designer Intern](https://midashire.com/job/14moebkl1vv/) | MKG Productions, LLC | New York, NY, United States | not published |
+| [Electrical Designer - Power Generation](https://midashire.com/job/153qyyu8hb8/) | Vantage Point Solutions | Overland Park, KS, United States | not published |
+| [YouTube Thumbnail Designer (project-based)](https://midashire.com/job/1x87al9appy/) | BuzzFeed, Inc. | Los Angeles | not published |
 
 ## About the numbers
 

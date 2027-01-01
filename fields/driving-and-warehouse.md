@@ -1,48 +1,48 @@
 # Driving and warehouse: employers with jobs open 30 days or more
 
-United States, updated 2026-12-31 18:16 UTC. 9,945 of 18,461 open jobs at 5,142 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2027-01-01 18:35 UTC. 10,163 of 18,504 open jobs at 5,141 employers have been open for 30 days or more. [All fields](../README.md)
 
-**By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/driving-and-warehouse](https://midas-tools.pages.dev/hiring/driving-and-warehouse/)**
+**By state, with an Excel sample and a free feed: [midashire.com/hiring/driving-and-warehouse](https://midashire.com/hiring/driving-and-warehouse/)**
 
 ## Employers
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Carvana | 362 | 289 | 1 day | over a year |
-| All My Sons Moving & Storage | 233 | 231 | 29 days | 301 days |
-| LRS TRANSPORTATION SOLUTIONS | 212 | 194 | today | 344 days |
-| Professional Transportation Inc | 219 | 150 | 7 days | 192 days |
-| SpaceX | 198 | 147 | 2 days | 261 days |
-| Zifty | 128 | 127 | 4 days | 191 days |
-| Truck with Jed Logistics | 151 | 114 | 1 day | 328 days |
-| ASB Freight Co. | 150 | 108 | 1 day | 120 days |
-| WorldPac | 128 | 105 | 1 day | 36 days |
-| Copart | 159 | 100 | 1 day | 317 days |
+| Carvana | 364 | 292 | today | over a year |
+| All My Sons Moving & Storage | 233 | 233 | 30 days | 302 days |
+| LRS TRANSPORTATION SOLUTIONS | 212 | 195 | 1 day | 345 days |
+| Professional Transportation Inc | 219 | 150 | 8 days | 193 days |
+| SpaceX | 198 | 148 | 3 days | 263 days |
+| Zifty | 128 | 127 | 5 days | 192 days |
+| Truck with Jed Logistics | 151 | 114 | 2 days | 329 days |
+| ASB Freight Co. | 150 | 108 | 2 days | 121 days |
+| Worldpac | 130 | 105 | 1 day | 37 days |
+| Copart | 162 | 102 | 1 day | 318 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Shipping & Receiving Associate - TX](https://midas-tools.pages.dev/job/1k30b639e9b/) | DMD Systems Recovery, LLC | Austin, TX | not published |
-| [Flex-Time CDL-A Truck Drivers – 1st Shift Home Daily Employee-Owned](https://midas-tools.pages.dev/job/051tytj8f1c/) | Inontime | Greer, SC, United States | $25 – $29 an hour |
-| [Class C Yard Goat](https://midas-tools.pages.dev/job/1njh3asbs3j/) | Customs Goods LLC | Carson, CA, United States | not published |
-| [Ocean Export Coordinator](https://midas-tools.pages.dev/job/182vxil5tyo/) | OEC Group | Clear Lake, TX, United States | $50k – $60k a year |
-| [Warehouse Associate](https://midas-tools.pages.dev/job/1v05s5vkrbi/) | Reachdesk Ltd | Dallas, Texas, United States | not published |
-| [Warehouse Technician](https://midas-tools.pages.dev/job/18zsuysl9rn/) | AdaptHealth, LLC | Plattsburgh, NY, United States | $20 – $22 an hour |
-| [Truck Driver](https://midas-tools.pages.dev/job/0nc2sqjbnrz/) | Central United Cooperative | New Ulm, MN, United States | $21 – $25 an hour |
-| [Driver](https://midas-tools.pages.dev/job/1i7r98cja70/) | Phoenix Senior Living | Opelika, AL, United States | not published |
-| [1st Shift Shipping and Receiving Material Handler](https://midas-tools.pages.dev/job/0htlntmelpu/) | IFS Industries Inc | Garland, TX, United States | not published |
-| [Driver I (Van) - Mon–Fri 7:30AM – 4:30PM](https://midas-tools.pages.dev/job/1ueh8ycagtr/) | Vital Holdings LLC | Maumelle, AR, United States | $17 – $18 an hour |
-| [Delivery Partner, Technology Practice](https://midas-tools.pages.dev/job/13v10fih40y/) | Modern Executive Solutions | Remote (United States) | $220k – $240k a year |
-| [Class "A" CDL Vehicle/Parts Delivery Driver - 2nd shift](https://midas-tools.pages.dev/job/0rcxg2p06n0/) | GreatWater 360 Auto Care | Indianapolis, IN, United States | $18.5 – $23.5 an hour |
-| [Export Compliance Coordinator](https://midas-tools.pages.dev/job/0n9xvvplwnr/) | Imperial Clinical Research Services Inc | Grand Rapids, MI, United States | $48k – $55k a year |
-| [Fulfillment Supervisor](https://midas-tools.pages.dev/job/0edwiqcj6yy/) | Global Compression Services LLC | Odessa, TX, United States | not published |
-| [Material Handler](https://midas-tools.pages.dev/job/1eyvb7egal5/) | Sharps Medical Waste Services | Carthage, TX, United States | not published |
-| [Warehouse Manager - IB4](https://midas-tools.pages.dev/job/0byybyog8bm/) | Foxconn Industrial Internet - FII | Houston, TX, United States | not published |
-| [Logistics Specialist 1](https://midas-tools.pages.dev/job/16zxb2bhvb4/) | GlobalMed Logistix, LLC | Morrisville, NC, United States | not published |
-| [Shipping and Receiving Support II](https://midas-tools.pages.dev/job/03ng6db5gxt/) | Wineshipping.Com LLC | Earth City, MO, United States | not published |
-| [Warehouse Technician](https://midas-tools.pages.dev/job/0w8adhjcpcy/) | AdaptHealth, LLC | Toms River, NJ, United States | $18 – $20 an hour |
-| [CDL-A Driver - $34/hr + $5k Bonus](https://midas-tools.pages.dev/job/0yqbk8miqcm/) | Pet Food Experts,LLC | Denver, PA, United States | not published |
+| [Class A CDL Driver - PART TIME / SATURDAY & SUNDAY FLEX SCHEDULE](https://midashire.com/job/07wjkbj72yp/) | Allen Distribution | Kalamazoo, MI, United States | not published |
+| [Technical Logistics Manager](https://midashire.com/job/1t6hv060r6s/) | Lindblad Expeditions | Seattle, WA | $90k – $125k a year |
+| [Class A Truck Driver - Local - FLEX Schedule](https://midashire.com/job/1fx3yz4jjhk/) | Allen Distribution | Independence, MO, United States | $26 – $27 an hour |
+| [Yard Technician](https://midashire.com/job/1mwd6de6ea0/) | EquipmentShare | Alexandria, LA | not published |
+| [Warehouse and Logistics Manager](https://midashire.com/job/0k0arpreqw4/) | item America | Greenwood, SC, United States | not published |
+| [Warehouse Inventory Lead (Trade Shows, Exhibits & Events)](https://midashire.com/job/0lqohuh7hzh/) | Jack Morton Worldwide | Dayton, New Jersey, United States | not published |
+| [Heavy Equipment CDL Driver](https://midashire.com/job/03aoo3jk8zn/) | EquipmentShare | Cincinnati, OH | $22 – $34 an hour |
+| [Animal Nutrition CDL Driver (Class A)](https://midashire.com/job/0avxvdv12mj/) | Alcivia | Cottage Grove, WI, United States | not published |
+| [MOW Driver](https://midashire.com/job/03zjge962hq/) | New Opportunities, Inc. | Waterbury, CT, United States | not published |
+| [Warehouse Associate](https://midashire.com/job/052eokzfykm/) | DH Pace | Salem NH | not published |
+| [Warehouse Packer (Pack/Unpack) - 3rd Shift](https://midashire.com/job/1gvbgjb8o21/) | SWD INC | Addison, IL, United States | not published |
+| [Operations Engineer (Space Planning - Production, Warehouse, & Support)](https://midashire.com/job/1ok5wqblszm/) | SpaceX | Hawthorne, CA | $100k – $160k a year |
+| [SAP Warehouse Management Consultant - SCON](https://midashire.com/job/1eww5szmcyj/) | Accenture Federal Services | Washington, DC | $81k – $162.4k a year |
+| [Procurement Transplant Coordinator I](https://midashire.com/job/0p16cgohrij/) | The Donor Network Inc | Miami, FL, United States | not published |
+| [Logistics Coordinator](https://midashire.com/job/08m78q3futh/) | Auto Driveaway Transport Logistics | Hayward, CA, United States | $18 – $20 an hour |
+| [Logistics Coordinator](https://midashire.com/job/1jhonik1vao/) | Auto Driveaway Transport Logistics | Lombard, IL, United States | $18 – $20 an hour |
+| [Logistics Specialist](https://midashire.com/job/1co4pg41466/) | Zipline | Atlanta, Georgia, USA | not published |
+| [Forklift/Hilo Operator, Steel Manufacturing](https://midashire.com/job/0otmmbz8z61/) | Diez Group Kansas City LLC | Kansas City, MO, United States | not published |
+| [Delivery Driver](https://midashire.com/job/0iz87mw0egi/) | ATOMS | Boulder, CO | not published |
+| [Delivery Driver](https://midashire.com/job/0mx8vio3h9q/) | Picnic Delivery | Boulder, CO | not published |
 
 ## About the numbers
 

@@ -1,48 +1,48 @@
 # Retail: employers with jobs open 30 days or more
 
-United States, updated 2026-12-31 18:16 UTC. 7,237 of 12,512 open jobs at 1,622 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2027-01-01 18:35 UTC. 7,418 of 12,614 open jobs at 1,624 employers have been open for 30 days or more. [All fields](../README.md)
 
-**By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/retail](https://midas-tools.pages.dev/hiring/retail/)**
+**By state, with an Excel sample and a free feed: [midashire.com/hiring/retail](https://midashire.com/hiring/retail/)**
 
 ## Employers
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Gopuff | 395 | 389 | 7 days | over a year |
-| Brookshire's | 473 | 379 | today | 364 days |
-| Rebel Convenience Stores | 405 | 340 | today | 261 days |
-| Tapestry | 282 | 224 | 1 day | 277 days |
-| Weis | 273 | 170 | 2 days | 330 days |
-| PHG Retail Services | 274 | 165 | today | 286 days |
-| Blufox Mobile | 162 | 159 | 10 days | 309 days |
-| gorjana | 159 | 151 | 1 day | over a year |
-| Evereve Incorporated | 154 | 140 | 9 days | 344 days |
-| Go! Retail Group | 240 | 119 | today | 223 days |
+| Gopuff | 395 | 389 | 8 days | over a year |
+| Brookshire's | 469 | 382 | 1 day | 365 days |
+| Tapestry | 461 | 355 | today | 278 days |
+| Rebel Convenience Stores | 348 | 281 | today | 262 days |
+| Weis | 270 | 170 | 3 days | 331 days |
+| PHG Retail Services | 274 | 165 | 2 days | 287 days |
+| Blufox Mobile | 162 | 159 | 11 days | 311 days |
+| gorjana | 159 | 151 | 2 days | over a year |
+| Evereve Incorporated | 154 | 139 | 1 day | 345 days |
+| Go! Retail Group | 241 | 125 | today | 224 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Global Retail & Merch Category Manager](https://midas-tools.pages.dev/job/0rk4wtv2hg0/) | Blank Street | New York City, NY | $120k – $150k a year |
-| [Showroom Sales Associate](https://midas-tools.pages.dev/job/0wn8ss26wxx/) | VP Supply Corp | East Syracuse, NY, United States | $20 – $24 an hour |
-| [Retail Relations Manager](https://midas-tools.pages.dev/job/1mowl47gys2/) | Gabriel & Co. | New York, NY, United States | $80k – $90k a year |
-| [Retail Store Manager](https://midas-tools.pages.dev/job/0weokvxjiw4/) | Cotton Citizen | Las Vegas, NV, United States | not published |
-| [Retail Sales Associate - Part Time](https://midas-tools.pages.dev/job/12gcy7b414n/) | Sunnyside\* | 150 22nd Street South. St. Petersburg,… | not published |
-| [Retail Brand Ambassador (Part-Time)](https://midas-tools.pages.dev/job/1g9rzjxl1b9/) | Renuity | Lewisville, TX | $50k – $60k a year |
-| [Retail Brand Ambassador (Part-Time)](https://midas-tools.pages.dev/job/1m8fij98wzo/) | Renuity | Mansfield, TX | $50k – $60k a year |
-| [Retail Sales Associate - Part Time](https://midas-tools.pages.dev/job/179p0fq89w1/) | Sunnyside\* | 7510 South Federal Hwy. Port St. Lucie,… | not published |
-| [Stylist Part Time Lead-Perimeter Mall-Atlanta, GA](https://midas-tools.pages.dev/job/1iixyxu7068/) | Evereve Incorporated | Atlanta, GA, United States | $19.43 an hour |
-| [Retail Associate - Part Time](https://midas-tools.pages.dev/job/16wl4ny7432/) | Story Cannabis | Forest Park, OH | not published |
-| [Sr. Merchandising Planner](https://midas-tools.pages.dev/job/03q3vtylgpc/) | RUE GILT GROUPE | New York, NY, United States | $95k – $110k a year |
-| [Sr. Merchandising Planner](https://midas-tools.pages.dev/job/0lez12b3qzm/) | RUE GILT GROUPE | Boston, MA, United States | $95k – $110k a year |
-| [Sales Associate - Long Island, New York](https://midas-tools.pages.dev/job/06uyqyjbodx/) | Lalamove | New York | $60k – $75k a year |
-| [Assistant Store Manager - Coconene International Market Place](https://midas-tools.pages.dev/job/00iirfj9k6n/) | The Art Source, Inc. | Honolulu, HI | not published |
-| [Associate Store Manager](https://midas-tools.pages.dev/job/0q697r6a9c6/) | Thuma | Denver, Colorado | $60k – $75k a year |
-| [Assistant Store Manager](https://midas-tools.pages.dev/job/0tcn0l6fa1z/) | STUDS | 660 Stanford Shopping Center, Space # F… | not published |
-| [Retail Sales Associate](https://midas-tools.pages.dev/job/1se30odlpeb/) | Verizon | 3590 Greenlawn Blvd, Round Rock, Texas | $16 – $21 an hour |
-| [Retail Sales Associate](https://midas-tools.pages.dev/job/1y65be6jbit/) | Verizon | 3202 W Monte Vista AVE, Turlock, Califo… | $16 – $21 an hour |
-| [Retail Contingent](https://midas-tools.pages.dev/job/0fiiqc24bi2/) | Tapestry | Barstow, California, USA (Barstow - Coa… | not published |
-| [Customer Sales Associate](https://midas-tools.pages.dev/job/1f128fk51q2/) | Trane Technologies | Virginia Beach, Virginia | $41k – $82.8k a year |
+| [Retail Lead - Tempe](https://midashire.com/job/0w7kvdq5ckv/) | Mint Cannabis | Tempe, AZ, United States | not published |
+| [Brand Ambassador - Qui Tequila](https://midashire.com/job/1dwkxli3p8x/) | QUI Tequila | Athens, AL, United States | $27 – $50 an hour |
+| [SALES ASSOCIATE](https://midashire.com/job/1id9pqml4aq/) | Fitzgerald Auto Mall of Annapolis | Annapolis, MD, United States | $31.2k – $80k a year |
+| [Brand Ambassador - Qui Tequila](https://midashire.com/job/0ouaax8j211/) | QUI Tequila | Decatur, AL, United States | $27 – $50 an hour |
+| [Optical Technician / Optician](https://midashire.com/job/1d1fxtp2cu5/) | Eye Care Partners | Cincinnati, OH | not published |
+| [Toys"R"Us Key Holder](https://midashire.com/job/0c2le8dlluy/) | Go! Retail Group | Merrillville, IN, United States | $13.5 an hour |
+| [Toys"R"Us Sales Associate](https://midashire.com/job/0ydka16d0s2/) | Go! Retail Group | Merrillville, IN, United States | $13 an hour |
+| [Grocery Merchandiser - Colorado Springs, CO](https://midashire.com/job/16nl9c21fhy/) | C.A. Fortune | Colorado Springs, CO | not published |
+| [Sales Associate / Optician - Training provided!](https://midashire.com/job/1b3aoju4qjf/) | Eye Care Partners | Chesterfield, MO | not published |
+| [Event Show Demonstrator / Brand Ambassador](https://midashire.com/job/0u4o5u81vme/) | Bath Planet | Grand Rapids, MI, United States | $17 – $30 an hour |
+| [Retail Associate - Firearms & Sporting Goods (Part-Time)](https://midashire.com/job/1wustn297vr/) | Murdoch's Ranch & Home Supply | Castle Rock, CO, United States | $16 – $17.5 an hour |
+| [Retail Associate](https://midashire.com/job/0cef223h9p9/) | Sky King Fireworks | Sarasota, FL, United States | not published |
+| [Sr Analyst, Retail FP&A](https://midashire.com/job/1fl82jia15a/) | Cresco Labs | Chicago, IL | $75k – $85k a year |
+| [Retail Lead - St. Peters](https://midashire.com/job/0q8y3a98yha/) | Mint Cannabis | St. Peters, MO, United States | not published |
+| [Romantix Retail Part Time Sales Associate Forest Hill](https://midashire.com/job/1ok5u1wca8z/) | Romantix | Forest Hill, TX, United States | not published |
+| [Retail Sales Associate - Part Time](https://midashire.com/job/0dgfvni4dz7/) | Curaleaf | 3575 Boynton Beach Blvd Boynton Beach,… | not published |
+| [Digital Merchandising Execution Lead - Temporary](https://midashire.com/job/061roftg2ba/) | Empire Marketing Strategies, Inc. | Cincinnati, OH, United States | not published |
+| [Retail Sales Associate - Part Time](https://midashire.com/job/0n9x4ucf1hi/) | Curaleaf | 1236 Congress St Portland, ME | not published |
+| [Clip Strip Merchandiser](https://midashire.com/job/1xjibq2klog/) | Jacent Strategic Merchandising | Cherokee, IA, United States | $15 – $17 an hour |
+| [Merchandiser](https://midashire.com/job/0mbuxduirxb/) | L&F Distributors LLC | Roswell, NM, United States | not published |
 
 ## About the numbers
 

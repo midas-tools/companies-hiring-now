@@ -1,48 +1,48 @@
 # Education: employers with jobs open 30 days or more
 
-United States, updated 2026-12-31 18:16 UTC. 8,944 of 13,155 open jobs at 2,213 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2027-01-01 18:35 UTC. 9,002 of 13,006 open jobs at 2,212 employers have been open for 30 days or more. [All fields](../README.md)
 
-**By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/education](https://midas-tools.pages.dev/hiring/education/)**
+**By state, with an Excel sample and a free feed: [midashire.com/hiring/education](https://midashire.com/hiring/education/)**
 
 ## Employers
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Kreyco | 833 | 789 | 7 days | 295 days |
-| EōS Fitness | 200 | 197 | 7 days | over a year |
-| Prep Academy Tutors | 202 | 192 | today | 99 days |
-| Crunch Fitness - CR Holdings | 155 | 130 | 1 day | 361 days |
-| Leona Michigan Education Group | 134 | 123 | 16 days | 72 days |
-| Ensemble Performing Arts | 165 | 118 | today | 41 days |
-| Menta | 112 | 112 | 47 days | over a year |
-| Chess Wizards | 262 | 104 | today | 68 days |
-| Healthy Kids Programs | 129 | 85 | 2 days | 54 days |
-| PCC Portland Community College | 85 | 83 | 13 days | 293 days |
+| Kreyco | 832 | 788 | 8 days | 296 days |
+| Prep Academy Tutors | 202 | 194 | 1 day | 100 days |
+| North Slope Borough School District | 136 | 136 | 38 days | 301 days |
+| Crunch Fitness - CR Holdings | 155 | 130 | 2 days | 362 days |
+| Leona Michigan Education Group | 134 | 123 | 17 days | 73 days |
+| Ensemble Performing Arts | 165 | 122 | 1 day | 42 days |
+| Menta | 112 | 112 | 49 days | over a year |
+| Chess Wizards | 262 | 104 | 1 day | 69 days |
+| Healthy Kids Programs | 137 | 101 | 3 days | 56 days |
+| PCC Portland Community College | 85 | 83 | 14 days | 294 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Water Aerobics Instructor](https://midas-tools.pages.dev/job/0lzxmp86vmx/) | Lexington Country Club | Fort Myers, FL, United States | not published |
-| [Teaching Assistant - Early Intervention- Richmond Campus](https://midas-tools.pages.dev/job/1middiygql5/) | The Faison Center | Richmond, VA, United States | $17 – $20 an hour |
-| [\[2026-27\] KIPP Durham College Prep Lead Teacher STEM 4th ($5K Signing Bonus)](https://midas-tools.pages.dev/job/0f7pclwjzta/) | Kipp Enc Public Schools Inc | Durham, NC, United States | not published |
-| [Substitute Teacher](https://midas-tools.pages.dev/job/04d3myxhqdu/) | Laurel School | Shaker Heights, OH, United States | not published |
-| [Chess Instructor Fall](https://midas-tools.pages.dev/job/0fw224z7xf8/) | Chess Wizards | Wilmington, DE, United States | $50 – $65 an hour |
-| [Part Time After School Program Teacher - Aurora, CO Area](https://midas-tools.pages.dev/job/164wqa7ei6r/) | Innovation Learning, LLC. | Aurora, CO, United States | $20 – $24 an hour |
-| [Afterschool Site Supervisor](https://midas-tools.pages.dev/job/1nfyhj3alzi/) | Metropolitan YMCA of the Oranges Inc | East Orange, NJ, United States | $19.5 – $26.1 an hour |
-| [Afterschool Assistant Site Supervisor](https://midas-tools.pages.dev/job/0gf8plt8873/) | Metropolitan YMCA of the Oranges Inc | East Orange, NJ, United States | $18.5 – $27.17 an hour |
-| [Aircraft Maintenance Instructor (A&P Mechanic)](https://midas-tools.pages.dev/job/1qaxnkkbq1o/) | Cotulla Education | Atlanta, GA | not published |
-| [Arts After School Teaching Assistant - Van Duyn](https://midas-tools.pages.dev/job/1shqbsaj2by/) | YMCA of Central New York | Syracuse, NY, United States | $25 an hour |
-| [High School Head Coach](https://midas-tools.pages.dev/job/0219gl6fnx4/) | Valley Christian Schools | Chandler, AZ, United States | not published |
-| [Arts After School Teacher - Van Duyn](https://midas-tools.pages.dev/job/06pkla3lagn/) | YMCA of Central New York | Syracuse, NY, United States | $33 an hour |
-| [High School Assistant Coach](https://midas-tools.pages.dev/job/179dtsv07j5/) | Valley Christian Schools | Chandler, AZ, United States | not published |
-| [Armed / Unarmed School and Event Security Officer](https://midas-tools.pages.dev/job/0n9ghc0k121/) | OSA GLOBAL LLC | McKees Rocks, PA, United States | not published |
-| [Aircraft Mechanic Instructor - Part time](https://midas-tools.pages.dev/job/16wgumi14ek/) | Aviation Institute of Maintenance | Philadelphia, PA | not published |
-| [Aircraft Maintenance Instructor (A&P Mechanic)](https://midas-tools.pages.dev/job/1lintx05wc9/) | Aviation Institute of Maintenance | Norfolk, VA | not published |
-| [Aircraft Maintenance Instructor (A&P Mechanic)](https://midas-tools.pages.dev/job/1xzbtk1avbm/) | Cotulla Education | Norfolk, VA | not published |
-| [Unarmed School Event Security Officer](https://midas-tools.pages.dev/job/1ef0rat96yp/) | OSA GLOBAL LLC | West Mifflin, PA, United States | not published |
-| [Construction Management Program Director - Faculty/Instructor](https://midas-tools.pages.dev/job/17fyrd9dxxq/) | South College | Farmers Branch, TX, United States | not published |
-| [MS/US English Department: English Teacher](https://midas-tools.pages.dev/job/0ooc63d5tuf/) | Riverdale | Bronx, NY | $81.7k – $153.1k a year |
+| [Teacher Assistant (0–3)](https://midashire.com/job/0etudwu209p/) | Mary Crane Center | Chicago, IL, United States | $42k – $52k a year |
+| [Bilingual Spanish ELA & Math Tutor Apoyo Académico](https://midashire.com/job/1fhdf394to4/) | PRACTICE | Queens, NY, United States | $27 – $30 an hour |
+| [Head Toddler Teacher](https://midashire.com/job/1z03zs29ma8/) | Vivvi Early Learning | New York City | $23 – $29.4 an hour |
+| [Before and After School Academy Site Supervisor](https://midashire.com/job/1c0gg7g0z88/) | YMCA of Northwest North Carolina | Mocksville, NC, United States | $15 an hour |
+| [Afterschool Care - Working 1:1 with Kids with Autism](https://midashire.com/job/0b9wycycd86/) | AdvisaCare | Gladwin, MI, United States | $20 – $22 an hour |
+| [Preschool Teacher - Part-Time](https://midashire.com/job/0wd0s9xhzgp/) | New Opportunities, Inc. | Waterbury, CT, United States | $21.14 an hour |
+| [Teacher](https://midashire.com/job/0h8z6te7yt8/) | New Opportunities, Inc. | Waterbury, CT, United States | $22.1 an hour |
+| [Cross-Curricular Science and Math Teacher for MiaPrep Online High School (MOHS)](https://midashire.com/job/1xo8w2h60mt/) | Miaplaza | Fully Remote, Nevada, United States | $27.04 – $38.01 an hour |
+| [Preschool Special Education Floater Teacher- Queens](https://midashire.com/job/13xhji3eau5/) | ADAPT Community Network | Flushing, NY, United States | $67.7k – $79.6k a year |
+| [Adventures Program Lead (Middle & High School) - Larimer/Weld County Area](https://midashire.com/job/002hlad1gpe/) | Williamsburg Learning | CO, United States | not published |
+| [Math / Algebra Tutor (Grades 9-12)](https://midashire.com/job/0xhlbumk67b/) | PRACTICE | Bronx, NY, United States | $25 – $27 an hour |
+| [Preschool Special Education Teacher- 10-Month- Brooklyn](https://midashire.com/job/0akr34lhc2j/) | ADAPT Community Network | Brooklyn, NY, United States | $67.7k – $79.6k a year |
+| [Full-Time Evening School Custodian](https://midashire.com/job/0opgcozlqhb/) | SS. Simon & Jude Roman Catholic Cathedr… | Phoenix, AZ, United States | $16 – $18 an hour |
+| [English as a Second Language (ESL) Instructor ASAP Start](https://midashire.com/job/0acy5tejuto/) | JVS of MetroWest | East Orange, NJ, United States | not published |
+| [Cross-Curricular Humanities Teacher for MiaPrep Online High School (MOHS)](https://midashire.com/job/1ygzpymjdhk/) | Miaplaza | Fully Remote, Nevada, United States | $25.38 – $35.67 an hour |
+| [Manager, School-Based & Community Operations](https://midashire.com/job/08dfybid60y/) | Codman Square Health Center Inc | Dorchester, MA, United States | $74.9k – $116.7k a year |
+| [Instructor II (Dance) - Seasonal](https://midashire.com/job/0ussf56aum9/) | City of Manhattan Kansas | Manhattan, KS, United States | not published |
+| [Lifeguard and/or Swim Instructor, Dr. P. Phillips YMCA Family Center](https://midashire.com/job/145ylzklugr/) | YMCA of Central Florida | Olando, FL, United States | not published |
+| [Bilingual- Spanish High School ELA + US History Regents Tutor](https://midashire.com/job/0z21ywj7gda/) | Toolkit Tutors | Brooklyn, NY, United States | $32 – $40 an hour |
+| [City Connects Program Manager: Early Childhood](https://midashire.com/job/0j91a3491aj/) | City Connects, Center for Thriving Chil… | Boston, MA, United States | not published |
 
 ## About the numbers
 

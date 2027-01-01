@@ -1,48 +1,48 @@
 # Office and admin: employers with jobs open 30 days or more
 
-United States, updated 2026-12-31 18:16 UTC. 7,957 of 14,160 open jobs at 5,489 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2027-01-01 18:35 UTC. 8,143 of 14,145 open jobs at 5,478 employers have been open for 30 days or more. [All fields](../README.md)
 
-**By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/office-and-admin](https://midas-tools.pages.dev/hiring/office-and-admin/)**
+**By state, with an Excel sample and a free feed: [midashire.com/hiring/office-and-admin](https://midashire.com/hiring/office-and-admin/)**
 
 ## Employers
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| Gopuff | 249 | 248 | 23 days | over a year |
-| Abercrombie | 240 | 225 | 1 day | 241 days |
-| Veterinary Emergency Group (VEG) | 201 | 146 | today | over a year |
-| Lsaweb | 130 | 130 | 31 days | over a year |
-| EōS Fitness | 108 | 107 | 15 days | over a year |
-| Brookshire's | 107 | 92 | today | 334 days |
-| Apartment Life | 105 | 90 | 7 days | over a year |
-| Propio Language Services | 76 | 76 | 42 days | 135 days |
-| Ethos Veterinary Health | 110 | 72 | today | 336 days |
-| Sage Haus | 176 | 71 | today | 178 days |
+| Abercrombie | 380 | 350 | 1 day | 242 days |
+| Gopuff | 249 | 248 | 24 days | over a year |
+| Veterinary Emergency Group (VEG) | 201 | 145 | today | over a year |
+| Lsaweb | 130 | 130 | 32 days | over a year |
+| Brookshire's | 108 | 92 | 1 day | 335 days |
+| Apartment Life | 103 | 89 | 8 days | over a year |
+| Propio Language Services | 76 | 76 | 43 days | 136 days |
+| Ethos Veterinary Health | 110 | 75 | 2 days | 337 days |
+| Sage Haus | 176 | 73 | 1 day | 179 days |
+| Leigh and Co. | 72 | 71 | 9 days | 254 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Part Time Front Office Assistant](https://midas-tools.pages.dev/job/0q28y6mg2wg/) | HighFive Dental Holdco LLC | Florence, AL, United States | not published |
-| [Life Enrichment Coordinator](https://midas-tools.pages.dev/job/04e3sx8m8j5/) | Cedarhurst of Springfield | Springfield, IL, United States | $17 an hour |
-| [NY – Household Manager & Family Assistant (New York)](https://midas-tools.pages.dev/job/0md15mnk5cu/) | Sage Haus | NY, United States | $35 – $50 an hour |
-| [NYC – Household Manager & Family Assistant (NYC, NY)](https://midas-tools.pages.dev/job/0whwwwt1i8k/) | Sage Haus | New York City, NY, United States | $35 – $45 an hour |
-| [Student Affairs Coordinator](https://midas-tools.pages.dev/job/05sfij1fc9q/) | South College | Asheville, NC, United States | not published |
-| [Scheduling Coordinator](https://midas-tools.pages.dev/job/1hb8tzoeti7/) | Magnolia Health Systems | Columbus, IN, United States | not published |
-| [Veterinary Assistant-Clinic Services (Part-Time)](https://midas-tools.pages.dev/job/039nfzkbrcr/) | Animal Friends | Pittsburgh, PA, United States | not published |
-| [Events and Ministry Coordinator (Offsite, Part-Time)](https://midas-tools.pages.dev/job/1vrvugs7ia5/) | Apartment Life | Pittsburgh, Pennsylvania, United States | $22 – $25 an hour |
-| [Events and Ministry Coordinator (Offsite, Part-Time)](https://midas-tools.pages.dev/job/1yor0nc0ubt/) | Apartment Life | Pittsburgh, Pennsylvania, United States | $22 – $25 an hour |
-| [Activity Assistant](https://midas-tools.pages.dev/job/1i5io5u1zp9/) | Magnolia Health Systems | Columbus, IN, United States | not published |
-| [Administrative Practice Assistant](https://midas-tools.pages.dev/job/0n308fnf92k/) | Segal McCambridge | Los Angeles, CA, United States | $60k – $90k a year |
-| [Office Manager - Commercial Painting](https://midas-tools.pages.dev/job/0j47g25j700/) | National Coatings Inc | Bozeman, MT, United States | not published |
-| [Industrial Office Administrator](https://midas-tools.pages.dev/job/1444c8uf6xh/) | Enerstaff | Houston, TX, United States | not published |
-| [Student Ministries & Campus Relations Coordinator](https://midas-tools.pages.dev/job/17lvaewfaqt/) | New Life Church of Woodbury | Woodbury, MN, United States | not published |
-| [Biorepository Technician III](https://midas-tools.pages.dev/job/03xk0dm8ryd/) | Precision Medicine Group | Frederick, MD, USA | not published |
-| [Biorepository Technician III](https://midas-tools.pages.dev/job/1q1v1uo1ps9/) | Precision for Medicine | Frederick, MD, USA | not published |
-| [Facilities Coordinator](https://midas-tools.pages.dev/job/09t7suhep8z/) | Kean Miller | Houston, TX, United States | not published |
-| [Care Coordinator, LSW (SNBC)](https://midas-tools.pages.dev/job/067x9ht7k3w/) | Bluestone Physician Services | Columbia Heights, Minnesota, United Sta… | $65k – $75k a year |
-| [Emergency Veterinary Assistant (Relief) - Virginia Beach, VA](https://midas-tools.pages.dev/job/1go585bddrm/) | Veterinary Emergency Group (VEG) | Virginia Beach, Virginia, United States | $17 – $40 an hour |
-| [Emergency Veterinary Assistant - Annapolis, MD](https://midas-tools.pages.dev/job/14cs1jpae32/) | Veterinary Emergency Group (VEG) | Annapolis, Maryland, United States | $18.5 – $44 an hour |
+| [Office Assistant - 1+ Yrs Experience - Pittsburgh, PA](https://midashire.com/job/1d91yroje5v/) | Marshall Dennehey | Pittsburgh, PA, United States | not published |
+| [Assistant Service Manager](https://midashire.com/job/1qwp53dbjka/) | Hilltop Residential | Casselberry, FL, United States | not published |
+| [Office Coordinator](https://midashire.com/job/1ja622ui0r2/) | Tom James | King of Prussia, PA | $21 an hour |
+| [Assistant Property Manager - Brooklyn, NY](https://midashire.com/job/0ytjp4x0kru/) | Rose Associates Inc. | Brooklyn, NY, United States | $80k – $85k a year |
+| [Household Manager & Family Assistant](https://midashire.com/job/0jqf5rdfquh/) | Sage Haus | Nashville, TN, United States | $35 – $38 an hour |
+| [Office Manager (Nashville, TN)](https://midashire.com/job/1smkn3ohav0/) | Bone Dry | Nashville, Tennessee | $18.75 – $22.5 an hour |
+| [Assistant Facilities/CMMS Manager](https://midashire.com/job/05wli4hedil/) | Rent the Runway | Arlington, TX | $85k – $95k a year |
+| [Assistant Facilities/CMMS Manager](https://midashire.com/job/0alvuzokjfx/) | Rent the Runway | Secaucus, NJ | $85k – $95k a year |
+| [Administrative Assistant](https://midashire.com/job/1kpei45dyqi/) | Tolunay-Wong Engineers, Inc. | Harlingen, TX, United States | not published |
+| [Laboratory Coordinator- Nystoriak Lab](https://midashire.com/job/1q080e67243/) | Masonic Medical Research Institute | Utica, NY, United States | $19.23 – $21 an hour |
+| [Thrift Shop Clerk](https://midashire.com/job/0h4c4bp8597/) | MorseLife Health Systems | West Palm Beach, FL, United States | not published |
+| [Family Services Coordinator I](https://midashire.com/job/0ll97czkpbi/) | The Donor Network Inc | Miami, FL, United States | not published |
+| [Amazon EU Coordinator (Hybrid Role - New York)](https://midashire.com/job/0dupitl4dn9/) | Olaplex | New York | $70k – $80k a year |
+| [Assistant Manager](https://midashire.com/job/1mn29to1eup/) | West Shore | Greensboro, NC, United States | not published |
+| [Quality Coordinator I](https://midashire.com/job/08lsgih03xh/) | Diez Group Kansas City LLC | Kansas City, MO, United States | not published |
+| [Studio Operations Coordinator](https://midashire.com/job/0trlbtz5p3o/) | Soho House & Co. | New York Support Office, 55 Water Stree… | $70k – $72k a year |
+| [Service Operations Associate (Boston, MA)](https://midashire.com/job/0x0sroxahkg/) | Mercer Advisors | Boston, Massachusetts, United States | $29 – $33 an hour |
+| [Project Assistant](https://midashire.com/job/0tecjpk9pms/) | Coastal Engineering LLC | Jacksonville, FL, United States | not published |
+| [Office Manager](https://midashire.com/job/07p6m8o4m1c/) | Little Leaf Farms | Manchester, TN, United States | not published |
+| [Facilities Coordinator](https://midashire.com/job/0pyyzo0k59c/) | TEGNA Inc. | WKYC-TV Cleveland | not published |
 
 ## About the numbers
 

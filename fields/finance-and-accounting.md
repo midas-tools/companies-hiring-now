@@ -1,48 +1,48 @@
 # Finance and accounting: employers with jobs open 30 days or more
 
-United States, updated 2026-12-31 18:16 UTC. 9,569 of 16,002 open jobs at 5,779 employers have been open for 30 days or more. [All fields](../README.md)
+United States, updated 2027-01-01 18:35 UTC. 9,721 of 15,926 open jobs at 5,772 employers have been open for 30 days or more. [All fields](../README.md)
 
-**By state, with an Excel sample and a free feed: [midas-tools.pages.dev/hiring/finance-and-accounting](https://midas-tools.pages.dev/hiring/finance-and-accounting/)**
+**By state, with an Excel sample and a free feed: [midashire.com/hiring/finance-and-accounting](https://midashire.com/hiring/finance-and-accounting/)**
 
 ## Employers
 
 | Employer | Open jobs | Open 30+ days | Newest | Oldest |
 |---|--:|--:|--:|--:|
-| WealthBridge Financial Group | 189 | 156 | 3 days | 282 days |
-| Coldwell Banker | 187 | 132 | 2 days | 113 days |
-| Metro Public Adjustment | 164 | 121 | today | 252 days |
-| Novogradac & Company LLP | 156 | 98 | 2 days | 126 days |
-| GHJ | 115 | 94 | 7 days | over a year |
-| Capital One | 168 | 92 | 1 day | 261 days |
-| Marcus & Millichap Real Estate Investment Services, Inc. | 89 | 87 | 3 days | 154 days |
-| CCMS & Associates | 64 | 64 | 41 days | 272 days |
-| Cherry Bekaert Advisory LLC | 99 | 63 | 2 days | 210 days |
-| Team Nexa Insurance Solutions | 56 | 56 | 35 days | 359 days |
+| WealthBridge Financial Group | 189 | 160 | 4 days | 283 days |
+| Coldwell Banker | 187 | 132 | 3 days | 115 days |
+| Metro Public Adjustment | 165 | 118 | today | 253 days |
+| Capital One | 168 | 102 | 2 days | 262 days |
+| Novogradac & Company LLP | 162 | 102 | 2 days | 127 days |
+| GHJ | 115 | 95 | 8 days | over a year |
+| Marcus & Millichap Real Estate Investment Services, Inc. | 89 | 88 | 4 days | 155 days |
+| CCMS & Associates | 64 | 64 | 42 days | 273 days |
+| Mutual of Omaha Mortgage | 176 | 63 | 1 day | 133 days |
+| Team Nexa Insurance Solutions | 56 | 56 | 36 days | 360 days |
 
 ## Jobs that just passed 30 days
 
 | Job | Employer | Place | Pay |
 |---|---|---|---|
-| [Project Manager & Contract and Insurance Risk Lead](https://midas-tools.pages.dev/job/0uk39ahd49l/) | Aspenview Technology Partners | United States | not published |
-| [Staff Accountant, Accounting Operations](https://midas-tools.pages.dev/job/1ounierkh54/) | Inuvo | Conway, AR, United States | not published |
-| [Universal Banker / Teller](https://midas-tools.pages.dev/job/0afgrny19tc/) | Canyon View Credit Union | Riverton, UT, United States | $18.75 – $21 an hour |
-| [Controller - Lighting Division](https://midas-tools.pages.dev/job/1mc3zf2a050/) | Hoonigan | 2281 Defoor Hills Rd NW Atlanta, GA 303… | $150k – $160k a year |
-| [Assistant Controller (4073)](https://midas-tools.pages.dev/job/1bgh6er8u8u/) | GBG | Atlanta, GA, United States | not published |
-| [Consulting Controller - Client Advisory Services (Full-time, W-2)](https://midas-tools.pages.dev/job/1hkon1qhaqc/) | Vessel Advisors | Phoenix, AZ, United States | $120k – $130k a year |
-| [Financial Manager - Financial Management Analyst](https://midas-tools.pages.dev/job/12q6t5d5lyu/) | Diaconia LLC | Warner Robins, GA, United States | $60k – $80k a year |
-| [Lead Product Manager, Risk](https://midas-tools.pages.dev/job/09ljin1i2bq/) | Flex | New York, NY | $215k – $265k a year |
-| [Billing & Denials Manager (RPM/CCM)](https://midas-tools.pages.dev/job/1kot57u3c6v/) | Axil Health | Raleigh, NC | not published |
-| [Oil & Gas Accounts Payable - JIB Supervisor](https://midas-tools.pages.dev/job/1f8i9ws4on7/) | Rausch Companies | Fayetteville, AR, United States | not published |
-| [Accounting Intern - Summer 2027](https://midas-tools.pages.dev/job/19dausna1l3/) | GP Fund Solutions | Latham, NY, United States | $18 – $20 an hour |
-| [Director of Finance](https://midas-tools.pages.dev/job/0r5ju7plq1h/) | Family & Children's Service of Ithaca | Ithaca, NY, United States | $95k – $115k a year |
-| [Title Insurance Commercial Escrow Assistant Houston](https://midas-tools.pages.dev/job/0laj29q4vvd/) | Godot Consulting Group | Houston, TX, United States | not published |
-| [Accounts Payable Specialist](https://midas-tools.pages.dev/job/13muqlwf1hx/) | Joe Hillman Plumbers Inc | Davie, FL, United States | $25 – $27 an hour |
-| [Personal Banker I](https://midas-tools.pages.dev/job/0kbiurpgoho/) | Civista Bank | Castalia, OH, United States | not published |
-| [Senior Financial Analyst, Financial Modeling & Performance](https://midas-tools.pages.dev/job/1j24ax318mj/) | Summit | Remote (United States) | $87k – $103.5k a year |
-| [Accounts Receivable Specialist](https://midas-tools.pages.dev/job/0tzmvlb06r3/) | Kean Miller | Baton Rouge, LA, United States | not published |
-| [Finance and Accounting Internship - Summer of 2027](https://midas-tools.pages.dev/job/0rsq7l67w2h/) | Machinify | US | not published |
-| [Senior Staff Accountant](https://midas-tools.pages.dev/job/0yeizd509fo/) | Evolution Motion Solutions | Farmers Branch, TX, United States | not published |
-| [Claims Adjuster, Rideshare (MCU)](https://midas-tools.pages.dev/job/08a71t68pqr/) | Reserv | Remote (Atlanta, GA) | not published |
+| [Sr. Analyst, Corporate Finance](https://midashire.com/job/0jhjzdtaipb/) | Netskope | Santa Clara, California, United States | $72.5k – $147k a year |
+| [Lead, AML Risk Assessment & Product Governance](https://midashire.com/job/0plbd1w31rc/) | Airbnb | San Francisco | $139k – $163k a year |
+| [Chief Financial Officer](https://midashire.com/job/12xpbhn1gd3/) | Catholic Charities of the Diocese of Ro… | Rochester, NY, United States | $175k – $275k a year |
+| [Senior Credit Analyst](https://midashire.com/job/072fiykblgi/) | Availa Bank | Sioux City, IA, United States | not published |
+| [Senior Credit Analyst](https://midashire.com/job/0n8jx0y49ok/) | Availa Bank | Council Bluffs, IA, United States | not published |
+| [Medical Billing - Charge Entry Specialist](https://midashire.com/job/0542ohdijg3/) | Optima Medical | Remote, Arizona only | not published |
+| [Financial Planner (Portland, OR)](https://midashire.com/job/1ii7jvwkkzm/) | Mercer Advisors | Portland | $90k – $100k a year |
+| [Accounting Manager, Content](https://midashire.com/job/13mk07qjbpq/) | Tubi | San Francisco, CA | not published |
+| [Finance Manager, Corporate Finance](https://midashire.com/job/0s93pk05j88/) | Anduril Industries | Costa Mesa, California, United States | $147k – $196k a year |
+| [Senior Director, Financial Planning & Analysis (FP&A)](https://midashire.com/job/0eco5fvkjhm/) | Epicrispr Biotechnologies | South San Francisco, California, United… | $260k – $280k a year |
+| [Strategic Finance Associate](https://midashire.com/job/1ln6gaf6owm/) | SimplePractice | United States | $140k – $170k a year |
+| [Performance Analyst I Wealth Management Technology](https://midashire.com/job/023e64i39mx/) | First Rate Inc | Arlington, TX, United States | not published |
+| [Real Estate Agent / Associate (Investment Sales)](https://midashire.com/job/09o6l9y8z5k/) | Greysteel Company Llc | Seattle, WA, United States | not published |
+| [Real Estate Agent / Associate (Investment Sales)](https://midashire.com/job/0fm84kz86qa/) | Greysteel Company Llc | Denver, CO, United States | not published |
+| [Hospice Billing Specialist- Remote (FL)](https://midashire.com/job/1wl0mxo74e2/) | MorseLife Health Systems | West Palm Beach, FL, United States | not published |
+| [Staff Accountant -Non-profit](https://midashire.com/job/18jxbdpd3cb/) | Alliant Human Capital | Chicago, IL, United States | $60k – $65k a year |
+| [Lead Risk Advisor - Real Estate](https://midashire.com/job/1bu6avd2168/) | WithCoverage | Dallas, TX | $140k – $190k a year |
+| [Risk Advisor - Dallas](https://midashire.com/job/1c237ahabnp/) | WithCoverage | Dallas, Texas | $85k – $125k a year |
+| [Solutions Consultant, Banking](https://midashire.com/job/1tmt81tbv2g/) | Brex | Seattle, Washington, United States | $155.5k – $194.4k a year |
+| [Accounts Payable Coordinator](https://midashire.com/job/0t11t6ga65f/) | Resource Center | Dallas, TX, United States | not published |
 
 ## About the numbers
 
